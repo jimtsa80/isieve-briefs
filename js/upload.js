@@ -717,22 +717,25 @@
             const row = data[r] || [];
             if (row.length < 2) continue;
 
-            const label = String(row[0] || '').toLowerCase();
+            const label = String(row[0] || '').trim();
+            const labelLower = label.toLowerCase();
             const value = String(row[1] || '').trim();
 
             if (!value || value.toLowerCase() === 'none') continue;
 
-            if (label.match(/client|πελάτ/)) {
+            // Only match exact labels with colon or exact whole-cell matches
+            // Never guess from partial matches like "Sportpesa" containing "sport"
+            if (labelLower === 'client' || labelLower === 'client:' || labelLower === 'πελάτης' || labelLower === 'πελάτης:') {
                 metadata.client = value;
-            } else if (label.match(/event|εκδήλωση/)) {
+            } else if (labelLower === 'event' || labelLower === 'event:' || labelLower === 'εκδήλωση' || labelLower === 'εκδήλωση:') {
                 metadata.event = value;
-            } else if (label.match(/competition|διοργάνωση/)) {
+            } else if (labelLower === 'competition' || labelLower === 'competition:' || labelLower === 'διοργάνωση' || labelLower === 'διοργάνωση:') {
                 metadata.competition = value;
-            } else if (label.match(/sport|άθλημα/)) {
+            } else if (labelLower === 'sport' || labelLower === 'sport:' || labelLower === 'άθλημα' || labelLower === 'άθλημα:') {
                 metadata.sport = value;
-            } else if (label.match(/footage|clip/i)) {
+            } else if (labelLower === 'footage' || labelLower === 'footage:' || labelLower === 'clip' || labelLower === 'clip:' || labelLower === 'clips' || labelLower === 'clips:') {
                 metadata.footage_clips = value;
-            } else if (label.match(/date|ημερομηνία/)) {
+            } else if (labelLower === 'date' || labelLower === 'date:' || labelLower === 'ημερομηνία' || labelLower === 'ημερομηνία:') {
                 try {
                     const date = XLSX.SSF.parse_date_code(row[1]);
                     if (date) {

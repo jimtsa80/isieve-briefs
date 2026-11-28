@@ -415,6 +415,64 @@ def test_overview_layout():
         return True
 
 
+def test_duplicate_detection():
+    """Test that duplicate source files are detected and rejected."""
+    print("\n=== Test: Duplicate Source File Detection ===")
+    
+    repo_root = Path(__file__).parent.parent
+    fixture_path = repo_root / 'tests' / 'fixtures' / 'tracked_brands_layout.xlsx'
+    
+    if not fixture_path.exists():
+        print("⚠️  SKIPPED: Fixture not found")
+        return True
+    
+    with tempfile.TemporaryDirectory() as tmpdir:
+        tmpdir = Path(tmpdir)
+        output_dir = tmpdir / 'output'
+        output_dir.mkdir()
+        
+        # Process the file first time - should succeed
+        success1 = process_inbox.process_excel_file(fixture_path, output_dir)
+        if not success1:
+            print("❌ FAILED: First processing should succeed")
+            return False
+        
+        brief_dirs = list(output_dir.glob("brief-*"))
+        if len(brief_dirs) != 1:
+            print(f"❌ FAILED: Expected 1 brief after first processing, found {len(brief_dirs)}")
+            return False
+        
+        # Try to process the same file again - should be rejected as duplicate
+        success2 = process_inbox.process_excel_file(fixture_path, output_dir)
+        if success2:
+            print("❌ FAILED: Second processing should fail (duplicate)")
+            return False
+        
+        # Verify still only one brief exists
+        brief_dirs = list(output_dir.glob("brief-*"))
+        if len(brief_dirs) != 1:
+            print(f"❌ FAILED: Expected 1 brief after duplicate attempt, found {len(brief_dirs)}")
+            return False
+        
+        # Verify the brief has source_file_sha256
+        brief_json = brief_dirs[0] / "brief.json"
+        with open(brief_json, 'r') as f:
+            brief_data = json.load(f)
+        
+        if 'source_file_sha256' not in brief_data:
+            print("❌ FAILED: brief.json missing source_file_sha256 field")
+            return False
+        
+        if not brief_data['source_file_sha256']:
+            print("❌ FAILED: source_file_sha256 is empty")
+            return False
+        
+        print(f"  ✓ First processing created brief with hash {brief_data['source_file_sha256'][:16]}...")
+        print(f"  ✓ Duplicate processing correctly rejected")
+        print("✅ PASSED")
+        return True
+
+
 def run_all_tests():
     """Run all tests and report results."""
     print("=" * 60)
@@ -426,6 +484,7 @@ def run_all_tests():
         ("Zero Brands Validation", test_zero_brands_validation),
         ("Tracked Brands Layout", test_tracked_brands_layout),
         ("Overview Layout", test_overview_layout),
+        ("Duplicate Source Detection", test_duplicate_detection),
         ("Existing Briefs Compatibility", test_existing_briefs_still_parse),
     ]
     

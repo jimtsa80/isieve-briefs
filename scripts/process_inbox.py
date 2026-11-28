@@ -15,6 +15,7 @@ import re
 from io import BytesIO
 import zipfile
 import shutil
+import hashlib
 import xml.etree.ElementTree as ET
 
 try:
@@ -885,11 +886,45 @@ def parse_annotations_sheet(wb, filepath, brief_dir):
     return annotation_images, rules_text
 
 
+def calculate_file_hash(filepath):
+    """Calculate SHA256 hash of a file"""
+    sha256 = hashlib.sha256()
+    with open(filepath, 'rb') as f:
+        for chunk in iter(lambda: f.read(65536), b''):
+            sha256.update(chunk)
+    return sha256.hexdigest()
+
+
+def check_for_duplicate_source(output_dir, source_hash):
+    """Check if a brief with the same source file hash already exists"""
+    if not output_dir.exists():
+        return None
+    
+    for brief_dir in output_dir.glob('brief-*'):
+        brief_json = brief_dir / 'brief.json'
+        if brief_json.exists():
+            try:
+                with open(brief_json, 'r', encoding='utf-8') as f:
+                    data = json.load(f)
+                    if data.get('source_file_sha256') == source_hash:
+                        return brief_dir.name
+            except:
+                pass
+    return None
+
+
 def process_excel_file(filepath, output_dir, brief_id=None):
     """Process a single Excel file and create brief package"""
     print(f"Processing: {filepath.name}")
 
     try:
+        # Calculate source file hash to detect duplicates
+        source_hash = calculate_file_hash(filepath)
+        existing_brief = check_for_duplicate_source(output_dir, source_hash)
+        if existing_brief:
+            print(f"✗ Skipped: Duplicate of existing brief {existing_brief} (same source file)")
+            return False
+        
         wb = load_workbook(filepath, data_only=True)
 
         if not brief_id:
@@ -948,7 +983,8 @@ def process_excel_file(filepath, output_dir, brief_id=None):
             'combinations': summary_data['combinations'],
             'images': images,
             'annotation_images': annotation_images,
-            'created_at': datetime.now().isoformat()
+            'created_at': datetime.now().isoformat(),
+            'source_file_sha256': source_hash
         }
 
         for key in ['client', 'event', 'competition', 'sport', 'date_start', 'date_end', 'broadcaster', 'notes', 'rules']:
