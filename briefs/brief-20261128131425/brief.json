@@ -1,0 +1,964 @@
+{
+  "id": "brief-20261128131425",
+  "client": "",
+  "event": "",
+  "competition": null,
+  "sport": "Yes",
+  "broadcaster": null,
+  "date_start": null,
+  "date_end": null,
+  "notes": null,
+  "rules": null,
+  "source_clips": null,
+  "brands": [
+    "adidas",
+    "Biogen",
+    "Brightrock",
+    "Cape Town (COCT)",
+    "DHL",
+    "Jetour",
+    "Leuko",
+    "Powerade",
+    "Red Bull",
+    "Six Gun Grill",
+    "Spar",
+    "Sportpesa",
+    "Stomers",
+    "VALR",
+    "Virgin active"
+  ],
+  "locations": [
+    "Substitute Bib",
+    "Player Jersey - front",
+    "Player Socks",
+    "Player Shorts - Rear",
+    "Pitchside LED",
+    "Fan Apparel",
+    "Stadium Signage",
+    "Player Jersey - Front",
+    "Pitchsdie Static Signage",
+    "Player Shirt - Shoulder",
+    "On Pitch TVGI",
+    "Pitchside Static Signage",
+    "Flag",
+    "Stadium Roof Trim",
+    "Tunnel Wall Signage",
+    "TVGI",
+    "On-Pitch Flag",
+    "Backstage Signage",
+    "Tunnel Banner",
+    "Tunnel Floor",
+    "Pitch Entry Banner Logo",
+    "Cheerleader",
+    "Player Jersey - Rear",
+    "Dugout Seating",
+    "Halftime Entertainment Signage",
+    "Powerade Bottle",
+    "Powerade Barrell",
+    "Player Arm Sleeve",
+    "Large Redbull Can"
+  ],
+  "combinations": [
+    {
+      "brand": "adidas",
+      "location": "Substitute Bib",
+      "auto_closed": false
+    },
+    {
+      "brand": "adidas",
+      "location": "Player Jersey - front",
+      "auto_closed": false
+    },
+    {
+      "brand": "adidas",
+      "location": "Player Socks",
+      "auto_closed": false
+    },
+    {
+      "brand": "adidas",
+      "location": "Player Shorts - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "adidas",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "adidas",
+      "location": "Fan Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Biogen",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Brightrock",
+      "location": "Player Jersey - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Brightrock",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Brightrock",
+      "location": "Player Shorts - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Brightrock",
+      "location": "Pitchsdie Static Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Brightrock",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cape Town (COCT)",
+      "location": "Player Shirt - Shoulder",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cape Town (COCT)",
+      "location": "On Pitch TVGI",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cape Town (COCT)",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cape Town (COCT)",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Flag",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Stadium Roof Trim",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Tunnel Wall Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "TVGI",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Player Jersey - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Fan Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "On-Pitch Flag",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Backstage Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Tunnel Banner",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Tunnel Floor",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Pitch Entry Banner Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Cheerleader",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Player Jersey - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Player Shirt - Shoulder",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Player Shorts - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Dugout Seating",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Halftime Entertainment Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Jetour",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Jetour",
+      "location": "Player Jersey - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Leuko",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Powerade",
+      "location": "Powerade Bottle",
+      "auto_closed": false
+    },
+    {
+      "brand": "Powerade",
+      "location": "Powerade Barrell",
+      "auto_closed": false
+    },
+    {
+      "brand": "Red Bull",
+      "location": "Player Arm Sleeve",
+      "auto_closed": false
+    },
+    {
+      "brand": "Red Bull",
+      "location": "Large Redbull Can",
+      "auto_closed": false
+    },
+    {
+      "brand": "Six Gun Grill",
+      "location": "Player Jersey - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Six Gun Grill",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Spar",
+      "location": "Player Jersey - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Spar",
+      "location": "Player Jersey - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Spar",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sportpesa",
+      "location": "Player Shorts - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sportpesa",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "VALR",
+      "location": "Player Jersey - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "VALR",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Virgin active",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    }
+  ],
+  "images": [
+    {
+      "type": "example",
+      "filename": "adidas_0.jpg",
+      "brand": "adidas",
+      "location": "Substitute Bib",
+      "sort_order": 0,
+      "thumbnail": "thumbs/thumb_adidas_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_1.jpg",
+      "brand": "adidas",
+      "location": "Player Jersey - front",
+      "sort_order": 1,
+      "thumbnail": "thumbs/thumb_adidas_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_2.jpg",
+      "brand": "adidas",
+      "location": "Player Socks",
+      "sort_order": 2,
+      "thumbnail": "thumbs/thumb_adidas_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_3.jpg",
+      "brand": "adidas",
+      "location": "Player Shorts - Rear",
+      "sort_order": 3,
+      "thumbnail": "thumbs/thumb_adidas_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_4.jpg",
+      "brand": "adidas",
+      "location": "Pitchside LED",
+      "sort_order": 4,
+      "thumbnail": "thumbs/thumb_adidas_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_5.jpg",
+      "brand": "adidas",
+      "location": "Fan Apparel",
+      "sort_order": 5,
+      "thumbnail": "thumbs/thumb_adidas_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "biogen_0.jpg",
+      "brand": "Biogen",
+      "location": "Stadium Signage",
+      "sort_order": 6,
+      "thumbnail": "thumbs/thumb_biogen_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "biogen_1.jpg",
+      "brand": "Biogen",
+      "location": "Stadium Signage",
+      "sort_order": 7,
+      "thumbnail": "thumbs/thumb_biogen_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "brightrock_0.jpg",
+      "brand": "Brightrock",
+      "location": "Player Jersey - Front",
+      "sort_order": 8,
+      "thumbnail": "thumbs/thumb_brightrock_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "brightrock_1.jpg",
+      "brand": "Brightrock",
+      "location": "Player Jersey - Front",
+      "sort_order": 9,
+      "thumbnail": "thumbs/thumb_brightrock_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "brightrock_2.jpg",
+      "brand": "Brightrock",
+      "location": "Stadium Signage",
+      "sort_order": 10,
+      "thumbnail": "thumbs/thumb_brightrock_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "brightrock_3.jpg",
+      "brand": "Brightrock",
+      "location": "Stadium Signage",
+      "sort_order": 11,
+      "thumbnail": "thumbs/thumb_brightrock_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "brightrock_4.jpg",
+      "brand": "Brightrock",
+      "location": "Player Shorts - Rear",
+      "sort_order": 12,
+      "thumbnail": "thumbs/thumb_brightrock_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "brightrock_5.jpg",
+      "brand": "Brightrock",
+      "location": "Pitchsdie Static Signage",
+      "sort_order": 13,
+      "thumbnail": "thumbs/thumb_brightrock_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "brightrock_6.jpg",
+      "brand": "Brightrock",
+      "location": "Pitchside LED",
+      "sort_order": 14,
+      "thumbnail": "thumbs/thumb_brightrock_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cape_town_coct_0.jpg",
+      "brand": "Cape Town (COCT)",
+      "location": "Player Shirt - Shoulder",
+      "sort_order": 15,
+      "thumbnail": "thumbs/thumb_cape_town_coct_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cape_town_coct_1.jpg",
+      "brand": "Cape Town (COCT)",
+      "location": "On Pitch TVGI",
+      "sort_order": 16,
+      "thumbnail": "thumbs/thumb_cape_town_coct_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cape_town_coct_2.jpg",
+      "brand": "Cape Town (COCT)",
+      "location": "Pitchside Static Signage",
+      "sort_order": 17,
+      "thumbnail": "thumbs/thumb_cape_town_coct_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cape_town_coct_3.jpg",
+      "brand": "Cape Town (COCT)",
+      "location": "Pitchside Static Signage",
+      "sort_order": 18,
+      "thumbnail": "thumbs/thumb_cape_town_coct_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cape_town_coct_4.jpg",
+      "brand": "Cape Town (COCT)",
+      "location": "Pitchside Static Signage",
+      "sort_order": 19,
+      "thumbnail": "thumbs/thumb_cape_town_coct_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cape_town_coct_5.jpg",
+      "brand": "Cape Town (COCT)",
+      "location": "Pitchside LED",
+      "sort_order": 20,
+      "thumbnail": "thumbs/thumb_cape_town_coct_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cape_town_coct_6.jpg",
+      "brand": "Cape Town (COCT)",
+      "location": "Pitchside LED",
+      "sort_order": 21,
+      "thumbnail": "thumbs/thumb_cape_town_coct_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_0.jpg",
+      "brand": "DHL",
+      "location": "Flag",
+      "sort_order": 22,
+      "thumbnail": "thumbs/thumb_dhl_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_1.jpg",
+      "brand": "DHL",
+      "location": "Stadium Roof Trim",
+      "sort_order": 23,
+      "thumbnail": "thumbs/thumb_dhl_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_2.jpg",
+      "brand": "DHL",
+      "location": "Stadium Roof Trim",
+      "sort_order": 24,
+      "thumbnail": "thumbs/thumb_dhl_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_3.jpg",
+      "brand": "DHL",
+      "location": "Tunnel Wall Signage",
+      "sort_order": 25,
+      "thumbnail": "thumbs/thumb_dhl_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_4.jpg",
+      "brand": "DHL",
+      "location": "Tunnel Wall Signage",
+      "sort_order": 26,
+      "thumbnail": "thumbs/thumb_dhl_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_5.jpg",
+      "brand": "DHL",
+      "location": "Tunnel Wall Signage",
+      "sort_order": 27,
+      "thumbnail": "thumbs/thumb_dhl_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_6.jpg",
+      "brand": "DHL",
+      "location": "TVGI",
+      "sort_order": 28,
+      "thumbnail": "thumbs/thumb_dhl_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_7.jpg",
+      "brand": "DHL",
+      "location": "TVGI",
+      "sort_order": 29,
+      "thumbnail": "thumbs/thumb_dhl_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_8.jpg",
+      "brand": "DHL",
+      "location": "Player Jersey - Front",
+      "sort_order": 30,
+      "thumbnail": "thumbs/thumb_dhl_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_9.jpg",
+      "brand": "DHL",
+      "location": "Fan Apparel",
+      "sort_order": 31,
+      "thumbnail": "thumbs/thumb_dhl_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_10.jpg",
+      "brand": "DHL",
+      "location": "Fan Apparel",
+      "sort_order": 32,
+      "thumbnail": "thumbs/thumb_dhl_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_11.jpg",
+      "brand": "DHL",
+      "location": "On-Pitch Flag",
+      "sort_order": 33,
+      "thumbnail": "thumbs/thumb_dhl_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_12.jpg",
+      "brand": "DHL",
+      "location": "Backstage Signage",
+      "sort_order": 34,
+      "thumbnail": "thumbs/thumb_dhl_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_13.jpg",
+      "brand": "DHL",
+      "location": "Backstage Signage",
+      "sort_order": 35,
+      "thumbnail": "thumbs/thumb_dhl_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_14.jpg",
+      "brand": "DHL",
+      "location": "Tunnel Banner",
+      "sort_order": 36,
+      "thumbnail": "thumbs/thumb_dhl_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_15.jpg",
+      "brand": "DHL",
+      "location": "Tunnel Floor",
+      "sort_order": 37,
+      "thumbnail": "thumbs/thumb_dhl_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_16.jpg",
+      "brand": "DHL",
+      "location": "Tunnel Floor",
+      "sort_order": 38,
+      "thumbnail": "thumbs/thumb_dhl_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_17.jpg",
+      "brand": "DHL",
+      "location": "Pitch Entry Banner Logo",
+      "sort_order": 39,
+      "thumbnail": "thumbs/thumb_dhl_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_18.jpg",
+      "brand": "DHL",
+      "location": "Cheerleader",
+      "sort_order": 40,
+      "thumbnail": "thumbs/thumb_dhl_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_19.jpg",
+      "brand": "DHL",
+      "location": "Stadium Signage",
+      "sort_order": 41,
+      "thumbnail": "thumbs/thumb_dhl_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_20.jpg",
+      "brand": "DHL",
+      "location": "Stadium Signage",
+      "sort_order": 42,
+      "thumbnail": "thumbs/thumb_dhl_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_21.jpg",
+      "brand": "DHL",
+      "location": "Stadium Signage",
+      "sort_order": 43,
+      "thumbnail": "thumbs/thumb_dhl_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_22.jpg",
+      "brand": "DHL",
+      "location": "Player Jersey - Rear",
+      "sort_order": 44,
+      "thumbnail": "thumbs/thumb_dhl_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_23.jpg",
+      "brand": "DHL",
+      "location": "Player Shirt - Shoulder",
+      "sort_order": 45,
+      "thumbnail": "thumbs/thumb_dhl_23.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_24.jpg",
+      "brand": "DHL",
+      "location": "Player Shorts - Rear",
+      "sort_order": 46,
+      "thumbnail": "thumbs/thumb_dhl_24.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_25.jpg",
+      "brand": "DHL",
+      "location": "Pitchside Static Signage",
+      "sort_order": 47,
+      "thumbnail": "thumbs/thumb_dhl_25.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_26.jpg",
+      "brand": "DHL",
+      "location": "Dugout Seating",
+      "sort_order": 48,
+      "thumbnail": "thumbs/thumb_dhl_26.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_27.jpg",
+      "brand": "DHL",
+      "location": "Pitchside LED",
+      "sort_order": 49,
+      "thumbnail": "thumbs/thumb_dhl_27.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_28.jpg",
+      "brand": "DHL",
+      "location": "Halftime Entertainment Signage",
+      "sort_order": 50,
+      "thumbnail": "thumbs/thumb_dhl_28.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "jetour_0.jpg",
+      "brand": "Jetour",
+      "location": "Stadium Signage",
+      "sort_order": 51,
+      "thumbnail": "thumbs/thumb_jetour_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "jetour_1.jpg",
+      "brand": "Jetour",
+      "location": "Stadium Signage",
+      "sort_order": 52,
+      "thumbnail": "thumbs/thumb_jetour_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "jetour_2.jpg",
+      "brand": "Jetour",
+      "location": "Player Jersey - Rear",
+      "sort_order": 53,
+      "thumbnail": "thumbs/thumb_jetour_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "leuko_0.jpg",
+      "brand": "Leuko",
+      "location": "Stadium Signage",
+      "sort_order": 54,
+      "thumbnail": "thumbs/thumb_leuko_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "leuko_1.jpg",
+      "brand": "Leuko",
+      "location": "Stadium Signage",
+      "sort_order": 55,
+      "thumbnail": "thumbs/thumb_leuko_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "powerade_0.jpg",
+      "brand": "Powerade",
+      "location": "Powerade Bottle",
+      "sort_order": 56,
+      "thumbnail": "thumbs/thumb_powerade_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "powerade_1.jpg",
+      "brand": "Powerade",
+      "location": "Powerade Bottle",
+      "sort_order": 57,
+      "thumbnail": "thumbs/thumb_powerade_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "powerade_2.jpg",
+      "brand": "Powerade",
+      "location": "Powerade Bottle",
+      "sort_order": 58,
+      "thumbnail": "thumbs/thumb_powerade_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "powerade_3.jpg",
+      "brand": "Powerade",
+      "location": "Powerade Barrell",
+      "sort_order": 59,
+      "thumbnail": "thumbs/thumb_powerade_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "red_bull_0.jpg",
+      "brand": "Red Bull",
+      "location": "Player Arm Sleeve",
+      "sort_order": 60,
+      "thumbnail": "thumbs/thumb_red_bull_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "red_bull_1.jpg",
+      "brand": "Red Bull",
+      "location": "Large Redbull Can",
+      "sort_order": 61,
+      "thumbnail": "thumbs/thumb_red_bull_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "six_gun_grill_0.jpg",
+      "brand": "Six Gun Grill",
+      "location": "Player Jersey - Rear",
+      "sort_order": 62,
+      "thumbnail": "thumbs/thumb_six_gun_grill_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "six_gun_grill_1.jpg",
+      "brand": "Six Gun Grill",
+      "location": "Pitchside LED",
+      "sort_order": 63,
+      "thumbnail": "thumbs/thumb_six_gun_grill_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "six_gun_grill_2.jpg",
+      "brand": "Six Gun Grill",
+      "location": "Pitchside LED",
+      "sort_order": 64,
+      "thumbnail": "thumbs/thumb_six_gun_grill_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "spar_0.jpg",
+      "brand": "Spar",
+      "location": "Player Jersey - Front",
+      "sort_order": 65,
+      "thumbnail": "thumbs/thumb_spar_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "spar_1.jpg",
+      "brand": "Spar",
+      "location": "Player Jersey - Rear",
+      "sort_order": 66,
+      "thumbnail": "thumbs/thumb_spar_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "spar_2.jpg",
+      "brand": "Spar",
+      "location": "Player Jersey - Front",
+      "sort_order": 67,
+      "thumbnail": "thumbs/thumb_spar_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "spar_3.jpg",
+      "brand": "Spar",
+      "location": "Pitchside LED",
+      "sort_order": 68,
+      "thumbnail": "thumbs/thumb_spar_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sportpesa_0.jpg",
+      "brand": "Sportpesa",
+      "location": null,
+      "sort_order": 69,
+      "thumbnail": "thumbs/thumb_sportpesa_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sportpesa_1.jpg",
+      "brand": "Sportpesa",
+      "location": "Player Shorts - Rear",
+      "sort_order": 70,
+      "thumbnail": "thumbs/thumb_sportpesa_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sportpesa_2.jpg",
+      "brand": "Sportpesa",
+      "location": "Stadium Signage",
+      "sort_order": 71,
+      "thumbnail": "thumbs/thumb_sportpesa_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sportpesa_3.jpg",
+      "brand": "Sportpesa",
+      "location": "Stadium Signage",
+      "sort_order": 72,
+      "thumbnail": "thumbs/thumb_sportpesa_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sportpesa_4.jpg",
+      "brand": "Sportpesa",
+      "location": "Stadium Signage",
+      "sort_order": 73,
+      "thumbnail": "thumbs/thumb_sportpesa_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "valr_0.jpg",
+      "brand": "VALR",
+      "location": "Player Jersey - Front",
+      "sort_order": 74,
+      "thumbnail": "thumbs/thumb_valr_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "valr_1.jpg",
+      "brand": "VALR",
+      "location": "Player Jersey - Front",
+      "sort_order": 75,
+      "thumbnail": "thumbs/thumb_valr_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "valr_2.jpg",
+      "brand": "VALR",
+      "location": "Stadium Signage",
+      "sort_order": 76,
+      "thumbnail": "thumbs/thumb_valr_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "virgin_active_0.jpg",
+      "brand": "Virgin active",
+      "location": "Stadium Signage",
+      "sort_order": 77,
+      "thumbnail": "thumbs/thumb_virgin_active_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "virgin_active_1.jpg",
+      "brand": "Virgin active",
+      "location": "Stadium Signage",
+      "sort_order": 78,
+      "thumbnail": "thumbs/thumb_virgin_active_1.jpg"
+    }
+  ],
+  "annotation_images": [],
+  "created_at": "2026-11-28T13:14:51.677610"
+}
