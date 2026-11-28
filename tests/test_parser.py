@@ -236,7 +236,7 @@ def test_existing_briefs_still_parse():
 
 
 def test_tracked_brands_layout():
-    """Test parsing of tracked_brands layout (URC2526 style)."""
+    """Test parsing of tracked_brands layout (URC2526 style) with real stripped fixture."""
     print("\n=== Test: Tracked Brands Layout ===")
     
     repo_root = Path(__file__).parent.parent
@@ -266,21 +266,21 @@ def test_tracked_brands_layout():
         with open(brief_json_path, 'r') as f:
             brief_data = json.load(f)
         
-        # Verify counts
-        if len(brief_data['brands']) < 2:
-            print(f"❌ FAILED: Expected at least 2 brands, got {len(brief_data['brands'])}")
+        # Verify counts (real fixture has 15 brands, 32 locations, 65 combos, 119 images)
+        if len(brief_data['brands']) < 10:
+            print(f"❌ FAILED: Expected at least 10 brands, got {len(brief_data['brands'])}")
             return False
         
-        if len(brief_data['locations']) < 2:
-            print(f"❌ FAILED: Expected at least 2 locations, got {len(brief_data['locations'])}")
+        if len(brief_data['locations']) < 20:
+            print(f"❌ FAILED: Expected at least 20 locations, got {len(brief_data['locations'])}")
             return False
         
-        if len(brief_data['combinations']) < 1:
-            print(f"❌ FAILED: Expected at least 1 combination, got {len(brief_data['combinations'])}")
+        if len(brief_data['combinations']) < 50:
+            print(f"❌ FAILED: Expected at least 50 combinations, got {len(brief_data['combinations'])}")
             return False
         
-        if len(brief_data['images']) < 1:
-            print(f"❌ FAILED: Expected at least 1 image, got {len(brief_data['images'])}")
+        if len(brief_data['images']) < 100:
+            print(f"❌ FAILED: Expected at least 100 images, got {len(brief_data['images'])}")
             return False
         
         # Verify combos are NOT full cartesian product
@@ -289,13 +289,14 @@ def test_tracked_brands_layout():
             print(f"❌ FAILED: Combinations ({len(brief_data['combinations'])}) should not be full cartesian product ({cartesian_product_size})")
             return False
         
-        # Verify images have locations mapped
+        # Verify MOST images have locations mapped (expect ~90%+)
         images_with_location = sum(1 for img in brief_data['images'] if img.get('location'))
-        if images_with_location == 0:
-            print(f"❌ FAILED: No images have locations mapped (0/{len(brief_data['images'])})")
+        location_percentage = (images_with_location / len(brief_data['images'])) * 100 if brief_data['images'] else 0
+        if location_percentage < 85:
+            print(f"❌ FAILED: Only {images_with_location}/{len(brief_data['images'])} images ({location_percentage:.1f}%) have locations (expected >= 85%)")
             return False
         
-        # Verify some combos have images
+        # Verify MOST combos have images (expect ~85%+)
         image_combos = set()
         for img in brief_data['images']:
             if img.get('brand') and img.get('location'):
@@ -307,21 +308,25 @@ def test_tracked_brands_layout():
             if combo_key in image_combos:
                 combos_with_images += 1
         
-        if combos_with_images == 0:
-            print(f"❌ FAILED: No combinations have images (0/{len(brief_data['combinations'])})")
+        combo_coverage_percentage = (combos_with_images / len(brief_data['combinations'])) * 100 if brief_data['combinations'] else 0
+        if combo_coverage_percentage < 80:
+            print(f"❌ FAILED: Only {combos_with_images}/{len(brief_data['combinations'])} combos ({combo_coverage_percentage:.1f}%) have images (expected >= 80%)")
             return False
+        
+        images_without_location = len(brief_data['images']) - images_with_location
+        combos_without_images = len(brief_data['combinations']) - combos_with_images
         
         print(f"  ✓ Brands: {len(brief_data['brands'])}")
         print(f"  ✓ Locations: {len(brief_data['locations'])}")
         print(f"  ✓ Combinations: {len(brief_data['combinations'])} (not cartesian: {cartesian_product_size})")
-        print(f"  ✓ Images: {len(brief_data['images'])} ({images_with_location} with location)")
-        print(f"  ✓ Combos with images: {combos_with_images}")
+        print(f"  ✓ Images: {len(brief_data['images'])} ({images_with_location} with location, {images_without_location} without)")
+        print(f"  ✓ Combos with images: {combos_with_images}/{len(brief_data['combinations'])} ({combo_coverage_percentage:.1f}%)")
         print("✅ PASSED")
         return True
 
 
 def test_overview_layout():
-    """Test parsing of overview layout."""
+    """Test parsing of overview layout with real stripped fixture."""
     print("\n=== Test: Overview Layout ===")
     
     repo_root = Path(__file__).parent.parent
@@ -351,21 +356,21 @@ def test_overview_layout():
         with open(brief_json_path, 'r') as f:
             brief_data = json.load(f)
         
-        # Verify counts
-        if len(brief_data['brands']) < 2:
-            print(f"❌ FAILED: Expected at least 2 brands, got {len(brief_data['brands'])}")
+        # Verify counts (real fixture has 15 brands, 29 locations, 53 combos, 79 images)
+        if len(brief_data['brands']) < 10:
+            print(f"❌ FAILED: Expected at least 10 brands, got {len(brief_data['brands'])}")
             return False
         
-        if len(brief_data['locations']) < 1:
-            print(f"❌ FAILED: Expected at least 1 location, got {len(brief_data['locations'])}")
+        if len(brief_data['locations']) < 20:
+            print(f"❌ FAILED: Expected at least 20 locations, got {len(brief_data['locations'])}")
             return False
         
-        if len(brief_data['combinations']) < 1:
-            print(f"❌ FAILED: Expected at least 1 combination, got {len(brief_data['combinations'])}")
+        if len(brief_data['combinations']) < 40:
+            print(f"❌ FAILED: Expected at least 40 combinations, got {len(brief_data['combinations'])}")
             return False
         
-        if len(brief_data['images']) < 1:
-            print(f"❌ FAILED: Expected at least 1 image, got {len(brief_data['images'])}")
+        if len(brief_data['images']) < 70:
+            print(f"❌ FAILED: Expected at least 70 images, got {len(brief_data['images'])}")
             return False
         
         # Verify combos are NOT full cartesian product
@@ -374,13 +379,14 @@ def test_overview_layout():
             print(f"❌ FAILED: Combinations ({len(brief_data['combinations'])}) should not be full cartesian product ({cartesian_product_size})")
             return False
         
-        # Verify images have locations mapped
+        # Verify MOST images have locations mapped (expect ~98%+)
         images_with_location = sum(1 for img in brief_data['images'] if img.get('location'))
-        if images_with_location == 0:
-            print(f"❌ FAILED: No images have locations mapped (0/{len(brief_data['images'])})")
+        location_percentage = (images_with_location / len(brief_data['images'])) * 100 if brief_data['images'] else 0
+        if location_percentage < 95:
+            print(f"❌ FAILED: Only {images_with_location}/{len(brief_data['images'])} images ({location_percentage:.1f}%) have locations (expected >= 95%)")
             return False
         
-        # Verify some combos have images
+        # Verify MOST combos have images (expect ~100%)
         image_combos = set()
         for img in brief_data['images']:
             if img.get('brand') and img.get('location'):
@@ -392,15 +398,19 @@ def test_overview_layout():
             if combo_key in image_combos:
                 combos_with_images += 1
         
-        if combos_with_images == 0:
-            print(f"❌ FAILED: No combinations have images (0/{len(brief_data['combinations'])})")
+        combo_coverage_percentage = (combos_with_images / len(brief_data['combinations'])) * 100 if brief_data['combinations'] else 0
+        if combo_coverage_percentage < 95:
+            print(f"❌ FAILED: Only {combos_with_images}/{len(brief_data['combinations'])} combos ({combo_coverage_percentage:.1f}%) have images (expected >= 95%)")
             return False
+        
+        images_without_location = len(brief_data['images']) - images_with_location
+        combos_without_images = len(brief_data['combinations']) - combos_with_images
         
         print(f"  ✓ Brands: {len(brief_data['brands'])}")
         print(f"  ✓ Locations: {len(brief_data['locations'])}")
         print(f"  ✓ Combinations: {len(brief_data['combinations'])} (not cartesian: {cartesian_product_size})")
-        print(f"  ✓ Images: {len(brief_data['images'])} ({images_with_location} with location)")
-        print(f"  ✓ Combos with images: {combos_with_images}")
+        print(f"  ✓ Images: {len(brief_data['images'])} ({images_with_location} with location, {images_without_location} without)")
+        print(f"  ✓ Combos with images: {combos_with_images}/{len(brief_data['combinations'])} ({combo_coverage_percentage:.1f}%)")
         print("✅ PASSED")
         return True
 
