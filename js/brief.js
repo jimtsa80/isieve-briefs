@@ -558,7 +558,11 @@
         if (!typed) return false;
         if (typed === 'DELETE') return true;
         const title = String(currentBrief.event || '').trim();
-        return Boolean(title && typed === title);
+        // If event is empty, also accept the brief ID as confirmation
+        if (!title) {
+            return typed === currentBrief.id;
+        }
+        return typed === title;
     }
 
     function updateDeleteConfirmButtonState() {
@@ -618,6 +622,7 @@
             );
             const baseTreeSha = commitData.tree.sha;
 
+            // Fetch recursive tree to find all files to delete
             const treeData = await githubApiJson(
                 `/git/trees/${baseTreeSha}?recursive=1&_=${Date.now()}`,
                 token,
@@ -627,6 +632,7 @@
                 throw new Error('Repository tree response was truncated; cannot safely delete via API.');
             }
 
+            // Update index.json
             const indexFile = await githubGetFile('briefs/index.json', token);
             const indexList = JSON.parse(decodeBase64Utf8(indexFile.content));
             const nextIndex = Array.isArray(indexList)
@@ -642,19 +648,24 @@
                 })
             });
 
-            const newTree = [];
+            // Build tree updates: use base_tree and set sha: null for deletions
+            const treeUpdates = [];
+            
+            // Mark all brief files for deletion (sha: null)
             for (const item of treeData.tree) {
                 if (item.type === 'tree') continue;
-                if (item.path === folderExact || item.path.startsWith(folderPrefix)) continue;
-                if (item.path === 'briefs/index.json') continue;
-                newTree.push({
-                    path: item.path,
-                    mode: item.mode,
-                    type: item.type,
-                    sha: item.sha
-                });
+                if (item.path === folderExact || item.path.startsWith(folderPrefix)) {
+                    treeUpdates.push({
+                        path: item.path,
+                        mode: item.mode,
+                        type: item.type,
+                        sha: null
+                    });
+                }
             }
-            newTree.push({
+            
+            // Update index.json
+            treeUpdates.push({
                 path: 'briefs/index.json',
                 mode: '100644',
                 type: 'blob',
@@ -663,7 +674,10 @@
 
             const newTreeData = await githubApiJson('/git/trees', token, {
                 method: 'POST',
-                body: JSON.stringify({ tree: newTree })
+                body: JSON.stringify({ 
+                    base_tree: baseTreeSha,
+                    tree: treeUpdates 
+                })
             });
 
             const newCommit = await githubApiJson('/git/commits', token, {
@@ -697,7 +711,9 @@
         if (!currentBrief || isDeletingBrief) return;
         const input = document.getElementById('deleteConfirmInput');
         if (!input || !isDeleteConfirmationValid(input.value)) {
-            setDeleteStatus('Please type the brief title or DELETE to confirm.', 'error');
+            const title = String(currentBrief.event || '').trim();
+            const confirmText = title ? `the brief title "${title}"` : `the brief ID "${currentBrief.id}"`;
+            setDeleteStatus(`Please type ${confirmText} or DELETE to confirm.`, 'error');
             return;
         }
 

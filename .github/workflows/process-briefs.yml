@@ -20,6 +20,14 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
+      
+      - name: Fetch and sync to latest main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+          echo "Synced to latest main ($(git rev-parse HEAD))"
 
       - name: Set up Python
         uses: actions/setup-python@v5
