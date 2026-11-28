@@ -753,15 +753,21 @@ def parse_brand_sheets(wb, filepath, brands, brief_dir):
                                     # For summary layout: check asset_col_idx
                                     if len(row_data) > asset_col_idx and row_data[asset_col_idx]:
                                         location_name = normalize_whitespace(row_data[asset_col_idx])
-                                    # For new layouts: check column A (index 0)
-                                    elif len(row_data) > 0 and row_data[0]:
-                                        loc_str = str(row_data[0]).strip()
-                                        # Only use if it looks like a location (not numeric, not too short)
-                                        try:
-                                            float(loc_str)
-                                        except ValueError:
-                                            if len(loc_str) > 2 and not ('_URC_' in loc_str or loc_str.startswith('000')):
-                                                location_name = normalize_whitespace(row_data[0])
+                                    # For new layouts: search upward in column A for nearest non-numeric text label
+                                    else:
+                                        # Search upward from anchor row to find location label (up to 50 rows)
+                                        for search_row_idx in range(from_row, max(-1, from_row - 50), -1):
+                                            if search_row_idx >= 0 and search_row_idx < len(rows):
+                                                search_row_data = rows[search_row_idx]
+                                                if len(search_row_data) > 0 and search_row_data[0]:
+                                                    loc_str = str(search_row_data[0]).strip()
+                                                    if loc_str:
+                                                        # Skip numeric IDs (like '000005', '1763', '005164')
+                                                        is_numeric = loc_str.replace('.', '', 1).isdigit()
+                                                        # Skip very short strings
+                                                        if not is_numeric and len(loc_str) > 2:
+                                                            location_name = normalize_whitespace(search_row_data[0])
+                                                            break
 
                                 images.append({
                                     'type': 'example',
