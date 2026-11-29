@@ -1,0 +1,924 @@
+{
+  "id": "brief-20261129105758",
+  "client": "",
+  "event": "Sharks XV vs Bulls",
+  "competition": null,
+  "sport": null,
+  "broadcaster": "Stan",
+  "date_start": "2026-08-29",
+  "date_end": null,
+  "notes": null,
+  "rules": null,
+  "source_clips": [
+    "20260829_SharksXVvsBulls_Stan_0315/",
+    "20260822_SharksXVvsLions_Stan_0315/",
+    "068219_URC_Sharks vs Lions_2025-26/"
+  ],
+  "brands": [
+    "Hollywoodbets",
+    "Reebok",
+    "Spar",
+    "Cell C",
+    "VW",
+    "Red Bull",
+    "Southern Sun",
+    "Outworx",
+    "AGL",
+    "Steelbank",
+    "Robertsons",
+    "Durban Tourism",
+    "Woodford Car Hire",
+    "Stallion Securities",
+    "Mascot",
+    "Aquelle"
+  ],
+  "locations": [
+    "Club Lockup Logo",
+    "Fan Apparel",
+    "Sharks-Fan Apparel",
+    "Tunnel Branding",
+    "Player Shirt - Front",
+    "Player Shirt - Shoulder",
+    "Player Shirt - Rear",
+    "Goal Post Pad",
+    "LED Board",
+    "Player Shorts - Rear",
+    "Second Tier LED Board",
+    "Coaches Box",
+    "A frame signage",
+    "Stadium Seat Covers",
+    "Stadium Signage",
+    "Upper Tier Stadium Signage",
+    "Pitchside Static Signage",
+    "Player Shorts - Front",
+    "Player Shorts - Side",
+    "Scoreboard",
+    "Player Shirt - Side",
+    "Stadium Roof Trim",
+    "Sublimated Speed Fencing",
+    "Aquelle",
+    "Big Screen Banner",
+    "Player Jersey - Side"
+  ],
+  "combinations": [
+    {
+      "brand": "Hollywoodbets",
+      "location": "Club Lockup Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Reebok",
+      "location": "Fan Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Spar",
+      "location": "Sharks-Fan Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hollywoodbets",
+      "location": "Tunnel Branding",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hollywoodbets",
+      "location": "Player Shirt - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Reebok",
+      "location": "Player Shirt - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Spar",
+      "location": "Player Shirt - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cell C",
+      "location": "Player Shirt - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "VW",
+      "location": "Player Shirt - Shoulder",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cell C",
+      "location": "Player Shirt - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hollywoodbets",
+      "location": "Goal Post Pad",
+      "auto_closed": false
+    },
+    {
+      "brand": "Red Bull",
+      "location": "LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hollywoodbets",
+      "location": "Player Shorts - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Reebok",
+      "location": "LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Spar",
+      "location": "Second Tier LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "VW",
+      "location": "LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hollywoodbets",
+      "location": "Coaches Box",
+      "auto_closed": false
+    },
+    {
+      "brand": "Southern Sun",
+      "location": "A frame signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hollywoodbets",
+      "location": "Stadium Seat Covers",
+      "auto_closed": false
+    },
+    {
+      "brand": "Spar",
+      "location": "Stadium Seat Covers",
+      "auto_closed": false
+    },
+    {
+      "brand": "VW",
+      "location": "Stadium Seat Covers",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cell C",
+      "location": "LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Southern Sun",
+      "location": "Second Tier LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hollywoodbets",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Outworx",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hollywoodbets",
+      "location": "Player Shirt - Shoulder",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hollywoodbets",
+      "location": "Upper Tier Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "AGL",
+      "location": "Stadium Seat Covers",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hollywoodbets",
+      "location": "Player Shirt - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Steelbank",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Spar",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false,
+      "notes": "N/A"
+    },
+    {
+      "brand": "Cell C",
+      "location": "Stadium Seat Covers",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hollywoodbets",
+      "location": "LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "AGL",
+      "location": "Player Shorts - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "VW",
+      "location": "Second Tier LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hollywoodbets",
+      "location": "A frame signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Reebok",
+      "location": "Player Shorts - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Reebok",
+      "location": "Second Tier LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Robertsons",
+      "location": "LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Durban Tourism",
+      "location": "LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Woodford Car Hire",
+      "location": "Second Tier LED Board",
+      "auto_closed": false,
+      "notes": "Don't think this exists"
+    },
+    {
+      "brand": "Robertsons",
+      "location": "Player Shorts - Side",
+      "auto_closed": false
+    },
+    {
+      "brand": "Stallion Securities",
+      "location": "Player Shorts - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hollywoodbets",
+      "location": "Scoreboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Durban Tourism",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Durban Tourism",
+      "location": "Player Shirt - Side",
+      "auto_closed": false,
+      "notes": "Don't think this exists/ sam as finish arch"
+    },
+    {
+      "brand": "Hollywoodbets",
+      "location": "Stadium Roof Trim",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hollywoodbets",
+      "location": "Fan Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "AGL",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false,
+      "notes": "KM instead"
+    },
+    {
+      "brand": "AGL",
+      "location": "LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "VW",
+      "location": "Sublimated Speed Fencing",
+      "auto_closed": false
+    },
+    {
+      "brand": "Robertsons",
+      "location": "Sublimated Speed Fencing",
+      "auto_closed": false
+    },
+    {
+      "brand": "Reebok",
+      "location": "Sublimated Speed Fencing",
+      "auto_closed": false,
+      "notes": "Don't think this exists"
+    },
+    {
+      "brand": "Cell C",
+      "location": "Sublimated Speed Fencing",
+      "auto_closed": false
+    },
+    {
+      "brand": "Woodford Car Hire",
+      "location": "Sublimated Speed Fencing",
+      "auto_closed": false
+    },
+    {
+      "brand": "Mascot",
+      "location": "Sublimated Speed Fencing",
+      "auto_closed": false
+    },
+    {
+      "brand": "Mascot",
+      "location": "Aquelle",
+      "auto_closed": false
+    },
+    {
+      "brand": "Aquelle",
+      "location": "Sublimated Speed Fencing",
+      "auto_closed": false
+    },
+    {
+      "brand": "Outworx",
+      "location": "Big Screen Banner",
+      "auto_closed": false
+    },
+    {
+      "brand": "Southern Sun",
+      "location": "Stadium Seat Covers",
+      "auto_closed": false
+    },
+    {
+      "brand": "Durban Tourism",
+      "location": "Player Jersey - Side",
+      "auto_closed": false
+    }
+  ],
+  "images": [
+    {
+      "type": "example",
+      "filename": "hollywoodbets_0.jpg",
+      "brand": "Hollywoodbets",
+      "location": "Club Lockup Logo",
+      "sort_order": 0,
+      "thumbnail": "thumbs/thumb_hollywoodbets_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hollywoodbets_1.jpg",
+      "brand": "Hollywoodbets",
+      "location": "Tunnel Branding",
+      "sort_order": 1,
+      "thumbnail": "thumbs/thumb_hollywoodbets_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hollywoodbets_2.jpg",
+      "brand": "Hollywoodbets",
+      "location": "Player Shirt - Front",
+      "sort_order": 2,
+      "thumbnail": "thumbs/thumb_hollywoodbets_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hollywoodbets_3.jpg",
+      "brand": "Hollywoodbets",
+      "location": "Goal Post Pad",
+      "sort_order": 3,
+      "thumbnail": "thumbs/thumb_hollywoodbets_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hollywoodbets_4.jpg",
+      "brand": "Hollywoodbets",
+      "location": "Player Shorts - Rear",
+      "sort_order": 4,
+      "thumbnail": "thumbs/thumb_hollywoodbets_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hollywoodbets_5.jpg",
+      "brand": "Hollywoodbets",
+      "location": "Coaches Box",
+      "sort_order": 5,
+      "thumbnail": "thumbs/thumb_hollywoodbets_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hollywoodbets_6.jpg",
+      "brand": "Hollywoodbets",
+      "location": "Stadium Seat Covers",
+      "sort_order": 6,
+      "thumbnail": "thumbs/thumb_hollywoodbets_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hollywoodbets_7.jpg",
+      "brand": "Hollywoodbets",
+      "location": "Stadium Signage",
+      "sort_order": 7,
+      "thumbnail": "thumbs/thumb_hollywoodbets_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hollywoodbets_8.jpg",
+      "brand": "Hollywoodbets",
+      "location": "Player Shirt - Shoulder",
+      "sort_order": 8,
+      "thumbnail": "thumbs/thumb_hollywoodbets_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hollywoodbets_9.jpg",
+      "brand": "Hollywoodbets",
+      "location": "Upper Tier Stadium Signage",
+      "sort_order": 9,
+      "thumbnail": "thumbs/thumb_hollywoodbets_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hollywoodbets_10.jpg",
+      "brand": "Hollywoodbets",
+      "location": "Player Shirt - Rear",
+      "sort_order": 10,
+      "thumbnail": "thumbs/thumb_hollywoodbets_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hollywoodbets_11.jpg",
+      "brand": "Hollywoodbets",
+      "location": "LED Board",
+      "sort_order": 11,
+      "thumbnail": "thumbs/thumb_hollywoodbets_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hollywoodbets_12.jpg",
+      "brand": "Hollywoodbets",
+      "location": "Player Shorts - Rear",
+      "sort_order": 12,
+      "thumbnail": "thumbs/thumb_hollywoodbets_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hollywoodbets_13.jpg",
+      "brand": "Hollywoodbets",
+      "location": "A frame signage",
+      "sort_order": 13,
+      "thumbnail": "thumbs/thumb_hollywoodbets_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hollywoodbets_14.jpg",
+      "brand": "Hollywoodbets",
+      "location": "Scoreboard",
+      "sort_order": 14,
+      "thumbnail": "thumbs/thumb_hollywoodbets_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hollywoodbets_15.jpg",
+      "brand": "Hollywoodbets",
+      "location": "Stadium Roof Trim",
+      "sort_order": 15,
+      "thumbnail": "thumbs/thumb_hollywoodbets_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hollywoodbets_16.jpg",
+      "brand": "Hollywoodbets",
+      "location": "Fan Apparel",
+      "sort_order": 16,
+      "thumbnail": "thumbs/thumb_hollywoodbets_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hollywoodbets_17.jpg",
+      "brand": "Hollywoodbets",
+      "location": "A frame signage",
+      "sort_order": 17,
+      "thumbnail": "thumbs/thumb_hollywoodbets_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hollywoodbets_18.jpg",
+      "brand": "Hollywoodbets",
+      "location": "Scoreboard",
+      "sort_order": 18,
+      "thumbnail": "thumbs/thumb_hollywoodbets_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hollywoodbets_19.jpg",
+      "brand": "Hollywoodbets",
+      "location": "Big Screen Banner",
+      "sort_order": 19,
+      "thumbnail": "thumbs/thumb_hollywoodbets_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "reebok_0.jpg",
+      "brand": "Reebok",
+      "location": "Fan Apparel",
+      "sort_order": 20,
+      "thumbnail": "thumbs/thumb_reebok_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "reebok_1.jpg",
+      "brand": "Reebok",
+      "location": "Player Shirt - Front",
+      "sort_order": 21,
+      "thumbnail": "thumbs/thumb_reebok_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "reebok_2.jpg",
+      "brand": "Reebok",
+      "location": "LED Board",
+      "sort_order": 22,
+      "thumbnail": "thumbs/thumb_reebok_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "reebok_3.jpg",
+      "brand": "Reebok",
+      "location": "Player Shorts - Front",
+      "sort_order": 23,
+      "thumbnail": "thumbs/thumb_reebok_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "reebok_4.jpg",
+      "brand": "Reebok",
+      "location": "Second Tier LED Board",
+      "sort_order": 24,
+      "thumbnail": "thumbs/thumb_reebok_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "reebok_5.jpg",
+      "brand": "Reebok",
+      "location": "Sublimated Speed Fencing",
+      "sort_order": 25,
+      "thumbnail": "thumbs/thumb_reebok_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "spar_0.jpg",
+      "brand": "Spar",
+      "location": "Sharks-Fan Apparel",
+      "sort_order": 26,
+      "thumbnail": "thumbs/thumb_spar_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "spar_1.jpg",
+      "brand": "Spar",
+      "location": "Player Shirt - Front",
+      "sort_order": 27,
+      "thumbnail": "thumbs/thumb_spar_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "spar_2.jpg",
+      "brand": "Spar",
+      "location": "Second Tier LED Board",
+      "sort_order": 28,
+      "thumbnail": "thumbs/thumb_spar_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "spar_3.jpg",
+      "brand": "Spar",
+      "location": "Stadium Seat Covers",
+      "sort_order": 29,
+      "thumbnail": "thumbs/thumb_spar_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "spar_4.jpg",
+      "brand": "Spar",
+      "location": "Pitchside Static Signage",
+      "sort_order": 30,
+      "thumbnail": "thumbs/thumb_spar_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cell_c_0.jpg",
+      "brand": "Cell C",
+      "location": "Player Shirt - Front",
+      "sort_order": 31,
+      "thumbnail": "thumbs/thumb_cell_c_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cell_c_1.jpg",
+      "brand": "Cell C",
+      "location": "Player Shirt - Rear",
+      "sort_order": 32,
+      "thumbnail": "thumbs/thumb_cell_c_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cell_c_2.jpg",
+      "brand": "Cell C",
+      "location": "LED Board",
+      "sort_order": 33,
+      "thumbnail": "thumbs/thumb_cell_c_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cell_c_3.jpg",
+      "brand": "Cell C",
+      "location": "Stadium Seat Covers",
+      "sort_order": 34,
+      "thumbnail": "thumbs/thumb_cell_c_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cell_c_4.jpg",
+      "brand": "Cell C",
+      "location": "Sublimated Speed Fencing",
+      "sort_order": 35,
+      "thumbnail": "thumbs/thumb_cell_c_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cell_c_5.jpg",
+      "brand": "Cell C",
+      "location": "Mascot",
+      "sort_order": 36,
+      "thumbnail": "thumbs/thumb_cell_c_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "vw_0.jpg",
+      "brand": "VW",
+      "location": "Player Shirt - Shoulder",
+      "sort_order": 37,
+      "thumbnail": "thumbs/thumb_vw_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "vw_1.jpg",
+      "brand": "VW",
+      "location": "LED Board",
+      "sort_order": 38,
+      "thumbnail": "thumbs/thumb_vw_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "vw_2.jpg",
+      "brand": "VW",
+      "location": "Stadium Seat Covers",
+      "sort_order": 39,
+      "thumbnail": "thumbs/thumb_vw_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "vw_3.jpg",
+      "brand": "VW",
+      "location": "LED Board",
+      "sort_order": 40,
+      "thumbnail": "thumbs/thumb_vw_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "vw_4.jpg",
+      "brand": "VW",
+      "location": "Second Tier LED Board",
+      "sort_order": 41,
+      "thumbnail": "thumbs/thumb_vw_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "vw_5.jpg",
+      "brand": "VW",
+      "location": "Sublimated Speed Fencing",
+      "sort_order": 42,
+      "thumbnail": "thumbs/thumb_vw_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "red_bull_0.jpg",
+      "brand": "Red Bull",
+      "location": "LED Board",
+      "sort_order": 43,
+      "thumbnail": "thumbs/thumb_red_bull_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "southern_sun_0.jpg",
+      "brand": "Southern Sun",
+      "location": "A frame signage",
+      "sort_order": 44,
+      "thumbnail": "thumbs/thumb_southern_sun_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "southern_sun_1.jpg",
+      "brand": "Southern Sun",
+      "location": "Second Tier LED Board",
+      "sort_order": 45,
+      "thumbnail": "thumbs/thumb_southern_sun_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "southern_sun_2.jpg",
+      "brand": "Southern Sun",
+      "location": "A frame signage",
+      "sort_order": 46,
+      "thumbnail": "thumbs/thumb_southern_sun_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "southern_sun_3.jpg",
+      "brand": "Southern Sun",
+      "location": "Stadium Seat Covers",
+      "sort_order": 47,
+      "thumbnail": "thumbs/thumb_southern_sun_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "outworx_0.jpg",
+      "brand": "Outworx",
+      "location": "Stadium Signage",
+      "sort_order": 48,
+      "thumbnail": "thumbs/thumb_outworx_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "agl_0.jpg",
+      "brand": "AGL",
+      "location": "Stadium Seat Covers",
+      "sort_order": 49,
+      "thumbnail": "thumbs/thumb_agl_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "agl_1.jpg",
+      "brand": "AGL",
+      "location": "Player Shorts - Rear",
+      "sort_order": 50,
+      "thumbnail": "thumbs/thumb_agl_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "agl_2.jpg",
+      "brand": "AGL",
+      "location": "Pitchside Static Signage",
+      "sort_order": 51,
+      "thumbnail": "thumbs/thumb_agl_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "agl_3.jpg",
+      "brand": "AGL",
+      "location": "LED Board",
+      "sort_order": 52,
+      "thumbnail": "thumbs/thumb_agl_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "steelbank_0.jpg",
+      "brand": "Steelbank",
+      "location": "Stadium Signage",
+      "sort_order": 53,
+      "thumbnail": "thumbs/thumb_steelbank_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "steelbank_1.jpg",
+      "brand": "Steelbank",
+      "location": "Stadium Signage",
+      "sort_order": 54,
+      "thumbnail": "thumbs/thumb_steelbank_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "steelbank_2.jpg",
+      "brand": "Steelbank",
+      "location": "Stadium Signage",
+      "sort_order": 55,
+      "thumbnail": "thumbs/thumb_steelbank_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "robertsons_0.jpg",
+      "brand": "Robertsons",
+      "location": "LED Board",
+      "sort_order": 56,
+      "thumbnail": "thumbs/thumb_robertsons_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "robertsons_1.jpg",
+      "brand": "Robertsons",
+      "location": "Player Shorts - Side",
+      "sort_order": 57,
+      "thumbnail": "thumbs/thumb_robertsons_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "robertsons_2.jpg",
+      "brand": "Robertsons",
+      "location": "Sublimated Speed Fencing",
+      "sort_order": 58,
+      "thumbnail": "thumbs/thumb_robertsons_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "durban_tourism_0.jpg",
+      "brand": "Durban Tourism",
+      "location": "LED Board",
+      "sort_order": 59,
+      "thumbnail": "thumbs/thumb_durban_tourism_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "durban_tourism_1.jpg",
+      "brand": "Durban Tourism",
+      "location": "Pitchside Static Signage",
+      "sort_order": 60,
+      "thumbnail": "thumbs/thumb_durban_tourism_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "durban_tourism_2.jpg",
+      "brand": "Durban Tourism",
+      "location": "Player Shirt - Side",
+      "sort_order": 61,
+      "thumbnail": "thumbs/thumb_durban_tourism_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "durban_tourism_3.jpg",
+      "brand": "Durban Tourism",
+      "location": "Player Jersey - Side",
+      "sort_order": 62,
+      "thumbnail": "thumbs/thumb_durban_tourism_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "woodford_car_hire_0.jpg",
+      "brand": "Woodford Car Hire",
+      "location": "Second Tier LED Board",
+      "sort_order": 63,
+      "thumbnail": "thumbs/thumb_woodford_car_hire_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "woodford_car_hire_1.jpg",
+      "brand": "Woodford Car Hire",
+      "location": "Sublimated Speed Fencing",
+      "sort_order": 64,
+      "thumbnail": "thumbs/thumb_woodford_car_hire_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "stallion_securities_0.jpg",
+      "brand": "Stallion Securities",
+      "location": "Player Shorts - Rear",
+      "sort_order": 65,
+      "thumbnail": "thumbs/thumb_stallion_securities_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "aquelle_0.jpg",
+      "brand": "Aquelle",
+      "location": "Sublimated Speed Fencing",
+      "sort_order": 66,
+      "thumbnail": "thumbs/thumb_aquelle_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "aquelle_1.jpg",
+      "brand": "Aquelle",
+      "location": "Mascot",
+      "sort_order": 67,
+      "thumbnail": "thumbs/thumb_aquelle_1.jpg"
+    }
+  ],
+  "annotation_images": [],
+  "created_at": "2026-11-29T10:58:20.050890",
+  "source_file_sha256": "584b12f2fdcae9a4576e834e97085715f7377bdb9aee4cb53ee7ddc0159aacab"
+}
