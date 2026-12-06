@@ -1,0 +1,6965 @@
+{
+  "id": "brief-20261206111453",
+  "client": "",
+  "event": "",
+  "competition": null,
+  "sport": null,
+  "broadcaster": null,
+  "date_start": null,
+  "date_end": null,
+  "notes": null,
+  "rules": null,
+  "source_clips": null,
+  "brands": [
+    "TAB",
+    "Lexus",
+    "Crown",
+    "Schweppes",
+    "Howden",
+    "Cirka",
+    "G.H. Mumm",
+    "Channel 9",
+    "Inglis",
+    "Yulong",
+    "TCL",
+    "Asahi",
+    "McDonalds",
+    "Coolmore",
+    "Darley",
+    "Sharp EIT",
+    "World Pool",
+    "Victoria Racing Club",
+    "Melbourne Cup Carnival",
+    "ABC Bullion",
+    "De Bortoli",
+    "Sigma",
+    "Hong Kong Jockey Club",
+    "Smirnoff",
+    "Herald Sun",
+    "DiDi",
+    "Evergreen Turf",
+    "Don Julio",
+    "St Remio",
+    "Red Bull",
+    "World Horse Racing"
+  ],
+  "locations": [
+    "1400m Mark Signage",
+    "2000m Mark Signage",
+    "600m Mark Signage",
+    "800m Mark Signage",
+    "A-Frame Signage",
+    "Balustrade",
+    "Barrier Attendant Helmet",
+    "Barrier Attendant Vest",
+    "Cap",
+    "Car",
+    "Clocktower Signage",
+    "Clubhouse Roof",
+    "Desk - Mounting Yard",
+    "Fashion on the Field Card",
+    "Fashion on the Field Marquee Backdrop",
+    "Fashion on the field Marquee Backdrop",
+    "Fashion on the Field Winner Sash",
+    "Fashions on the Field",
+    "Flag",
+    "Helicopter",
+    "Helicopter Sign",
+    "Mounting Yard Arch",
+    "Mounting Yard Barrier Covers",
+    "Mounting Yard Grass Signage",
+    "Mounting Yard LED Gate Signage",
+    "Precinct Signage",
+    "Presentation Lectern",
+    "Presenter Desk",
+    "Reporter Microphone",
+    "Roof",
+    "Saddle Cloth",
+    "Starting Stalls Signage",
+    "Superscreen LED",
+    "Virtual - Top of Starting Stalls",
+    "Strapper Vest",
+    "Winning Horse Rug",
+    "Winning Post Signage",
+    "Trophy Table",
+    "Trophy",
+    "Stage",
+    "Umbrella",
+    "TVGI - Clock",
+    "TVGI Text - Race Name",
+    "Studio",
+    "Superscreen LED - Experience Amazing",
+    "Winning Post Enclosure",
+    "TVGI - Logo",
+    "Virtual Home Straight - Experience Amazing",
+    "Track Railing",
+    "Superscreen Billboard",
+    "Trackside Signage - Wall",
+    "Virtual Home Straight",
+    "Virtual Home Straight - The Carnival Continues at Crown",
+    "Superscreen LED - The Carnival Continues at Crown",
+    "Winner Sash",
+    "TVGI - Text",
+    "Superscreen LED - Insuring Greatness",
+    "Superscreen Billboard - Insuring Greatness",
+    "Virtual Home Straight - Insuring Greatness",
+    "TVGI - Finish Line",
+    "Superscreen LED - At The Centre of the Solution",
+    "Superscreen LED - Innovation For Every Room in the House",
+    "Virtual Grass Sign - Behind Starting Stalls",
+    "Winning Post Arch",
+    "Superscreen LED - Limoncello Spritz",
+    "Glass",
+    "Entrance pennants",
+    "Precint Signage",
+    "Tractor",
+    "SuperScreen LED"
+  ],
+  "combinations": [
+    {
+      "brand": "TAB",
+      "location": "1400m Mark Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "2000m Mark Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "2000m Mark Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "600m Mark Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "800m Mark Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "800m Mark Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "800m Mark Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Schweppes",
+      "location": "800m Mark Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "800m Mark Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cirka",
+      "location": "800m Mark Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "G.H. Mumm",
+      "location": "800m Mark Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Channel 9",
+      "location": "800m Mark Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Inglis",
+      "location": "800m Mark Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Yulong",
+      "location": "800m Mark Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "TCL",
+      "location": "800m Mark Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "800m Mark Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "McDonalds",
+      "location": "800m Mark Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "A-Frame Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "A-Frame Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Schweppes",
+      "location": "A-Frame Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "A-Frame Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "G.H. Mumm",
+      "location": "A-Frame Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Channel 9",
+      "location": "A-Frame Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coolmore",
+      "location": "A-Frame Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Darley",
+      "location": "A-Frame Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Inglis",
+      "location": "A-Frame Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "A-Frame Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "A-Frame Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "TCL",
+      "location": "A-Frame Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sharp EIT",
+      "location": "A-Frame Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Pool",
+      "location": "A-Frame Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "McDonalds",
+      "location": "Balustrade",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Barrier Attendant Helmet",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Barrier Attendant Helmet",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Barrier Attendant Helmet",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Barrier Attendant Helmet",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Barrier Attendant Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Barrier Attendant Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Barrier Attendant Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Barrier Attendant Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Cap",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Car",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Clocktower Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Clubhouse Roof",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Desk - Mounting Yard",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Desk - Mounting Yard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Desk - Mounting Yard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Desk - Mounting Yard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Victoria Racing Club",
+      "location": "Desk - Mounting Yard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Melbourne Cup Carnival",
+      "location": "Desk - Mounting Yard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Fashion on the Field Card",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Fashion on the Field Card",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Fashion on the Field Marquee Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Fashion on the Field Marquee Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Fashion on the field Marquee Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "Schweppes",
+      "location": "Fashion on the Field Marquee Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "ABC Bullion",
+      "location": "Fashion on the field Marquee Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "TCL",
+      "location": "Fashion on the Field Marquee Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "De Bortoli",
+      "location": "Fashion on the Field Marquee Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Fashion on the Field Winner Sash",
+      "auto_closed": false
+    },
+    {
+      "brand": "Melbourne Cup Carnival",
+      "location": "Fashion on the Field Winner Sash",
+      "auto_closed": false
+    },
+    {
+      "brand": "Victoria Racing Club",
+      "location": "Fashions on the Field",
+      "auto_closed": false
+    },
+    {
+      "brand": "Melbourne Cup Carnival",
+      "location": "Fashions on the Field",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Flag",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Helicopter",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Helicopter Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Mounting Yard Arch",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Mounting Yard Arch",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Mounting Yard Arch",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Mounting Yard Arch",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Mounting Yard Barrier Covers",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Mounting Yard Barrier Covers",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Mounting Yard Barrier Covers",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Mounting Yard Barrier Covers",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Mounting Yard Grass Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Mounting Yard Grass Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Mounting Yard Grass Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Mounting Yard Grass Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Channel 9",
+      "location": "Mounting Yard Grass Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Victoria Racing Club",
+      "location": "Mounting Yard Grass Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "Mounting Yard Grass Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Melbourne Cup Carnival",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Schweppes",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "G.H. Mumm",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Channel 9",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "ABC Bullion",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coolmore",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Darley",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Inglis",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "TCL",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sigma",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sharp EIT",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hong Kong Jockey Club",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Pool",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Precinct Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Precinct Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Precinct Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "G.H. Mumm",
+      "location": "Precinct Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Channel 9",
+      "location": "Precinct Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "McDonalds",
+      "location": "Precinct Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Smirnoff",
+      "location": "Precinct Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "De Bortoli",
+      "location": "Precinct Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Presenter Desk",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Reporter Microphone",
+      "auto_closed": false
+    },
+    {
+      "brand": "Melbourne Cup Carnival",
+      "location": "Reporter Microphone",
+      "auto_closed": false
+    },
+    {
+      "brand": "Victoria Racing Club",
+      "location": "Reporter Microphone",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Roof",
+      "auto_closed": false
+    },
+    {
+      "brand": "Victoria Racing Club",
+      "location": "Roof",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "Victoria Racing Club",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "Schweppes",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "G.H. Mumm",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "Channel 9",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "ABC Bullion",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coolmore",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "Darley",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "Inglis",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cirka",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "Victoria Racing Club",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "Superscreen LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Virtual - Top of Starting Stalls",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Winning Horse Rug",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Virtual - Top of Starting Stalls",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Inglis",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cirka",
+      "location": "Superscreen LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Stage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Umbrella",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "TVGI - Clock",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Studio",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Superscreen LED - Experience Amazing",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Winning Post Enclosure",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Virtual Home Straight - Experience Amazing",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Umbrella",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Track Railing",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Studio",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Trackside Signage - Wall",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Virtual Home Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Studio",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Schweppes",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Virtual Home Straight - The Carnival Continues at Crown",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Superscreen LED - The Carnival Continues at Crown",
+      "auto_closed": false
+    },
+    {
+      "brand": "G.H. Mumm",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Schweppes",
+      "location": "TVGI Text - Race Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "Schweppes",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Schweppes",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Schweppes",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Schweppes",
+      "location": "Winner Sash",
+      "auto_closed": false
+    },
+    {
+      "brand": "Schweppes",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Schweppes",
+      "location": "TVGI - Text",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Superscreen LED - Insuring Greatness",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Superscreen Billboard - Insuring Greatness",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Studio",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Channel 9",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "ABC Bullion",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Virtual Home Straight - Insuring Greatness",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "TVGI - Finish Line",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Winning Horse Rug",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coolmore",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Virtual Home Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cirka",
+      "location": "Superscreen LED - At The Centre of the Solution",
+      "auto_closed": false
+    },
+    {
+      "brand": "Darley",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Inglis",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "G.H. Mumm",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "G.H. Mumm",
+      "location": "TVGI Text - Race Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "G.H. Mumm",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "G.H. Mumm",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "G.H. Mumm",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Channel 9",
+      "location": "Studio",
+      "auto_closed": false
+    },
+    {
+      "brand": "Channel 9",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Channel 9",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Channel 9",
+      "location": "Virtual Home Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "Channel 9",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Channel 9",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sharp EIT",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "TCL",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Virtual - Top of Starting Stalls",
+      "auto_closed": false
+    },
+    {
+      "brand": "TCL",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "TCL",
+      "location": "Superscreen LED - Innovation For Every Room in the House",
+      "auto_closed": false
+    },
+    {
+      "brand": "ABC Bullion",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "ABC Bullion",
+      "location": "TVGI Text - Race Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "ABC Bullion",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "ABC Bullion",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "ABC Bullion",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "ABC Bullion",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coolmore",
+      "location": "TVGI Text - Race Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coolmore",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coolmore",
+      "location": "TVGI - Text",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coolmore",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Virtual - Top of Starting Stalls",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coolmore",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coolmore",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Darley",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Darley",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Darley",
+      "location": "TVGI Text - Race Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "Darley",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Darley",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Inglis",
+      "location": "TVGI Text - Race Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "Inglis",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Inglis",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Channel 9",
+      "location": "Virtual - Top of Starting Stalls",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Virtual Grass Sign - Behind Starting Stalls",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Virtual Grass Sign - Behind Starting Stalls",
+      "auto_closed": false
+    },
+    {
+      "brand": "Victoria Racing Club",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Victoria Racing Club",
+      "location": "Studio",
+      "auto_closed": false
+    },
+    {
+      "brand": "Victoria Racing Club",
+      "location": "TVGI - Finish Line",
+      "auto_closed": false
+    },
+    {
+      "brand": "Victoria Racing Club",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Virtual Grass Sign - Behind Starting Stalls",
+      "auto_closed": false
+    },
+    {
+      "brand": "Victoria Racing Club",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Victoria Racing Club",
+      "location": "Winning Post Arch",
+      "auto_closed": false
+    },
+    {
+      "brand": "Victoria Racing Club",
+      "location": "Winning Post Enclosure",
+      "auto_closed": false
+    },
+    {
+      "brand": "Melbourne Cup Carnival",
+      "location": "Studio",
+      "auto_closed": false
+    },
+    {
+      "brand": "Melbourne Cup Carnival",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Melbourne Cup Carnival",
+      "location": "TVGI - Finish Line",
+      "auto_closed": false
+    },
+    {
+      "brand": "Melbourne Cup Carnival",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Virtual Grass Sign - Behind Starting Stalls",
+      "auto_closed": false
+    },
+    {
+      "brand": "De Bortoli",
+      "location": "Superscreen LED - Limoncello Spritz",
+      "auto_closed": false
+    },
+    {
+      "brand": "McDonalds",
+      "location": "Superscreen LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Channel 9",
+      "location": "Virtual Grass Sign - Behind Starting Stalls",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Superscreen LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Superscreen LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Superscreen LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Superscreen LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Herald Sun",
+      "location": "Superscreen LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "TCL",
+      "location": "Superscreen LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "De Bortoli",
+      "location": "Superscreen LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Winning Horse Rug",
+      "auto_closed": false
+    },
+    {
+      "brand": "DiDi",
+      "location": "Umbrella",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cirka",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cirka",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cirka",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "TCL",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "TCL",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "TCL",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coolmore",
+      "location": "Winning Horse Rug",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Virtual Home Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Winner Sash",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Winner Sash",
+      "auto_closed": false
+    },
+    {
+      "brand": "TCL",
+      "location": "Winner Sash",
+      "auto_closed": false
+    },
+    {
+      "brand": "Inglis",
+      "location": "Winner Sash",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "TVGI Text - Race Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cirka",
+      "location": "TVGI Text - Race Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "TCL",
+      "location": "TVGI Text - Race Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "TVGI - Clock",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Inglis",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sigma",
+      "location": "Winner Sash",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sharp EIT",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sharp EIT",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sharp EIT",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sharp EIT",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Winning Post Enclosure",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "Virtual - Top of Starting Stalls",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "TVGI Text - Race Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "Virtual Grass Sign - Behind Starting Stalls",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "Virtual Home Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sigma",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sigma",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sigma",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sigma",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sigma",
+      "location": "TVGI Text - Race Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sharp EIT",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hong Kong Jockey Club",
+      "location": "TVGI Text - Race Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hong Kong Jockey Club",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hong Kong Jockey Club",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Pool",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Pool",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Pool",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Pool",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Pool",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Pool",
+      "location": "TVGI Text - Race Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sharp EIT",
+      "location": "TVGI Text - Race Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sharp EIT",
+      "location": "Winning Horse Rug",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Cap",
+      "auto_closed": false
+    },
+    {
+      "brand": "Schweppes",
+      "location": "Cap",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Cap",
+      "auto_closed": false
+    },
+    {
+      "brand": "TCL",
+      "location": "Cap",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coolmore",
+      "location": "Cap",
+      "auto_closed": false
+    },
+    {
+      "brand": "Darley",
+      "location": "Cap",
+      "auto_closed": false
+    },
+    {
+      "brand": "Inglis",
+      "location": "Cap",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "Cap",
+      "auto_closed": false
+    },
+    {
+      "brand": "Evergreen Turf",
+      "location": "Cap",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Flag",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Flag",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Flag",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "Flag",
+      "auto_closed": false
+    },
+    {
+      "brand": "G.H. Mumm",
+      "location": "Glass",
+      "auto_closed": false
+    },
+    {
+      "brand": "Don Julio",
+      "location": "Glass",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "Glass",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Entrance pennants",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Entrance pennants",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Entrance pennants",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Entrance pennants",
+      "auto_closed": false
+    },
+    {
+      "brand": "Don Julio",
+      "location": "Precinct Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "Precinct Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "St Remio",
+      "location": "Precinct Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "DiDi",
+      "location": "Precinct Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Red Bull",
+      "location": "Precinct Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "McDonalds",
+      "location": "Precint Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "Schweppes",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cirka",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "G.H. Mumm",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Horse Racing",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "Channel 9",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "TCL",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "ABC Bullion",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coolmore",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "Darley",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "Inglis",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hong Kong Jockey Club",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Pool",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "Victoria Racing Club",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sigma",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sharp EIT",
+      "location": "Presentation Lectern",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Horse Racing",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hong Kong Jockey Club",
+      "location": "Saddle Cloth",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Stage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Stage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "Stage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Evergreen Turf",
+      "location": "Tractor",
+      "auto_closed": false
+    },
+    {
+      "brand": "Schweppes",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cirka",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "G.H. Mumm",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Horse Racing",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "Channel 9",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "TCL",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coolmore",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "Darley",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "Inglis",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hong Kong Jockey Club",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Pool",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "Victoria Racing Club",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sigma",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sharp EIT",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "TAB",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "Crown",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "Schweppes",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cirka",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "G.H. Mumm",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Horse Racing",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "Channel 9",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "TCL",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "ABC Bullion",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coolmore",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "Darley",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "Inglis",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hong Kong Jockey Club",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Pool",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "Victoria Racing Club",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sigma",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sharp EIT",
+      "location": "Trophy Table",
+      "auto_closed": false
+    },
+    {
+      "brand": "Howden",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cirka",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hong Kong Jockey Club",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sigma",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cirka",
+      "location": "A-Frame Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "ABC Bullion",
+      "location": "A-Frame Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hong Kong Jockey Club",
+      "location": "A-Frame Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sigma",
+      "location": "Fashion on the Field Marquee Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Horse Racing",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Victoria Racing Club",
+      "location": "Mounting Yard LED Gate Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lexus",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Horse Racing",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "TCL",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "Starting Stalls Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Horse Racing",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hong Kong Jockey Club",
+      "location": "Strapper Vest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cirka",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Herald Sun",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Horse Racing",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Victoria Racing Club",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Asahi",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "DiDi",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sigma",
+      "location": "Superscreen Billboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Horse Racing",
+      "location": "SuperScreen LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hong Kong Jockey Club",
+      "location": "SuperScreen LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Pool",
+      "location": "SuperScreen LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "World Horse Racing",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hong Kong Jockey Club",
+      "location": "Winning Post Signage",
+      "auto_closed": false
+    }
+  ],
+  "images": [
+    {
+      "type": "example",
+      "filename": "tab_0.jpg",
+      "brand": "TAB",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 0,
+      "thumbnail": "thumbs/thumb_tab_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_1.jpg",
+      "brand": "TAB",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 1,
+      "thumbnail": "thumbs/thumb_tab_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_2.jpg",
+      "brand": "TAB",
+      "location": "Virtual - Top of Starting Stalls",
+      "sort_order": 2,
+      "thumbnail": "thumbs/thumb_tab_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_3.jpg",
+      "brand": "TAB",
+      "location": "Starting Stalls Signage",
+      "sort_order": 3,
+      "thumbnail": "thumbs/thumb_tab_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_4.jpg",
+      "brand": "TAB",
+      "location": "Starting Stalls Signage",
+      "sort_order": 4,
+      "thumbnail": "thumbs/thumb_tab_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_5.jpg",
+      "brand": "TAB",
+      "location": "Precinct Signage",
+      "sort_order": 5,
+      "thumbnail": "thumbs/thumb_tab_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_6.jpg",
+      "brand": "TAB",
+      "location": "Precinct Signage",
+      "sort_order": 6,
+      "thumbnail": "thumbs/thumb_tab_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_7.jpg",
+      "brand": "TAB",
+      "location": "2000m Mark Signage",
+      "sort_order": 7,
+      "thumbnail": "thumbs/thumb_tab_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_8.jpg",
+      "brand": "TAB",
+      "location": "Reporter Microphone",
+      "sort_order": 8,
+      "thumbnail": "thumbs/thumb_tab_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_9.jpg",
+      "brand": "TAB",
+      "location": "Clubhouse Roof",
+      "sort_order": 9,
+      "thumbnail": "thumbs/thumb_tab_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_10.jpg",
+      "brand": "TAB",
+      "location": "Clubhouse Roof",
+      "sort_order": 10,
+      "thumbnail": "thumbs/thumb_tab_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_11.jpg",
+      "brand": "TAB",
+      "location": "Umbrella",
+      "sort_order": 11,
+      "thumbnail": "thumbs/thumb_tab_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_12.jpg",
+      "brand": "TAB",
+      "location": "Umbrella",
+      "sort_order": 12,
+      "thumbnail": "thumbs/thumb_tab_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_13.jpg",
+      "brand": "TAB",
+      "location": "Track Railing",
+      "sort_order": 13,
+      "thumbnail": "thumbs/thumb_tab_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_14.jpg",
+      "brand": "TAB",
+      "location": "Fashion on the Field Marquee Backdrop",
+      "sort_order": 14,
+      "thumbnail": "thumbs/thumb_tab_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_15.jpg",
+      "brand": "TAB",
+      "location": "Fashion on the Field Marquee Backdrop",
+      "sort_order": 15,
+      "thumbnail": "thumbs/thumb_tab_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_16.jpg",
+      "brand": "TAB",
+      "location": "Superscreen Billboard",
+      "sort_order": 16,
+      "thumbnail": "thumbs/thumb_tab_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_17.jpg",
+      "brand": "TAB",
+      "location": "Saddle Cloth",
+      "sort_order": 17,
+      "thumbnail": "thumbs/thumb_tab_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_18.jpg",
+      "brand": "TAB",
+      "location": "Mounting Yard Grass Signage",
+      "sort_order": 18,
+      "thumbnail": "thumbs/thumb_tab_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_19.jpg",
+      "brand": "TAB",
+      "location": "Studio",
+      "sort_order": 19,
+      "thumbnail": "thumbs/thumb_tab_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_20.jpg",
+      "brand": "TAB",
+      "location": "Desk - Mounting Yard",
+      "sort_order": 20,
+      "thumbnail": "thumbs/thumb_tab_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_21.jpg",
+      "brand": "TAB",
+      "location": "Barrier Attendant Vest",
+      "sort_order": 21,
+      "thumbnail": "thumbs/thumb_tab_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_22.jpg",
+      "brand": "TAB",
+      "location": "Barrier Attendant Helmet",
+      "sort_order": 22,
+      "thumbnail": "thumbs/thumb_tab_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_23.jpg",
+      "brand": "TAB",
+      "location": "Cap",
+      "sort_order": 23,
+      "thumbnail": "thumbs/thumb_tab_23.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_24.jpg",
+      "brand": "TAB",
+      "location": "Mounting Yard Barrier Covers",
+      "sort_order": 24,
+      "thumbnail": "thumbs/thumb_tab_24.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_25.jpg",
+      "brand": "TAB",
+      "location": "800m Mark Signage",
+      "sort_order": 25,
+      "thumbnail": "thumbs/thumb_tab_25.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_26.jpg",
+      "brand": "TAB",
+      "location": "1400m Mark Signage",
+      "sort_order": 26,
+      "thumbnail": "thumbs/thumb_tab_26.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_27.jpg",
+      "brand": "TAB",
+      "location": "Trackside Signage - Wall",
+      "sort_order": 27,
+      "thumbnail": "thumbs/thumb_tab_27.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_28.jpg",
+      "brand": "TAB",
+      "location": "600m Mark Signage",
+      "sort_order": 28,
+      "thumbnail": "thumbs/thumb_tab_28.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_29.jpg",
+      "brand": "TAB",
+      "location": "Virtual Home Straight",
+      "sort_order": 29,
+      "thumbnail": "thumbs/thumb_tab_29.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_30.jpg",
+      "brand": "TAB",
+      "location": "Virtual Grass Sign - Behind Starting Stalls",
+      "sort_order": 30,
+      "thumbnail": "thumbs/thumb_tab_30.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_31.jpg",
+      "brand": "TAB",
+      "location": "A-Frame Signage",
+      "sort_order": 31,
+      "thumbnail": "thumbs/thumb_tab_31.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_32.jpg",
+      "brand": "TAB",
+      "location": "Superscreen LED",
+      "sort_order": 32,
+      "thumbnail": "thumbs/thumb_tab_32.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_33.jpg",
+      "brand": "TAB",
+      "location": "Mounting Yard Arch",
+      "sort_order": 33,
+      "thumbnail": "thumbs/thumb_tab_33.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_34.jpg",
+      "brand": "TAB",
+      "location": "Winning Post Signage",
+      "sort_order": 34,
+      "thumbnail": "thumbs/thumb_tab_34.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_35.jpg",
+      "brand": "TAB",
+      "location": "Trophy",
+      "sort_order": 35,
+      "thumbnail": "thumbs/thumb_tab_35.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_36.jpg",
+      "brand": "TAB",
+      "location": "Strapper Vest",
+      "sort_order": 36,
+      "thumbnail": "thumbs/thumb_tab_36.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_37.jpg",
+      "brand": "TAB",
+      "location": "Winning Horse Rug",
+      "sort_order": 37,
+      "thumbnail": "thumbs/thumb_tab_37.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_38.jpg",
+      "brand": "TAB",
+      "location": "Winner Sash",
+      "sort_order": 38,
+      "thumbnail": "thumbs/thumb_tab_38.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_39.jpg",
+      "brand": "TAB",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 39,
+      "thumbnail": "thumbs/thumb_tab_39.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_40.jpg",
+      "brand": "TAB",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 40,
+      "thumbnail": "thumbs/thumb_tab_40.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_41.jpg",
+      "brand": "TAB",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 41,
+      "thumbnail": "thumbs/thumb_tab_41.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_42.jpg",
+      "brand": "TAB",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 42,
+      "thumbnail": "thumbs/thumb_tab_42.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_43.jpg",
+      "brand": "TAB",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 43,
+      "thumbnail": "thumbs/thumb_tab_43.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_44.jpg",
+      "brand": "TAB",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 44,
+      "thumbnail": "thumbs/thumb_tab_44.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_45.jpg",
+      "brand": "TAB",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 45,
+      "thumbnail": "thumbs/thumb_tab_45.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_46.jpg",
+      "brand": "TAB",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 46,
+      "thumbnail": "thumbs/thumb_tab_46.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_47.jpg",
+      "brand": "TAB",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 47,
+      "thumbnail": "thumbs/thumb_tab_47.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_48.jpg",
+      "brand": "TAB",
+      "location": "TVGI - Clock",
+      "sort_order": 48,
+      "thumbnail": "thumbs/thumb_tab_48.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_49.jpg",
+      "brand": "TAB",
+      "location": "TVGI - Logo",
+      "sort_order": 49,
+      "thumbnail": "thumbs/thumb_tab_49.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_50.jpg",
+      "brand": "TAB",
+      "location": "TVGI - Logo",
+      "sort_order": 50,
+      "thumbnail": "thumbs/thumb_tab_50.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_51.jpg",
+      "brand": "TAB",
+      "location": "TVGI - Logo",
+      "sort_order": 51,
+      "thumbnail": "thumbs/thumb_tab_51.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_52.jpg",
+      "brand": "TAB",
+      "location": "TVGI - Logo",
+      "sort_order": 52,
+      "thumbnail": "thumbs/thumb_tab_52.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_53.jpg",
+      "brand": "TAB",
+      "location": "TVGI - Logo",
+      "sort_order": 53,
+      "thumbnail": "thumbs/thumb_tab_53.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_54.jpg",
+      "brand": "TAB",
+      "location": "TVGI - Logo",
+      "sort_order": 54,
+      "thumbnail": "thumbs/thumb_tab_54.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_55.jpg",
+      "brand": "TAB",
+      "location": "TVGI - Logo",
+      "sort_order": 55,
+      "thumbnail": "thumbs/thumb_tab_55.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_56.jpg",
+      "brand": "TAB",
+      "location": "TVGI - Logo",
+      "sort_order": 56,
+      "thumbnail": "thumbs/thumb_tab_56.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_57.jpg",
+      "brand": "TAB",
+      "location": "TVGI - Logo",
+      "sort_order": 57,
+      "thumbnail": "thumbs/thumb_tab_57.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_58.jpg",
+      "brand": "TAB",
+      "location": "TVGI - Logo",
+      "sort_order": 58,
+      "thumbnail": "thumbs/thumb_tab_58.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_59.jpg",
+      "brand": "TAB",
+      "location": "TVGI - Logo",
+      "sort_order": 59,
+      "thumbnail": "thumbs/thumb_tab_59.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_60.jpg",
+      "brand": "TAB",
+      "location": "TVGI - Logo",
+      "sort_order": 60,
+      "thumbnail": "thumbs/thumb_tab_60.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_61.jpg",
+      "brand": "TAB",
+      "location": "TVGI - Logo",
+      "sort_order": 61,
+      "thumbnail": "thumbs/thumb_tab_61.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_62.jpg",
+      "brand": "TAB",
+      "location": "TVGI - Logo",
+      "sort_order": 62,
+      "thumbnail": "thumbs/thumb_tab_62.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_63.jpg",
+      "brand": "TAB",
+      "location": "Winning Post Enclosure",
+      "sort_order": 63,
+      "thumbnail": "thumbs/thumb_tab_63.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_64.jpg",
+      "brand": "TAB",
+      "location": "Helicopter",
+      "sort_order": 64,
+      "thumbnail": "thumbs/thumb_tab_64.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tab_65.jpg",
+      "brand": "TAB",
+      "location": "Helicopter Sign",
+      "sort_order": 65,
+      "thumbnail": "thumbs/thumb_tab_65.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_0.jpg",
+      "brand": "Lexus",
+      "location": "Saddle Cloth",
+      "sort_order": 66,
+      "thumbnail": "thumbs/thumb_lexus_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_1.jpg",
+      "brand": "Lexus",
+      "location": "Strapper Vest",
+      "sort_order": 67,
+      "thumbnail": "thumbs/thumb_lexus_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_2.jpg",
+      "brand": "Lexus",
+      "location": "Winning Horse Rug",
+      "sort_order": 68,
+      "thumbnail": "thumbs/thumb_lexus_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_3.jpg",
+      "brand": "Lexus",
+      "location": "Precinct Signage",
+      "sort_order": 69,
+      "thumbnail": "thumbs/thumb_lexus_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_4.jpg",
+      "brand": "Lexus",
+      "location": "Precinct Signage",
+      "sort_order": 70,
+      "thumbnail": "thumbs/thumb_lexus_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_5.jpg",
+      "brand": "Lexus",
+      "location": "Precinct Signage",
+      "sort_order": 71,
+      "thumbnail": "thumbs/thumb_lexus_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_6.jpg",
+      "brand": "Lexus",
+      "location": "Precinct Signage",
+      "sort_order": 72,
+      "thumbnail": "thumbs/thumb_lexus_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_7.jpg",
+      "brand": "Lexus",
+      "location": "Precinct Signage",
+      "sort_order": 73,
+      "thumbnail": "thumbs/thumb_lexus_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_8.jpg",
+      "brand": "Lexus",
+      "location": "Precinct Signage",
+      "sort_order": 74,
+      "thumbnail": "thumbs/thumb_lexus_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_9.jpg",
+      "brand": "Lexus",
+      "location": "Precinct Signage",
+      "sort_order": 75,
+      "thumbnail": "thumbs/thumb_lexus_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_10.jpg",
+      "brand": "Lexus",
+      "location": "2000m Mark Signage",
+      "sort_order": 76,
+      "thumbnail": "thumbs/thumb_lexus_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_11.jpg",
+      "brand": "Lexus",
+      "location": "800m Mark Signage",
+      "sort_order": 77,
+      "thumbnail": "thumbs/thumb_lexus_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_12.jpg",
+      "brand": "Lexus",
+      "location": "A-Frame Signage",
+      "sort_order": 78,
+      "thumbnail": "thumbs/thumb_lexus_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_13.jpg",
+      "brand": "Lexus",
+      "location": "Clocktower Signage",
+      "sort_order": 79,
+      "thumbnail": "thumbs/thumb_lexus_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_14.jpg",
+      "brand": "Lexus",
+      "location": "Clocktower Signage",
+      "sort_order": 80,
+      "thumbnail": "thumbs/thumb_lexus_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_15.jpg",
+      "brand": "Lexus",
+      "location": "Flag",
+      "sort_order": 81,
+      "thumbnail": "thumbs/thumb_lexus_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_16.jpg",
+      "brand": "Lexus",
+      "location": "Mounting Yard Grass Signage",
+      "sort_order": 82,
+      "thumbnail": "thumbs/thumb_lexus_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_17.jpg",
+      "brand": "Lexus",
+      "location": "Mounting Yard Arch",
+      "sort_order": 83,
+      "thumbnail": "thumbs/thumb_lexus_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_18.jpg",
+      "brand": "Lexus",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 84,
+      "thumbnail": "thumbs/thumb_lexus_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_19.jpg",
+      "brand": "Lexus",
+      "location": "Mounting Yard Barrier Covers",
+      "sort_order": 85,
+      "thumbnail": "thumbs/thumb_lexus_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_20.jpg",
+      "brand": "Lexus",
+      "location": "Winning Post Signage",
+      "sort_order": 86,
+      "thumbnail": "thumbs/thumb_lexus_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_21.jpg",
+      "brand": "Lexus",
+      "location": "Trophy Table",
+      "sort_order": 87,
+      "thumbnail": "thumbs/thumb_lexus_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_22.jpg",
+      "brand": "Lexus",
+      "location": "Trophy",
+      "sort_order": 88,
+      "thumbnail": "thumbs/thumb_lexus_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_23.jpg",
+      "brand": "Lexus",
+      "location": "Trophy",
+      "sort_order": 89,
+      "thumbnail": "thumbs/thumb_lexus_23.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_24.jpg",
+      "brand": "Lexus",
+      "location": "Trophy",
+      "sort_order": 90,
+      "thumbnail": "thumbs/thumb_lexus_24.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_25.jpg",
+      "brand": "Lexus",
+      "location": "Trophy",
+      "sort_order": 91,
+      "thumbnail": "thumbs/thumb_lexus_25.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_26.jpg",
+      "brand": "Lexus",
+      "location": "Stage",
+      "sort_order": 92,
+      "thumbnail": "thumbs/thumb_lexus_26.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_27.jpg",
+      "brand": "Lexus",
+      "location": "Umbrella",
+      "sort_order": 93,
+      "thumbnail": "thumbs/thumb_lexus_27.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_28.jpg",
+      "brand": "Lexus",
+      "location": "Car",
+      "sort_order": 94,
+      "thumbnail": "thumbs/thumb_lexus_28.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_29.jpg",
+      "brand": "Lexus",
+      "location": "Car",
+      "sort_order": 95,
+      "thumbnail": "thumbs/thumb_lexus_29.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_30.jpg",
+      "brand": "Lexus",
+      "location": "Car",
+      "sort_order": 96,
+      "thumbnail": "thumbs/thumb_lexus_30.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_31.jpg",
+      "brand": "Lexus",
+      "location": "Car",
+      "sort_order": 97,
+      "thumbnail": "thumbs/thumb_lexus_31.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_32.jpg",
+      "brand": "Lexus",
+      "location": "Car",
+      "sort_order": 98,
+      "thumbnail": "thumbs/thumb_lexus_32.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_33.jpg",
+      "brand": "Lexus",
+      "location": "TVGI - Clock",
+      "sort_order": 99,
+      "thumbnail": "thumbs/thumb_lexus_33.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_34.jpg",
+      "brand": "Lexus",
+      "location": "TVGI - Clock",
+      "sort_order": 100,
+      "thumbnail": "thumbs/thumb_lexus_34.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_35.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 101,
+      "thumbnail": "thumbs/thumb_lexus_35.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_36.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 102,
+      "thumbnail": "thumbs/thumb_lexus_36.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_37.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 103,
+      "thumbnail": "thumbs/thumb_lexus_37.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_38.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 104,
+      "thumbnail": "thumbs/thumb_lexus_38.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_39.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 105,
+      "thumbnail": "thumbs/thumb_lexus_39.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_40.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 106,
+      "thumbnail": "thumbs/thumb_lexus_40.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_41.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 107,
+      "thumbnail": "thumbs/thumb_lexus_41.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_42.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 108,
+      "thumbnail": "thumbs/thumb_lexus_42.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_43.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 109,
+      "thumbnail": "thumbs/thumb_lexus_43.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_44.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 110,
+      "thumbnail": "thumbs/thumb_lexus_44.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_45.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 111,
+      "thumbnail": "thumbs/thumb_lexus_45.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_46.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 112,
+      "thumbnail": "thumbs/thumb_lexus_46.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_47.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 113,
+      "thumbnail": "thumbs/thumb_lexus_47.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_48.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 114,
+      "thumbnail": "thumbs/thumb_lexus_48.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_49.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 115,
+      "thumbnail": "thumbs/thumb_lexus_49.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_50.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 116,
+      "thumbnail": "thumbs/thumb_lexus_50.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_51.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 117,
+      "thumbnail": "thumbs/thumb_lexus_51.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_52.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 118,
+      "thumbnail": "thumbs/thumb_lexus_52.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_53.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 119,
+      "thumbnail": "thumbs/thumb_lexus_53.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_54.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 120,
+      "thumbnail": "thumbs/thumb_lexus_54.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_55.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 121,
+      "thumbnail": "thumbs/thumb_lexus_55.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_56.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 122,
+      "thumbnail": "thumbs/thumb_lexus_56.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_57.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 123,
+      "thumbnail": "thumbs/thumb_lexus_57.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_58.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 124,
+      "thumbnail": "thumbs/thumb_lexus_58.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_59.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 125,
+      "thumbnail": "thumbs/thumb_lexus_59.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_60.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 126,
+      "thumbnail": "thumbs/thumb_lexus_60.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_61.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 127,
+      "thumbnail": "thumbs/thumb_lexus_61.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_62.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 128,
+      "thumbnail": "thumbs/thumb_lexus_62.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_63.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 129,
+      "thumbnail": "thumbs/thumb_lexus_63.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_64.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 130,
+      "thumbnail": "thumbs/thumb_lexus_64.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_65.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 131,
+      "thumbnail": "thumbs/thumb_lexus_65.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_66.jpg",
+      "brand": "Lexus",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 132,
+      "thumbnail": "thumbs/thumb_lexus_66.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_67.jpg",
+      "brand": "Lexus",
+      "location": "Fashion on the Field Marquee Backdrop",
+      "sort_order": 133,
+      "thumbnail": "thumbs/thumb_lexus_67.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_68.jpg",
+      "brand": "Lexus",
+      "location": "Fashion on the Field Marquee Backdrop",
+      "sort_order": 134,
+      "thumbnail": "thumbs/thumb_lexus_68.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_69.jpg",
+      "brand": "Lexus",
+      "location": "Desk - Mounting Yard",
+      "sort_order": 135,
+      "thumbnail": "thumbs/thumb_lexus_69.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_70.jpg",
+      "brand": "Lexus",
+      "location": "Desk - Mounting Yard",
+      "sort_order": 136,
+      "thumbnail": "thumbs/thumb_lexus_70.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_71.jpg",
+      "brand": "Lexus",
+      "location": "Studio",
+      "sort_order": 137,
+      "thumbnail": "thumbs/thumb_lexus_71.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_72.jpg",
+      "brand": "Lexus",
+      "location": "Studio",
+      "sort_order": 138,
+      "thumbnail": "thumbs/thumb_lexus_72.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_73.jpg",
+      "brand": "Lexus",
+      "location": "Studio",
+      "sort_order": 139,
+      "thumbnail": "thumbs/thumb_lexus_73.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_74.jpg",
+      "brand": "Lexus",
+      "location": "Barrier Attendant Helmet",
+      "sort_order": 140,
+      "thumbnail": "thumbs/thumb_lexus_74.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_75.jpg",
+      "brand": "Lexus",
+      "location": "Superscreen LED - Experience Amazing",
+      "sort_order": 141,
+      "thumbnail": "thumbs/thumb_lexus_75.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_76.jpg",
+      "brand": "Lexus",
+      "location": "Roof",
+      "sort_order": 142,
+      "thumbnail": "thumbs/thumb_lexus_76.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_77.jpg",
+      "brand": "Lexus",
+      "location": "Winning Post Enclosure",
+      "sort_order": 143,
+      "thumbnail": "thumbs/thumb_lexus_77.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_78.jpg",
+      "brand": "Lexus",
+      "location": "TVGI - Logo",
+      "sort_order": 144,
+      "thumbnail": "thumbs/thumb_lexus_78.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_79.jpg",
+      "brand": "Lexus",
+      "location": "TVGI - Logo",
+      "sort_order": 145,
+      "thumbnail": "thumbs/thumb_lexus_79.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_80.jpg",
+      "brand": "Lexus",
+      "location": "Fashion on the Field Card",
+      "sort_order": 146,
+      "thumbnail": "thumbs/thumb_lexus_80.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_81.jpg",
+      "brand": "Lexus",
+      "location": "Presentation Lectern",
+      "sort_order": 147,
+      "thumbnail": "thumbs/thumb_lexus_81.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_82.jpg",
+      "brand": "Lexus",
+      "location": "Presentation Lectern",
+      "sort_order": 148,
+      "thumbnail": "thumbs/thumb_lexus_82.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_83.jpg",
+      "brand": "Lexus",
+      "location": "Virtual Home Straight - Experience Amazing",
+      "sort_order": 149,
+      "thumbnail": "thumbs/thumb_lexus_83.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_84.jpg",
+      "brand": "Lexus",
+      "location": "Virtual - Top of Starting Stalls",
+      "sort_order": 150,
+      "thumbnail": "thumbs/thumb_lexus_84.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_85.jpg",
+      "brand": "Lexus",
+      "location": "Virtual Grass Sign - Behind Starting Stalls",
+      "sort_order": 151,
+      "thumbnail": "thumbs/thumb_lexus_85.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_86.jpg",
+      "brand": "Lexus",
+      "location": "Superscreen LED",
+      "sort_order": 152,
+      "thumbnail": "thumbs/thumb_lexus_86.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_87.jpg",
+      "brand": "Lexus",
+      "location": "Superscreen Billboard",
+      "sort_order": 153,
+      "thumbnail": "thumbs/thumb_lexus_87.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_88.jpg",
+      "brand": "Lexus",
+      "location": "Barrier Attendant Vest",
+      "sort_order": 154,
+      "thumbnail": "thumbs/thumb_lexus_88.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lexus_89.jpg",
+      "brand": "Lexus",
+      "location": "Virtual Home Straight",
+      "sort_order": 155,
+      "thumbnail": "thumbs/thumb_lexus_89.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_0.jpg",
+      "brand": "Crown",
+      "location": "Starting Stalls Signage",
+      "sort_order": 156,
+      "thumbnail": "thumbs/thumb_crown_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_1.jpg",
+      "brand": "Crown",
+      "location": "800m Mark Signage",
+      "sort_order": 157,
+      "thumbnail": "thumbs/thumb_crown_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_2.jpg",
+      "brand": "Crown",
+      "location": "A-Frame Signage",
+      "sort_order": 158,
+      "thumbnail": "thumbs/thumb_crown_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_3.jpg",
+      "brand": "Crown",
+      "location": "Mounting Yard Grass Signage",
+      "sort_order": 159,
+      "thumbnail": "thumbs/thumb_crown_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_4.jpg",
+      "brand": "Crown",
+      "location": "Precinct Signage",
+      "sort_order": 160,
+      "thumbnail": "thumbs/thumb_crown_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_5.jpg",
+      "brand": "Crown",
+      "location": "Precinct Signage",
+      "sort_order": 161,
+      "thumbnail": "thumbs/thumb_crown_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_6.jpg",
+      "brand": "Crown",
+      "location": "Precinct Signage",
+      "sort_order": 162,
+      "thumbnail": "thumbs/thumb_crown_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_7.jpg",
+      "brand": "Crown",
+      "location": "Precinct Signage",
+      "sort_order": 163,
+      "thumbnail": "thumbs/thumb_crown_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_8.jpg",
+      "brand": "Crown",
+      "location": "Fashion on the field Marquee Backdrop",
+      "sort_order": 164,
+      "thumbnail": "thumbs/thumb_crown_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_9.jpg",
+      "brand": "Crown",
+      "location": "Fashion on the field Marquee Backdrop",
+      "sort_order": 165,
+      "thumbnail": "thumbs/thumb_crown_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_10.jpg",
+      "brand": "Crown",
+      "location": "Fashion on the field Marquee Backdrop",
+      "sort_order": 166,
+      "thumbnail": "thumbs/thumb_crown_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_11.jpg",
+      "brand": "Crown",
+      "location": "Mounting Yard Arch",
+      "sort_order": 167,
+      "thumbnail": "thumbs/thumb_crown_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_12.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 168,
+      "thumbnail": "thumbs/thumb_crown_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_13.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 169,
+      "thumbnail": "thumbs/thumb_crown_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_14.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 170,
+      "thumbnail": "thumbs/thumb_crown_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_15.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 171,
+      "thumbnail": "thumbs/thumb_crown_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_16.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 172,
+      "thumbnail": "thumbs/thumb_crown_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_17.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 173,
+      "thumbnail": "thumbs/thumb_crown_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_18.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 174,
+      "thumbnail": "thumbs/thumb_crown_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_19.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 175,
+      "thumbnail": "thumbs/thumb_crown_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_20.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 176,
+      "thumbnail": "thumbs/thumb_crown_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_21.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 177,
+      "thumbnail": "thumbs/thumb_crown_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_22.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 178,
+      "thumbnail": "thumbs/thumb_crown_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_23.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 179,
+      "thumbnail": "thumbs/thumb_crown_23.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_24.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 180,
+      "thumbnail": "thumbs/thumb_crown_24.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_25.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 181,
+      "thumbnail": "thumbs/thumb_crown_25.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_26.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 182,
+      "thumbnail": "thumbs/thumb_crown_26.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_27.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 183,
+      "thumbnail": "thumbs/thumb_crown_27.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_28.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 184,
+      "thumbnail": "thumbs/thumb_crown_28.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_29.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 185,
+      "thumbnail": "thumbs/thumb_crown_29.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_30.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 186,
+      "thumbnail": "thumbs/thumb_crown_30.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_31.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 187,
+      "thumbnail": "thumbs/thumb_crown_31.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_32.jpg",
+      "brand": "Crown",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 188,
+      "thumbnail": "thumbs/thumb_crown_32.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_33.jpg",
+      "brand": "Crown",
+      "location": "Studio",
+      "sort_order": 189,
+      "thumbnail": "thumbs/thumb_crown_33.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_34.jpg",
+      "brand": "Crown",
+      "location": "Trophy",
+      "sort_order": 190,
+      "thumbnail": "thumbs/thumb_crown_34.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_35.jpg",
+      "brand": "Crown",
+      "location": "Trophy",
+      "sort_order": 191,
+      "thumbnail": "thumbs/thumb_crown_35.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_36.jpg",
+      "brand": "Crown",
+      "location": "Trophy",
+      "sort_order": 192,
+      "thumbnail": "thumbs/thumb_crown_36.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_37.jpg",
+      "brand": "Crown",
+      "location": "Desk - Mounting Yard",
+      "sort_order": 193,
+      "thumbnail": "thumbs/thumb_crown_37.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_38.jpg",
+      "brand": "Crown",
+      "location": "Mounting Yard Barrier Covers",
+      "sort_order": 194,
+      "thumbnail": "thumbs/thumb_crown_38.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_39.jpg",
+      "brand": "Crown",
+      "location": "Superscreen Billboard",
+      "sort_order": 195,
+      "thumbnail": "thumbs/thumb_crown_39.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_40.jpg",
+      "brand": "Crown",
+      "location": "Barrier Attendant Vest",
+      "sort_order": 196,
+      "thumbnail": "thumbs/thumb_crown_40.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_41.jpg",
+      "brand": "Crown",
+      "location": "Barrier Attendant Vest",
+      "sort_order": 197,
+      "thumbnail": "thumbs/thumb_crown_41.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_42.jpg",
+      "brand": "Crown",
+      "location": "Barrier Attendant Helmet",
+      "sort_order": 198,
+      "thumbnail": "thumbs/thumb_crown_42.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_43.jpg",
+      "brand": "Crown",
+      "location": "Winning Post Signage",
+      "sort_order": 199,
+      "thumbnail": "thumbs/thumb_crown_43.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_44.jpg",
+      "brand": "Crown",
+      "location": "Saddle Cloth",
+      "sort_order": 200,
+      "thumbnail": "thumbs/thumb_crown_44.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_45.jpg",
+      "brand": "Crown",
+      "location": "Strapper Vest",
+      "sort_order": 201,
+      "thumbnail": "thumbs/thumb_crown_45.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_46.jpg",
+      "brand": "Crown",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 202,
+      "thumbnail": "thumbs/thumb_crown_46.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_47.jpg",
+      "brand": "Crown",
+      "location": "Virtual Home Straight - The Carnival Continues at Crown",
+      "sort_order": 203,
+      "thumbnail": "thumbs/thumb_crown_47.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_48.jpg",
+      "brand": "Crown",
+      "location": "TVGI - Logo",
+      "sort_order": 204,
+      "thumbnail": "thumbs/thumb_crown_48.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_49.jpg",
+      "brand": "Crown",
+      "location": "TVGI - Logo",
+      "sort_order": 205,
+      "thumbnail": "thumbs/thumb_crown_49.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_50.jpg",
+      "brand": "Crown",
+      "location": "Superscreen LED - The Carnival Continues at Crown",
+      "sort_order": 206,
+      "thumbnail": "thumbs/thumb_crown_50.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_51.jpg",
+      "brand": "Crown",
+      "location": "Virtual - Top of Starting Stalls",
+      "sort_order": 207,
+      "thumbnail": "thumbs/thumb_crown_51.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_52.jpg",
+      "brand": "Crown",
+      "location": "Virtual Grass Sign - Behind Starting Stalls",
+      "sort_order": 208,
+      "thumbnail": "thumbs/thumb_crown_52.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_53.jpg",
+      "brand": "Crown",
+      "location": "Superscreen LED",
+      "sort_order": 209,
+      "thumbnail": "thumbs/thumb_crown_53.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "crown_54.jpg",
+      "brand": "Crown",
+      "location": "Winner Sash",
+      "sort_order": 210,
+      "thumbnail": "thumbs/thumb_crown_54.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_0.jpg",
+      "brand": "Schweppes",
+      "location": "Starting Stalls Signage",
+      "sort_order": 211,
+      "thumbnail": "thumbs/thumb_schweppes_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_1.jpg",
+      "brand": "Schweppes",
+      "location": "800m Mark Signage",
+      "sort_order": 212,
+      "thumbnail": "thumbs/thumb_schweppes_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_2.jpg",
+      "brand": "Schweppes",
+      "location": "800m Mark Signage",
+      "sort_order": 213,
+      "thumbnail": "thumbs/thumb_schweppes_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_3.jpg",
+      "brand": "Schweppes",
+      "location": "A-Frame Signage",
+      "sort_order": 214,
+      "thumbnail": "thumbs/thumb_schweppes_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_4.jpg",
+      "brand": "Schweppes",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 215,
+      "thumbnail": "thumbs/thumb_schweppes_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_5.jpg",
+      "brand": "Schweppes",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 216,
+      "thumbnail": "thumbs/thumb_schweppes_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_6.jpg",
+      "brand": "Schweppes",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 217,
+      "thumbnail": "thumbs/thumb_schweppes_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_7.jpg",
+      "brand": "Schweppes",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 218,
+      "thumbnail": "thumbs/thumb_schweppes_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_8.jpg",
+      "brand": "Schweppes",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 219,
+      "thumbnail": "thumbs/thumb_schweppes_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_9.jpg",
+      "brand": "Schweppes",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 220,
+      "thumbnail": "thumbs/thumb_schweppes_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_10.jpg",
+      "brand": "Schweppes",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 221,
+      "thumbnail": "thumbs/thumb_schweppes_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_11.jpg",
+      "brand": "Schweppes",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 222,
+      "thumbnail": "thumbs/thumb_schweppes_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_12.jpg",
+      "brand": "Schweppes",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 223,
+      "thumbnail": "thumbs/thumb_schweppes_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_13.jpg",
+      "brand": "Schweppes",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 224,
+      "thumbnail": "thumbs/thumb_schweppes_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_14.jpg",
+      "brand": "Schweppes",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 225,
+      "thumbnail": "thumbs/thumb_schweppes_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_15.jpg",
+      "brand": "Schweppes",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 226,
+      "thumbnail": "thumbs/thumb_schweppes_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_16.jpg",
+      "brand": "Schweppes",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 227,
+      "thumbnail": "thumbs/thumb_schweppes_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_17.jpg",
+      "brand": "Schweppes",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 228,
+      "thumbnail": "thumbs/thumb_schweppes_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_18.jpg",
+      "brand": "Schweppes",
+      "location": "Strapper Vest",
+      "sort_order": 229,
+      "thumbnail": "thumbs/thumb_schweppes_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_19.jpg",
+      "brand": "Schweppes",
+      "location": "Superscreen Billboard",
+      "sort_order": 230,
+      "thumbnail": "thumbs/thumb_schweppes_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_20.jpg",
+      "brand": "Schweppes",
+      "location": "Saddle Cloth",
+      "sort_order": 231,
+      "thumbnail": "thumbs/thumb_schweppes_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_21.jpg",
+      "brand": "Schweppes",
+      "location": "Winning Post Signage",
+      "sort_order": 232,
+      "thumbnail": "thumbs/thumb_schweppes_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_22.jpg",
+      "brand": "Schweppes",
+      "location": "Winner Sash",
+      "sort_order": 233,
+      "thumbnail": "thumbs/thumb_schweppes_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_23.jpg",
+      "brand": "Schweppes",
+      "location": "TVGI - Logo",
+      "sort_order": 234,
+      "thumbnail": "thumbs/thumb_schweppes_23.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_24.jpg",
+      "brand": "Schweppes",
+      "location": "TVGI - Text",
+      "sort_order": 235,
+      "thumbnail": "thumbs/thumb_schweppes_24.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "schweppes_25.jpg",
+      "brand": "Schweppes",
+      "location": "Fashion on the Field Marquee Backdrop",
+      "sort_order": 236,
+      "thumbnail": "thumbs/thumb_schweppes_25.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_0.jpg",
+      "brand": "Howden",
+      "location": "Starting Stalls Signage",
+      "sort_order": 237,
+      "thumbnail": "thumbs/thumb_howden_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_1.jpg",
+      "brand": "Howden",
+      "location": "Starting Stalls Signage",
+      "sort_order": 238,
+      "thumbnail": "thumbs/thumb_howden_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_2.jpg",
+      "brand": "Howden",
+      "location": "Virtual - Top of Starting Stalls",
+      "sort_order": 239,
+      "thumbnail": "thumbs/thumb_howden_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_3.jpg",
+      "brand": "Howden",
+      "location": "800m Mark Signage",
+      "sort_order": 240,
+      "thumbnail": "thumbs/thumb_howden_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_4.jpg",
+      "brand": "Howden",
+      "location": "A-Frame Signage",
+      "sort_order": 241,
+      "thumbnail": "thumbs/thumb_howden_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_5.jpg",
+      "brand": "Howden",
+      "location": "Mounting Yard Grass Signage",
+      "sort_order": 242,
+      "thumbnail": "thumbs/thumb_howden_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_6.jpg",
+      "brand": "Howden",
+      "location": "Superscreen LED - Insuring Greatness",
+      "sort_order": 243,
+      "thumbnail": "thumbs/thumb_howden_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_7.jpg",
+      "brand": "Howden",
+      "location": "Superscreen Billboard - Insuring Greatness",
+      "sort_order": 244,
+      "thumbnail": "thumbs/thumb_howden_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_8.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 245,
+      "thumbnail": "thumbs/thumb_howden_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_9.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 246,
+      "thumbnail": "thumbs/thumb_howden_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_10.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 247,
+      "thumbnail": "thumbs/thumb_howden_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_11.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 248,
+      "thumbnail": "thumbs/thumb_howden_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_12.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 249,
+      "thumbnail": "thumbs/thumb_howden_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_13.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 250,
+      "thumbnail": "thumbs/thumb_howden_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_14.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 251,
+      "thumbnail": "thumbs/thumb_howden_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_15.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 252,
+      "thumbnail": "thumbs/thumb_howden_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_16.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 253,
+      "thumbnail": "thumbs/thumb_howden_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_17.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 254,
+      "thumbnail": "thumbs/thumb_howden_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_18.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 255,
+      "thumbnail": "thumbs/thumb_howden_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_19.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 256,
+      "thumbnail": "thumbs/thumb_howden_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_20.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 257,
+      "thumbnail": "thumbs/thumb_howden_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_21.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 258,
+      "thumbnail": "thumbs/thumb_howden_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_22.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 259,
+      "thumbnail": "thumbs/thumb_howden_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_23.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 260,
+      "thumbnail": "thumbs/thumb_howden_23.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_24.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 261,
+      "thumbnail": "thumbs/thumb_howden_24.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_25.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 262,
+      "thumbnail": "thumbs/thumb_howden_25.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_26.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 263,
+      "thumbnail": "thumbs/thumb_howden_26.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_27.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 264,
+      "thumbnail": "thumbs/thumb_howden_27.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_28.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 265,
+      "thumbnail": "thumbs/thumb_howden_28.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_29.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 266,
+      "thumbnail": "thumbs/thumb_howden_29.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_30.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 267,
+      "thumbnail": "thumbs/thumb_howden_30.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_31.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 268,
+      "thumbnail": "thumbs/thumb_howden_31.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_32.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 269,
+      "thumbnail": "thumbs/thumb_howden_32.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_33.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 270,
+      "thumbnail": "thumbs/thumb_howden_33.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_34.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 271,
+      "thumbnail": "thumbs/thumb_howden_34.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_35.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 272,
+      "thumbnail": "thumbs/thumb_howden_35.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_36.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 273,
+      "thumbnail": "thumbs/thumb_howden_36.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_37.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 274,
+      "thumbnail": "thumbs/thumb_howden_37.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_38.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 275,
+      "thumbnail": "thumbs/thumb_howden_38.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_39.jpg",
+      "brand": "Howden",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 276,
+      "thumbnail": "thumbs/thumb_howden_39.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_40.jpg",
+      "brand": "Howden",
+      "location": "Trophy Table",
+      "sort_order": 277,
+      "thumbnail": "thumbs/thumb_howden_40.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_41.jpg",
+      "brand": "Howden",
+      "location": "Studio",
+      "sort_order": 278,
+      "thumbnail": "thumbs/thumb_howden_41.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_42.jpg",
+      "brand": "Howden",
+      "location": "Desk - Mounting Yard",
+      "sort_order": 279,
+      "thumbnail": "thumbs/thumb_howden_42.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_43.jpg",
+      "brand": "Howden",
+      "location": "Mounting Yard Barrier Covers",
+      "sort_order": 280,
+      "thumbnail": "thumbs/thumb_howden_43.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_44.jpg",
+      "brand": "Howden",
+      "location": "Winning Post Signage",
+      "sort_order": 281,
+      "thumbnail": "thumbs/thumb_howden_44.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_45.jpg",
+      "brand": "Howden",
+      "location": "Fashion on the Field Card",
+      "sort_order": 282,
+      "thumbnail": "thumbs/thumb_howden_45.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_46.jpg",
+      "brand": "Howden",
+      "location": "Barrier Attendant Helmet",
+      "sort_order": 283,
+      "thumbnail": "thumbs/thumb_howden_46.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_47.jpg",
+      "brand": "Howden",
+      "location": "Barrier Attendant Vest",
+      "sort_order": 284,
+      "thumbnail": "thumbs/thumb_howden_47.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_48.jpg",
+      "brand": "Howden",
+      "location": "Fashion on the Field Winner Sash",
+      "sort_order": 285,
+      "thumbnail": "thumbs/thumb_howden_48.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_49.jpg",
+      "brand": "Howden",
+      "location": "Mounting Yard Arch",
+      "sort_order": 286,
+      "thumbnail": "thumbs/thumb_howden_49.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_50.jpg",
+      "brand": "Howden",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 287,
+      "thumbnail": "thumbs/thumb_howden_50.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_51.jpg",
+      "brand": "Howden",
+      "location": "Superscreen Billboard",
+      "sort_order": 288,
+      "thumbnail": "thumbs/thumb_howden_51.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_52.jpg",
+      "brand": "Howden",
+      "location": "Superscreen Billboard",
+      "sort_order": 289,
+      "thumbnail": "thumbs/thumb_howden_52.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_53.jpg",
+      "brand": "Howden",
+      "location": "Superscreen Billboard",
+      "sort_order": 290,
+      "thumbnail": "thumbs/thumb_howden_53.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_54.jpg",
+      "brand": "Howden",
+      "location": "Saddle Cloth",
+      "sort_order": 291,
+      "thumbnail": "thumbs/thumb_howden_54.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_55.jpg",
+      "brand": "Howden",
+      "location": "Strapper Vest",
+      "sort_order": 292,
+      "thumbnail": "thumbs/thumb_howden_55.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_56.jpg",
+      "brand": "Howden",
+      "location": "Virtual Home Straight - Insuring Greatness",
+      "sort_order": 293,
+      "thumbnail": "thumbs/thumb_howden_56.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_57.jpg",
+      "brand": "Howden",
+      "location": "TVGI - Finish Line",
+      "sort_order": 294,
+      "thumbnail": "thumbs/thumb_howden_57.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_58.jpg",
+      "brand": "Howden",
+      "location": "Winning Horse Rug",
+      "sort_order": 295,
+      "thumbnail": "thumbs/thumb_howden_58.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_59.jpg",
+      "brand": "Howden",
+      "location": "Trophy",
+      "sort_order": 296,
+      "thumbnail": "thumbs/thumb_howden_59.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_60.jpg",
+      "brand": "Howden",
+      "location": "Virtual Home Straight",
+      "sort_order": 297,
+      "thumbnail": "thumbs/thumb_howden_60.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_61.jpg",
+      "brand": "Howden",
+      "location": "Virtual Grass Sign - Behind Starting Stalls",
+      "sort_order": 298,
+      "thumbnail": "thumbs/thumb_howden_61.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "howden_62.jpg",
+      "brand": "Howden",
+      "location": "Superscreen LED",
+      "sort_order": 299,
+      "thumbnail": "thumbs/thumb_howden_62.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cirka_0.jpg",
+      "brand": "Cirka",
+      "location": "Superscreen LED",
+      "sort_order": 300,
+      "thumbnail": "thumbs/thumb_cirka_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cirka_1.jpg",
+      "brand": "Cirka",
+      "location": "Superscreen LED",
+      "sort_order": 301,
+      "thumbnail": "thumbs/thumb_cirka_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cirka_2.jpg",
+      "brand": "Cirka",
+      "location": "800m Mark Signage",
+      "sort_order": 302,
+      "thumbnail": "thumbs/thumb_cirka_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cirka_3.jpg",
+      "brand": "Cirka",
+      "location": "Winning Post Signage",
+      "sort_order": 303,
+      "thumbnail": "thumbs/thumb_cirka_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cirka_4.jpg",
+      "brand": "Cirka",
+      "location": "Saddle Cloth",
+      "sort_order": 304,
+      "thumbnail": "thumbs/thumb_cirka_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cirka_5.jpg",
+      "brand": "Cirka",
+      "location": "Strapper Vest",
+      "sort_order": 305,
+      "thumbnail": "thumbs/thumb_cirka_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cirka_6.jpg",
+      "brand": "Cirka",
+      "location": "Starting Stalls Signage",
+      "sort_order": 306,
+      "thumbnail": "thumbs/thumb_cirka_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cirka_7.jpg",
+      "brand": "Cirka",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 307,
+      "thumbnail": "thumbs/thumb_cirka_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cirka_8.jpg",
+      "brand": "Cirka",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 308,
+      "thumbnail": "thumbs/thumb_cirka_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cirka_9.jpg",
+      "brand": "Cirka",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 309,
+      "thumbnail": "thumbs/thumb_cirka_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cirka_10.jpg",
+      "brand": "Cirka",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 310,
+      "thumbnail": "thumbs/thumb_cirka_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cirka_11.jpg",
+      "brand": "Cirka",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 311,
+      "thumbnail": "thumbs/thumb_cirka_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_0.jpg",
+      "brand": "G.H. Mumm",
+      "location": "Starting Stalls Signage",
+      "sort_order": 312,
+      "thumbnail": "thumbs/thumb_g_h_mumm_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_1.jpg",
+      "brand": "G.H. Mumm",
+      "location": "Starting Stalls Signage",
+      "sort_order": 313,
+      "thumbnail": "thumbs/thumb_g_h_mumm_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_2.jpg",
+      "brand": "G.H. Mumm",
+      "location": "800m Mark Signage",
+      "sort_order": 314,
+      "thumbnail": "thumbs/thumb_g_h_mumm_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_3.jpg",
+      "brand": "G.H. Mumm",
+      "location": "800m Mark Signage",
+      "sort_order": 315,
+      "thumbnail": "thumbs/thumb_g_h_mumm_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_4.jpg",
+      "brand": "G.H. Mumm",
+      "location": "A-Frame Signage",
+      "sort_order": 316,
+      "thumbnail": "thumbs/thumb_g_h_mumm_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_5.jpg",
+      "brand": "G.H. Mumm",
+      "location": "Precinct Signage",
+      "sort_order": 317,
+      "thumbnail": "thumbs/thumb_g_h_mumm_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_6.jpg",
+      "brand": "G.H. Mumm",
+      "location": "Precinct Signage",
+      "sort_order": 318,
+      "thumbnail": "thumbs/thumb_g_h_mumm_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_7.jpg",
+      "brand": "G.H. Mumm",
+      "location": "Precinct Signage",
+      "sort_order": 319,
+      "thumbnail": "thumbs/thumb_g_h_mumm_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_8.jpg",
+      "brand": "G.H. Mumm",
+      "location": "Superscreen Billboard",
+      "sort_order": 320,
+      "thumbnail": "thumbs/thumb_g_h_mumm_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_9.jpg",
+      "brand": "G.H. Mumm",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 321,
+      "thumbnail": "thumbs/thumb_g_h_mumm_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_10.jpg",
+      "brand": "G.H. Mumm",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 322,
+      "thumbnail": "thumbs/thumb_g_h_mumm_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_11.jpg",
+      "brand": "G.H. Mumm",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 323,
+      "thumbnail": "thumbs/thumb_g_h_mumm_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_12.jpg",
+      "brand": "G.H. Mumm",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 324,
+      "thumbnail": "thumbs/thumb_g_h_mumm_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_13.jpg",
+      "brand": "G.H. Mumm",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 325,
+      "thumbnail": "thumbs/thumb_g_h_mumm_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_14.jpg",
+      "brand": "G.H. Mumm",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 326,
+      "thumbnail": "thumbs/thumb_g_h_mumm_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_15.jpg",
+      "brand": "G.H. Mumm",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 327,
+      "thumbnail": "thumbs/thumb_g_h_mumm_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_16.jpg",
+      "brand": "G.H. Mumm",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 328,
+      "thumbnail": "thumbs/thumb_g_h_mumm_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_17.jpg",
+      "brand": "G.H. Mumm",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 329,
+      "thumbnail": "thumbs/thumb_g_h_mumm_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_18.jpg",
+      "brand": "G.H. Mumm",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 330,
+      "thumbnail": "thumbs/thumb_g_h_mumm_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_19.jpg",
+      "brand": "G.H. Mumm",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 331,
+      "thumbnail": "thumbs/thumb_g_h_mumm_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_20.jpg",
+      "brand": "G.H. Mumm",
+      "location": "Saddle Cloth",
+      "sort_order": 332,
+      "thumbnail": "thumbs/thumb_g_h_mumm_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_21.jpg",
+      "brand": "G.H. Mumm",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 333,
+      "thumbnail": "thumbs/thumb_g_h_mumm_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_22.jpg",
+      "brand": "G.H. Mumm",
+      "location": "Strapper Vest",
+      "sort_order": 334,
+      "thumbnail": "thumbs/thumb_g_h_mumm_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_23.jpg",
+      "brand": "G.H. Mumm",
+      "location": "Winning Post Signage",
+      "sort_order": 335,
+      "thumbnail": "thumbs/thumb_g_h_mumm_23.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_h_mumm_24.jpg",
+      "brand": "G.H. Mumm",
+      "location": "TVGI - Logo",
+      "sort_order": 336,
+      "thumbnail": "thumbs/thumb_g_h_mumm_24.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_0.jpg",
+      "brand": "Channel 9",
+      "location": "Starting Stalls Signage",
+      "sort_order": 337,
+      "thumbnail": "thumbs/thumb_channel_9_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_1.jpg",
+      "brand": "Channel 9",
+      "location": "Studio",
+      "sort_order": 338,
+      "thumbnail": "thumbs/thumb_channel_9_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_2.jpg",
+      "brand": "Channel 9",
+      "location": "800m Mark Signage",
+      "sort_order": 339,
+      "thumbnail": "thumbs/thumb_channel_9_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_3.jpg",
+      "brand": "Channel 9",
+      "location": "A-Frame Signage",
+      "sort_order": 340,
+      "thumbnail": "thumbs/thumb_channel_9_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_4.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI - Logo",
+      "sort_order": 341,
+      "thumbnail": "thumbs/thumb_channel_9_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_5.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI - Logo",
+      "sort_order": 342,
+      "thumbnail": "thumbs/thumb_channel_9_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_6.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI - Logo",
+      "sort_order": 343,
+      "thumbnail": "thumbs/thumb_channel_9_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_7.jpg",
+      "brand": "Channel 9",
+      "location": "Precinct Signage",
+      "sort_order": 344,
+      "thumbnail": "thumbs/thumb_channel_9_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_8.jpg",
+      "brand": "Channel 9",
+      "location": "Precinct Signage",
+      "sort_order": 345,
+      "thumbnail": "thumbs/thumb_channel_9_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_9.jpg",
+      "brand": "Channel 9",
+      "location": "Precinct Signage",
+      "sort_order": 346,
+      "thumbnail": "thumbs/thumb_channel_9_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_10.jpg",
+      "brand": "Channel 9",
+      "location": "Mounting Yard Grass Signage",
+      "sort_order": 347,
+      "thumbnail": "thumbs/thumb_channel_9_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_11.jpg",
+      "brand": "Channel 9",
+      "location": "Saddle Cloth",
+      "sort_order": 348,
+      "thumbnail": "thumbs/thumb_channel_9_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_12.jpg",
+      "brand": "Channel 9",
+      "location": "Strapper Vest",
+      "sort_order": 349,
+      "thumbnail": "thumbs/thumb_channel_9_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_13.jpg",
+      "brand": "Channel 9",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 350,
+      "thumbnail": "thumbs/thumb_channel_9_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_14.jpg",
+      "brand": "Channel 9",
+      "location": "Virtual Home Straight",
+      "sort_order": 351,
+      "thumbnail": "thumbs/thumb_channel_9_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_15.jpg",
+      "brand": "Channel 9",
+      "location": "Virtual Home Straight",
+      "sort_order": 352,
+      "thumbnail": "thumbs/thumb_channel_9_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_16.jpg",
+      "brand": "Channel 9",
+      "location": "Virtual Home Straight",
+      "sort_order": 353,
+      "thumbnail": "thumbs/thumb_channel_9_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_17.jpg",
+      "brand": "Channel 9",
+      "location": "Winning Post Signage",
+      "sort_order": 354,
+      "thumbnail": "thumbs/thumb_channel_9_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_18.jpg",
+      "brand": "Channel 9",
+      "location": "Winning Post Signage",
+      "sort_order": 355,
+      "thumbnail": "thumbs/thumb_channel_9_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_19.jpg",
+      "brand": "Channel 9",
+      "location": "Superscreen Billboard",
+      "sort_order": 356,
+      "thumbnail": "thumbs/thumb_channel_9_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_20.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 357,
+      "thumbnail": "thumbs/thumb_channel_9_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_21.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 358,
+      "thumbnail": "thumbs/thumb_channel_9_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_22.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 359,
+      "thumbnail": "thumbs/thumb_channel_9_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_23.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 360,
+      "thumbnail": "thumbs/thumb_channel_9_23.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_24.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 361,
+      "thumbnail": "thumbs/thumb_channel_9_24.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_25.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 362,
+      "thumbnail": "thumbs/thumb_channel_9_25.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_26.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 363,
+      "thumbnail": "thumbs/thumb_channel_9_26.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_27.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 364,
+      "thumbnail": "thumbs/thumb_channel_9_27.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_28.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 365,
+      "thumbnail": "thumbs/thumb_channel_9_28.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_29.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 366,
+      "thumbnail": "thumbs/thumb_channel_9_29.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_30.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 367,
+      "thumbnail": "thumbs/thumb_channel_9_30.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_31.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 368,
+      "thumbnail": "thumbs/thumb_channel_9_31.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_32.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 369,
+      "thumbnail": "thumbs/thumb_channel_9_32.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_33.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 370,
+      "thumbnail": "thumbs/thumb_channel_9_33.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_34.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 371,
+      "thumbnail": "thumbs/thumb_channel_9_34.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_35.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 372,
+      "thumbnail": "thumbs/thumb_channel_9_35.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_36.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 373,
+      "thumbnail": "thumbs/thumb_channel_9_36.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_37.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 374,
+      "thumbnail": "thumbs/thumb_channel_9_37.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_38.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 375,
+      "thumbnail": "thumbs/thumb_channel_9_38.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_39.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 376,
+      "thumbnail": "thumbs/thumb_channel_9_39.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_40.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 377,
+      "thumbnail": "thumbs/thumb_channel_9_40.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_41.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 378,
+      "thumbnail": "thumbs/thumb_channel_9_41.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_42.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 379,
+      "thumbnail": "thumbs/thumb_channel_9_42.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_43.jpg",
+      "brand": "Channel 9",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 380,
+      "thumbnail": "thumbs/thumb_channel_9_43.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_44.jpg",
+      "brand": "Channel 9",
+      "location": "Virtual - Top of Starting Stalls",
+      "sort_order": 381,
+      "thumbnail": "thumbs/thumb_channel_9_44.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "channel_9_45.jpg",
+      "brand": "Channel 9",
+      "location": "Virtual Grass Sign - Behind Starting Stalls",
+      "sort_order": 382,
+      "thumbnail": "thumbs/thumb_channel_9_45.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_0.jpg",
+      "brand": "Inglis",
+      "location": "Winning Post Signage",
+      "sort_order": 383,
+      "thumbnail": "thumbs/thumb_inglis_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_1.jpg",
+      "brand": "Inglis",
+      "location": "Winning Post Signage",
+      "sort_order": 384,
+      "thumbnail": "thumbs/thumb_inglis_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_2.jpg",
+      "brand": "Inglis",
+      "location": "Starting Stalls Signage",
+      "sort_order": 385,
+      "thumbnail": "thumbs/thumb_inglis_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_3.jpg",
+      "brand": "Inglis",
+      "location": "Starting Stalls Signage",
+      "sort_order": 386,
+      "thumbnail": "thumbs/thumb_inglis_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_4.jpg",
+      "brand": "Inglis",
+      "location": "800m Mark Signage",
+      "sort_order": 387,
+      "thumbnail": "thumbs/thumb_inglis_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_5.jpg",
+      "brand": "Inglis",
+      "location": "800m Mark Signage",
+      "sort_order": 388,
+      "thumbnail": "thumbs/thumb_inglis_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_6.jpg",
+      "brand": "Inglis",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 389,
+      "thumbnail": "thumbs/thumb_inglis_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_7.jpg",
+      "brand": "Inglis",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 390,
+      "thumbnail": "thumbs/thumb_inglis_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_8.jpg",
+      "brand": "Inglis",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 391,
+      "thumbnail": "thumbs/thumb_inglis_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_9.jpg",
+      "brand": "Inglis",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 392,
+      "thumbnail": "thumbs/thumb_inglis_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_10.jpg",
+      "brand": "Inglis",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 393,
+      "thumbnail": "thumbs/thumb_inglis_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_11.jpg",
+      "brand": "Inglis",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 394,
+      "thumbnail": "thumbs/thumb_inglis_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_12.jpg",
+      "brand": "Inglis",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 395,
+      "thumbnail": "thumbs/thumb_inglis_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_13.jpg",
+      "brand": "Inglis",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 396,
+      "thumbnail": "thumbs/thumb_inglis_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_14.jpg",
+      "brand": "Inglis",
+      "location": "Superscreen Billboard",
+      "sort_order": 397,
+      "thumbnail": "thumbs/thumb_inglis_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_15.jpg",
+      "brand": "Inglis",
+      "location": "A-Frame Signage",
+      "sort_order": 398,
+      "thumbnail": "thumbs/thumb_inglis_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_16.jpg",
+      "brand": "Inglis",
+      "location": "Saddle Cloth",
+      "sort_order": 399,
+      "thumbnail": "thumbs/thumb_inglis_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_17.jpg",
+      "brand": "Inglis",
+      "location": "Strapper Vest",
+      "sort_order": 400,
+      "thumbnail": "thumbs/thumb_inglis_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_18.jpg",
+      "brand": "Inglis",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 401,
+      "thumbnail": "thumbs/thumb_inglis_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_19.jpg",
+      "brand": "Inglis",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 402,
+      "thumbnail": "thumbs/thumb_inglis_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_20.jpg",
+      "brand": "Inglis",
+      "location": "Winner Sash",
+      "sort_order": 403,
+      "thumbnail": "thumbs/thumb_inglis_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "inglis_21.jpg",
+      "brand": "Inglis",
+      "location": "TVGI - Logo",
+      "sort_order": 404,
+      "thumbnail": "thumbs/thumb_inglis_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "yulong_0.jpg",
+      "brand": "Yulong",
+      "location": "800m Mark Signage",
+      "sort_order": 405,
+      "thumbnail": "thumbs/thumb_yulong_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tcl_0.jpg",
+      "brand": "TCL",
+      "location": "Superscreen Billboard",
+      "sort_order": 406,
+      "thumbnail": "thumbs/thumb_tcl_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tcl_1.jpg",
+      "brand": "TCL",
+      "location": "TVGI - Logo",
+      "sort_order": 407,
+      "thumbnail": "thumbs/thumb_tcl_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tcl_2.jpg",
+      "brand": "TCL",
+      "location": "TVGI - Logo",
+      "sort_order": 408,
+      "thumbnail": "thumbs/thumb_tcl_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tcl_3.jpg",
+      "brand": "TCL",
+      "location": "Superscreen LED - Innovation For Every Room in the House",
+      "sort_order": 409,
+      "thumbnail": "thumbs/thumb_tcl_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tcl_4.jpg",
+      "brand": "TCL",
+      "location": "800m Mark Signage",
+      "sort_order": 410,
+      "thumbnail": "thumbs/thumb_tcl_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tcl_5.jpg",
+      "brand": "TCL",
+      "location": "800m Mark Signage",
+      "sort_order": 411,
+      "thumbnail": "thumbs/thumb_tcl_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tcl_6.jpg",
+      "brand": "TCL",
+      "location": "Superscreen LED",
+      "sort_order": 412,
+      "thumbnail": "thumbs/thumb_tcl_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tcl_7.jpg",
+      "brand": "TCL",
+      "location": "A-Frame Signage",
+      "sort_order": 413,
+      "thumbnail": "thumbs/thumb_tcl_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tcl_8.jpg",
+      "brand": "TCL",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 414,
+      "thumbnail": "thumbs/thumb_tcl_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tcl_9.jpg",
+      "brand": "TCL",
+      "location": "Winning Post Signage",
+      "sort_order": 415,
+      "thumbnail": "thumbs/thumb_tcl_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tcl_10.jpg",
+      "brand": "TCL",
+      "location": "Saddle Cloth",
+      "sort_order": 416,
+      "thumbnail": "thumbs/thumb_tcl_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tcl_11.jpg",
+      "brand": "TCL",
+      "location": "Strapper Vest",
+      "sort_order": 417,
+      "thumbnail": "thumbs/thumb_tcl_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tcl_12.jpg",
+      "brand": "TCL",
+      "location": "Fashion on the Field Marquee Backdrop",
+      "sort_order": 418,
+      "thumbnail": "thumbs/thumb_tcl_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tcl_13.jpg",
+      "brand": "TCL",
+      "location": "Winner Sash",
+      "sort_order": 419,
+      "thumbnail": "thumbs/thumb_tcl_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tcl_14.jpg",
+      "brand": "TCL",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 420,
+      "thumbnail": "thumbs/thumb_tcl_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tcl_15.jpg",
+      "brand": "TCL",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 421,
+      "thumbnail": "thumbs/thumb_tcl_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_0.jpg",
+      "brand": "Asahi",
+      "location": "Superscreen LED",
+      "sort_order": 422,
+      "thumbnail": "thumbs/thumb_asahi_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_1.jpg",
+      "brand": "Asahi",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 423,
+      "thumbnail": "thumbs/thumb_asahi_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_2.jpg",
+      "brand": "Asahi",
+      "location": "Saddle Cloth",
+      "sort_order": 424,
+      "thumbnail": "thumbs/thumb_asahi_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_3.jpg",
+      "brand": "Asahi",
+      "location": "Strapper Vest",
+      "sort_order": 425,
+      "thumbnail": "thumbs/thumb_asahi_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_4.jpg",
+      "brand": "Asahi",
+      "location": "800m Mark Signage",
+      "sort_order": 426,
+      "thumbnail": "thumbs/thumb_asahi_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_5.jpg",
+      "brand": "Asahi",
+      "location": "A-Frame Signage",
+      "sort_order": 427,
+      "thumbnail": "thumbs/thumb_asahi_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_6.jpg",
+      "brand": "Asahi",
+      "location": "Mounting Yard Grass Signage",
+      "sort_order": 428,
+      "thumbnail": "thumbs/thumb_asahi_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_7.jpg",
+      "brand": "Asahi",
+      "location": "Virtual - Top of Starting Stalls",
+      "sort_order": 429,
+      "thumbnail": "thumbs/thumb_asahi_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_8.jpg",
+      "brand": "Asahi",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 430,
+      "thumbnail": "thumbs/thumb_asahi_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_9.jpg",
+      "brand": "Asahi",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 431,
+      "thumbnail": "thumbs/thumb_asahi_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_10.jpg",
+      "brand": "Asahi",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 432,
+      "thumbnail": "thumbs/thumb_asahi_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_11.jpg",
+      "brand": "Asahi",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 433,
+      "thumbnail": "thumbs/thumb_asahi_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_12.jpg",
+      "brand": "Asahi",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 434,
+      "thumbnail": "thumbs/thumb_asahi_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_13.jpg",
+      "brand": "Asahi",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 435,
+      "thumbnail": "thumbs/thumb_asahi_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_14.jpg",
+      "brand": "Asahi",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 436,
+      "thumbnail": "thumbs/thumb_asahi_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_15.jpg",
+      "brand": "Asahi",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 437,
+      "thumbnail": "thumbs/thumb_asahi_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_16.jpg",
+      "brand": "Asahi",
+      "location": "Virtual Grass Sign - Behind Starting Stalls",
+      "sort_order": 438,
+      "thumbnail": "thumbs/thumb_asahi_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_17.jpg",
+      "brand": "Asahi",
+      "location": "Virtual Home Straight",
+      "sort_order": 439,
+      "thumbnail": "thumbs/thumb_asahi_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "mcdonalds_0.jpg",
+      "brand": "McDonalds",
+      "location": "Precinct Signage",
+      "sort_order": 440,
+      "thumbnail": "thumbs/thumb_mcdonalds_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "mcdonalds_1.jpg",
+      "brand": "McDonalds",
+      "location": "Precinct Signage",
+      "sort_order": 441,
+      "thumbnail": "thumbs/thumb_mcdonalds_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "mcdonalds_2.jpg",
+      "brand": "McDonalds",
+      "location": "Balustrade",
+      "sort_order": 442,
+      "thumbnail": "thumbs/thumb_mcdonalds_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "mcdonalds_3.jpg",
+      "brand": "McDonalds",
+      "location": "800m Mark Signage",
+      "sort_order": 443,
+      "thumbnail": "thumbs/thumb_mcdonalds_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_0.jpg",
+      "brand": "Coolmore",
+      "location": "Starting Stalls Signage",
+      "sort_order": 444,
+      "thumbnail": "thumbs/thumb_coolmore_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_1.jpg",
+      "brand": "Coolmore",
+      "location": "Starting Stalls Signage",
+      "sort_order": 445,
+      "thumbnail": "thumbs/thumb_coolmore_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_2.jpg",
+      "brand": "Coolmore",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 446,
+      "thumbnail": "thumbs/thumb_coolmore_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_3.jpg",
+      "brand": "Coolmore",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 447,
+      "thumbnail": "thumbs/thumb_coolmore_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_4.jpg",
+      "brand": "Coolmore",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 448,
+      "thumbnail": "thumbs/thumb_coolmore_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_5.jpg",
+      "brand": "Coolmore",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 449,
+      "thumbnail": "thumbs/thumb_coolmore_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_6.jpg",
+      "brand": "Coolmore",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 450,
+      "thumbnail": "thumbs/thumb_coolmore_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_7.jpg",
+      "brand": "Coolmore",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 451,
+      "thumbnail": "thumbs/thumb_coolmore_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_8.jpg",
+      "brand": "Coolmore",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 452,
+      "thumbnail": "thumbs/thumb_coolmore_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_9.jpg",
+      "brand": "Coolmore",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 453,
+      "thumbnail": "thumbs/thumb_coolmore_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_10.jpg",
+      "brand": "Coolmore",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 454,
+      "thumbnail": "thumbs/thumb_coolmore_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_11.jpg",
+      "brand": "Coolmore",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 455,
+      "thumbnail": "thumbs/thumb_coolmore_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_12.jpg",
+      "brand": "Coolmore",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 456,
+      "thumbnail": "thumbs/thumb_coolmore_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_13.jpg",
+      "brand": "Coolmore",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 457,
+      "thumbnail": "thumbs/thumb_coolmore_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_14.jpg",
+      "brand": "Coolmore",
+      "location": "A-Frame Signage",
+      "sort_order": 458,
+      "thumbnail": "thumbs/thumb_coolmore_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_15.jpg",
+      "brand": "Coolmore",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 459,
+      "thumbnail": "thumbs/thumb_coolmore_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_16.jpg",
+      "brand": "Coolmore",
+      "location": "Superscreen Billboard",
+      "sort_order": 460,
+      "thumbnail": "thumbs/thumb_coolmore_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_17.jpg",
+      "brand": "Coolmore",
+      "location": "TVGI - Text",
+      "sort_order": 461,
+      "thumbnail": "thumbs/thumb_coolmore_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_18.jpg",
+      "brand": "Coolmore",
+      "location": "Saddle Cloth",
+      "sort_order": 462,
+      "thumbnail": "thumbs/thumb_coolmore_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_19.jpg",
+      "brand": "Coolmore",
+      "location": "Strapper Vest",
+      "sort_order": 463,
+      "thumbnail": "thumbs/thumb_coolmore_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_20.jpg",
+      "brand": "Coolmore",
+      "location": "Winning Post Signage",
+      "sort_order": 464,
+      "thumbnail": "thumbs/thumb_coolmore_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_21.jpg",
+      "brand": "Coolmore",
+      "location": "TVGI - Logo",
+      "sort_order": 465,
+      "thumbnail": "thumbs/thumb_coolmore_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coolmore_22.jpg",
+      "brand": "Coolmore",
+      "location": "Winning Horse Rug",
+      "sort_order": 466,
+      "thumbnail": "thumbs/thumb_coolmore_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_0.jpg",
+      "brand": "Darley",
+      "location": "Starting Stalls Signage",
+      "sort_order": 467,
+      "thumbnail": "thumbs/thumb_darley_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_1.jpg",
+      "brand": "Darley",
+      "location": "Winning Post Signage",
+      "sort_order": 468,
+      "thumbnail": "thumbs/thumb_darley_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_2.jpg",
+      "brand": "Darley",
+      "location": "Superscreen Billboard",
+      "sort_order": 469,
+      "thumbnail": "thumbs/thumb_darley_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_3.jpg",
+      "brand": "Darley",
+      "location": "A-Frame Signage",
+      "sort_order": 470,
+      "thumbnail": "thumbs/thumb_darley_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_4.jpg",
+      "brand": "Darley",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 471,
+      "thumbnail": "thumbs/thumb_darley_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_5.jpg",
+      "brand": "Darley",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 472,
+      "thumbnail": "thumbs/thumb_darley_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_6.jpg",
+      "brand": "Darley",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 473,
+      "thumbnail": "thumbs/thumb_darley_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_7.jpg",
+      "brand": "Darley",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 474,
+      "thumbnail": "thumbs/thumb_darley_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_8.jpg",
+      "brand": "Darley",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 475,
+      "thumbnail": "thumbs/thumb_darley_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_9.jpg",
+      "brand": "Darley",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 476,
+      "thumbnail": "thumbs/thumb_darley_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_10.jpg",
+      "brand": "Darley",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 477,
+      "thumbnail": "thumbs/thumb_darley_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_11.jpg",
+      "brand": "Darley",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 478,
+      "thumbnail": "thumbs/thumb_darley_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_12.jpg",
+      "brand": "Darley",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 479,
+      "thumbnail": "thumbs/thumb_darley_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_13.jpg",
+      "brand": "Darley",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 480,
+      "thumbnail": "thumbs/thumb_darley_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_14.jpg",
+      "brand": "Darley",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 481,
+      "thumbnail": "thumbs/thumb_darley_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_15.jpg",
+      "brand": "Darley",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 482,
+      "thumbnail": "thumbs/thumb_darley_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_16.jpg",
+      "brand": "Darley",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 483,
+      "thumbnail": "thumbs/thumb_darley_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_17.jpg",
+      "brand": "Darley",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 484,
+      "thumbnail": "thumbs/thumb_darley_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_18.jpg",
+      "brand": "Darley",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 485,
+      "thumbnail": "thumbs/thumb_darley_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_19.jpg",
+      "brand": "Darley",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 486,
+      "thumbnail": "thumbs/thumb_darley_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_20.jpg",
+      "brand": "Darley",
+      "location": "Saddle Cloth",
+      "sort_order": 487,
+      "thumbnail": "thumbs/thumb_darley_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_21.jpg",
+      "brand": "Darley",
+      "location": "Strapper Vest",
+      "sort_order": 488,
+      "thumbnail": "thumbs/thumb_darley_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_22.jpg",
+      "brand": "Darley",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 489,
+      "thumbnail": "thumbs/thumb_darley_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "darley_23.jpg",
+      "brand": "Darley",
+      "location": "TVGI - Logo",
+      "sort_order": 490,
+      "thumbnail": "thumbs/thumb_darley_23.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sharp_eit_0.jpg",
+      "brand": "Sharp EIT",
+      "location": "Starting Stalls Signage",
+      "sort_order": 491,
+      "thumbnail": "thumbs/thumb_sharp_eit_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sharp_eit_1.jpg",
+      "brand": "Sharp EIT",
+      "location": "Strapper Vest",
+      "sort_order": 492,
+      "thumbnail": "thumbs/thumb_sharp_eit_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sharp_eit_2.jpg",
+      "brand": "Sharp EIT",
+      "location": "Saddle Cloth",
+      "sort_order": 493,
+      "thumbnail": "thumbs/thumb_sharp_eit_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sharp_eit_3.jpg",
+      "brand": "Sharp EIT",
+      "location": "Superscreen Billboard",
+      "sort_order": 494,
+      "thumbnail": "thumbs/thumb_sharp_eit_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sharp_eit_4.jpg",
+      "brand": "Sharp EIT",
+      "location": "TVGI - Logo",
+      "sort_order": 495,
+      "thumbnail": "thumbs/thumb_sharp_eit_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sharp_eit_5.jpg",
+      "brand": "Sharp EIT",
+      "location": "A-Frame Signage",
+      "sort_order": 496,
+      "thumbnail": "thumbs/thumb_sharp_eit_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sharp_eit_6.jpg",
+      "brand": "Sharp EIT",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 497,
+      "thumbnail": "thumbs/thumb_sharp_eit_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sharp_eit_7.jpg",
+      "brand": "Sharp EIT",
+      "location": "Winning Post Signage",
+      "sort_order": 498,
+      "thumbnail": "thumbs/thumb_sharp_eit_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "world_pool_0.jpg",
+      "brand": "World Pool",
+      "location": "Starting Stalls Signage",
+      "sort_order": 499,
+      "thumbnail": "thumbs/thumb_world_pool_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "world_pool_1.jpg",
+      "brand": "World Pool",
+      "location": "A-Frame Signage",
+      "sort_order": 500,
+      "thumbnail": "thumbs/thumb_world_pool_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "world_pool_2.jpg",
+      "brand": "World Pool",
+      "location": "Winning Post Signage",
+      "sort_order": 501,
+      "thumbnail": "thumbs/thumb_world_pool_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "world_pool_3.jpg",
+      "brand": "World Pool",
+      "location": "Saddle Cloth",
+      "sort_order": 502,
+      "thumbnail": "thumbs/thumb_world_pool_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "world_pool_4.jpg",
+      "brand": "World Pool",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 503,
+      "thumbnail": "thumbs/thumb_world_pool_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "world_pool_5.jpg",
+      "brand": "World Pool",
+      "location": "Superscreen Billboard",
+      "sort_order": 504,
+      "thumbnail": "thumbs/thumb_world_pool_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "world_pool_6.jpg",
+      "brand": "World Pool",
+      "location": "Strapper Vest",
+      "sort_order": 505,
+      "thumbnail": "thumbs/thumb_world_pool_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "world_pool_7.jpg",
+      "brand": "World Pool",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 506,
+      "thumbnail": "thumbs/thumb_world_pool_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "world_pool_8.jpg",
+      "brand": "World Pool",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 507,
+      "thumbnail": "thumbs/thumb_world_pool_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "world_pool_9.jpg",
+      "brand": "World Pool",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 508,
+      "thumbnail": "thumbs/thumb_world_pool_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "victoria_racing_club_0.jpg",
+      "brand": "Victoria Racing Club",
+      "location": "Starting Stalls Signage",
+      "sort_order": 509,
+      "thumbnail": "thumbs/thumb_victoria_racing_club_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "victoria_racing_club_1.jpg",
+      "brand": "Victoria Racing Club",
+      "location": "Starting Stalls Signage",
+      "sort_order": 510,
+      "thumbnail": "thumbs/thumb_victoria_racing_club_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "victoria_racing_club_2.jpg",
+      "brand": "Victoria Racing Club",
+      "location": "Saddle Cloth",
+      "sort_order": 511,
+      "thumbnail": "thumbs/thumb_victoria_racing_club_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "victoria_racing_club_3.jpg",
+      "brand": "Victoria Racing Club",
+      "location": "TVGI - Logo",
+      "sort_order": 512,
+      "thumbnail": "thumbs/thumb_victoria_racing_club_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "victoria_racing_club_4.jpg",
+      "brand": "Victoria Racing Club",
+      "location": "TVGI - Logo",
+      "sort_order": 513,
+      "thumbnail": "thumbs/thumb_victoria_racing_club_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "victoria_racing_club_5.jpg",
+      "brand": "Victoria Racing Club",
+      "location": "TVGI - Logo",
+      "sort_order": 514,
+      "thumbnail": "thumbs/thumb_victoria_racing_club_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "victoria_racing_club_6.jpg",
+      "brand": "Victoria Racing Club",
+      "location": "Studio",
+      "sort_order": 515,
+      "thumbnail": "thumbs/thumb_victoria_racing_club_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "victoria_racing_club_7.jpg",
+      "brand": "Victoria Racing Club",
+      "location": "Mounting Yard Grass Signage",
+      "sort_order": 516,
+      "thumbnail": "thumbs/thumb_victoria_racing_club_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "victoria_racing_club_8.jpg",
+      "brand": "Victoria Racing Club",
+      "location": "Desk - Mounting Yard",
+      "sort_order": 517,
+      "thumbnail": "thumbs/thumb_victoria_racing_club_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "victoria_racing_club_9.jpg",
+      "brand": "Victoria Racing Club",
+      "location": "TVGI - Finish Line",
+      "sort_order": 518,
+      "thumbnail": "thumbs/thumb_victoria_racing_club_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "victoria_racing_club_10.jpg",
+      "brand": "Victoria Racing Club",
+      "location": "TVGI - Finish Line",
+      "sort_order": 519,
+      "thumbnail": "thumbs/thumb_victoria_racing_club_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "victoria_racing_club_11.jpg",
+      "brand": "Victoria Racing Club",
+      "location": "Fashions on the Field",
+      "sort_order": 520,
+      "thumbnail": "thumbs/thumb_victoria_racing_club_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "victoria_racing_club_12.jpg",
+      "brand": "Victoria Racing Club",
+      "location": "Roof",
+      "sort_order": 521,
+      "thumbnail": "thumbs/thumb_victoria_racing_club_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "victoria_racing_club_13.jpg",
+      "brand": "Victoria Racing Club",
+      "location": "Strapper Vest",
+      "sort_order": 522,
+      "thumbnail": "thumbs/thumb_victoria_racing_club_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "victoria_racing_club_14.jpg",
+      "brand": "Victoria Racing Club",
+      "location": "Winning Post Signage",
+      "sort_order": 523,
+      "thumbnail": "thumbs/thumb_victoria_racing_club_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "victoria_racing_club_15.jpg",
+      "brand": "Victoria Racing Club",
+      "location": "Winning Post Arch",
+      "sort_order": 524,
+      "thumbnail": "thumbs/thumb_victoria_racing_club_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "victoria_racing_club_16.jpg",
+      "brand": "Victoria Racing Club",
+      "location": "Winning Post Enclosure",
+      "sort_order": 525,
+      "thumbnail": "thumbs/thumb_victoria_racing_club_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "victoria_racing_club_17.jpg",
+      "brand": "Victoria Racing Club",
+      "location": "Reporter Microphone",
+      "sort_order": 526,
+      "thumbnail": "thumbs/thumb_victoria_racing_club_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "melbourne_cup_carnival_0.jpg",
+      "brand": "Melbourne Cup Carnival",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 527,
+      "thumbnail": "thumbs/thumb_melbourne_cup_carnival_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "melbourne_cup_carnival_1.jpg",
+      "brand": "Melbourne Cup Carnival",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 528,
+      "thumbnail": "thumbs/thumb_melbourne_cup_carnival_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "melbourne_cup_carnival_2.jpg",
+      "brand": "Melbourne Cup Carnival",
+      "location": "Studio",
+      "sort_order": 529,
+      "thumbnail": "thumbs/thumb_melbourne_cup_carnival_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "melbourne_cup_carnival_3.jpg",
+      "brand": "Melbourne Cup Carnival",
+      "location": "TVGI - Logo",
+      "sort_order": 530,
+      "thumbnail": "thumbs/thumb_melbourne_cup_carnival_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "melbourne_cup_carnival_4.jpg",
+      "brand": "Melbourne Cup Carnival",
+      "location": "TVGI - Logo",
+      "sort_order": 531,
+      "thumbnail": "thumbs/thumb_melbourne_cup_carnival_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "melbourne_cup_carnival_5.jpg",
+      "brand": "Melbourne Cup Carnival",
+      "location": "TVGI - Logo",
+      "sort_order": 532,
+      "thumbnail": "thumbs/thumb_melbourne_cup_carnival_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "melbourne_cup_carnival_6.jpg",
+      "brand": "Melbourne Cup Carnival",
+      "location": "TVGI - Logo",
+      "sort_order": 533,
+      "thumbnail": "thumbs/thumb_melbourne_cup_carnival_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "melbourne_cup_carnival_7.jpg",
+      "brand": "Melbourne Cup Carnival",
+      "location": "Desk - Mounting Yard",
+      "sort_order": 534,
+      "thumbnail": "thumbs/thumb_melbourne_cup_carnival_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "melbourne_cup_carnival_8.jpg",
+      "brand": "Melbourne Cup Carnival",
+      "location": "TVGI - Finish Line",
+      "sort_order": 535,
+      "thumbnail": "thumbs/thumb_melbourne_cup_carnival_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "melbourne_cup_carnival_9.jpg",
+      "brand": "Melbourne Cup Carnival",
+      "location": "TVGI - Finish Line",
+      "sort_order": 536,
+      "thumbnail": "thumbs/thumb_melbourne_cup_carnival_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "melbourne_cup_carnival_10.jpg",
+      "brand": "Melbourne Cup Carnival",
+      "location": "Reporter Microphone",
+      "sort_order": 537,
+      "thumbnail": "thumbs/thumb_melbourne_cup_carnival_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "melbourne_cup_carnival_11.jpg",
+      "brand": "Melbourne Cup Carnival",
+      "location": "Fashions on the Field",
+      "sort_order": 538,
+      "thumbnail": "thumbs/thumb_melbourne_cup_carnival_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "melbourne_cup_carnival_12.jpg",
+      "brand": "Melbourne Cup Carnival",
+      "location": "Superscreen Billboard",
+      "sort_order": 539,
+      "thumbnail": "thumbs/thumb_melbourne_cup_carnival_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "melbourne_cup_carnival_13.jpg",
+      "brand": "Melbourne Cup Carnival",
+      "location": "Fashion on the Field Winner Sash",
+      "sort_order": 540,
+      "thumbnail": "thumbs/thumb_melbourne_cup_carnival_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_0.jpg",
+      "brand": "ABC Bullion",
+      "location": "Starting Stalls Signage",
+      "sort_order": 541,
+      "thumbnail": "thumbs/thumb_abc_bullion_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_1.jpg",
+      "brand": "ABC Bullion",
+      "location": "Trophy",
+      "sort_order": 542,
+      "thumbnail": "thumbs/thumb_abc_bullion_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_2.jpg",
+      "brand": "ABC Bullion",
+      "location": "Trophy",
+      "sort_order": 543,
+      "thumbnail": "thumbs/thumb_abc_bullion_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_3.jpg",
+      "brand": "ABC Bullion",
+      "location": "Fashion on the field Marquee Backdrop",
+      "sort_order": 544,
+      "thumbnail": "thumbs/thumb_abc_bullion_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_4.jpg",
+      "brand": "ABC Bullion",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 545,
+      "thumbnail": "thumbs/thumb_abc_bullion_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_5.jpg",
+      "brand": "ABC Bullion",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 546,
+      "thumbnail": "thumbs/thumb_abc_bullion_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_6.jpg",
+      "brand": "ABC Bullion",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 547,
+      "thumbnail": "thumbs/thumb_abc_bullion_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_7.jpg",
+      "brand": "ABC Bullion",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 548,
+      "thumbnail": "thumbs/thumb_abc_bullion_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_8.jpg",
+      "brand": "ABC Bullion",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 549,
+      "thumbnail": "thumbs/thumb_abc_bullion_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_9.jpg",
+      "brand": "ABC Bullion",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 550,
+      "thumbnail": "thumbs/thumb_abc_bullion_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_10.jpg",
+      "brand": "ABC Bullion",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 551,
+      "thumbnail": "thumbs/thumb_abc_bullion_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_11.jpg",
+      "brand": "ABC Bullion",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 552,
+      "thumbnail": "thumbs/thumb_abc_bullion_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_12.jpg",
+      "brand": "ABC Bullion",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 553,
+      "thumbnail": "thumbs/thumb_abc_bullion_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_13.jpg",
+      "brand": "ABC Bullion",
+      "location": "Strapper Vest",
+      "sort_order": 554,
+      "thumbnail": "thumbs/thumb_abc_bullion_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_14.jpg",
+      "brand": "ABC Bullion",
+      "location": "Superscreen Billboard",
+      "sort_order": 555,
+      "thumbnail": "thumbs/thumb_abc_bullion_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_15.jpg",
+      "brand": "ABC Bullion",
+      "location": "Superscreen Billboard",
+      "sort_order": 556,
+      "thumbnail": "thumbs/thumb_abc_bullion_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_16.jpg",
+      "brand": "ABC Bullion",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 557,
+      "thumbnail": "thumbs/thumb_abc_bullion_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_17.jpg",
+      "brand": "ABC Bullion",
+      "location": "Winning Post Signage",
+      "sort_order": 558,
+      "thumbnail": "thumbs/thumb_abc_bullion_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_18.jpg",
+      "brand": "ABC Bullion",
+      "location": "Winning Post Signage",
+      "sort_order": 559,
+      "thumbnail": "thumbs/thumb_abc_bullion_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_19.jpg",
+      "brand": "ABC Bullion",
+      "location": "Saddle Cloth",
+      "sort_order": 560,
+      "thumbnail": "thumbs/thumb_abc_bullion_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "abc_bullion_20.jpg",
+      "brand": "ABC Bullion",
+      "location": "TVGI - Logo",
+      "sort_order": 561,
+      "thumbnail": "thumbs/thumb_abc_bullion_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "de_bortoli_0.jpg",
+      "brand": "De Bortoli",
+      "location": "Superscreen LED - Limoncello Spritz",
+      "sort_order": 562,
+      "thumbnail": "thumbs/thumb_de_bortoli_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "de_bortoli_1.jpg",
+      "brand": "De Bortoli",
+      "location": "Superscreen LED",
+      "sort_order": 563,
+      "thumbnail": "thumbs/thumb_de_bortoli_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "de_bortoli_2.jpg",
+      "brand": "De Bortoli",
+      "location": "Precinct Signage",
+      "sort_order": 564,
+      "thumbnail": "thumbs/thumb_de_bortoli_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "de_bortoli_3.jpg",
+      "brand": "De Bortoli",
+      "location": "Fashion on the Field Marquee Backdrop",
+      "sort_order": 565,
+      "thumbnail": "thumbs/thumb_de_bortoli_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sigma_0.jpg",
+      "brand": "Sigma",
+      "location": "Winner Sash",
+      "sort_order": 566,
+      "thumbnail": "thumbs/thumb_sigma_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sigma_1.jpg",
+      "brand": "Sigma",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 567,
+      "thumbnail": "thumbs/thumb_sigma_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sigma_2.jpg",
+      "brand": "Sigma",
+      "location": "Winning Post Signage",
+      "sort_order": 568,
+      "thumbnail": "thumbs/thumb_sigma_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sigma_3.jpg",
+      "brand": "Sigma",
+      "location": "Saddle Cloth",
+      "sort_order": 569,
+      "thumbnail": "thumbs/thumb_sigma_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sigma_4.jpg",
+      "brand": "Sigma",
+      "location": "Strapper Vest",
+      "sort_order": 570,
+      "thumbnail": "thumbs/thumb_sigma_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sigma_5.jpg",
+      "brand": "Sigma",
+      "location": "Starting Stalls Signage",
+      "sort_order": 571,
+      "thumbnail": "thumbs/thumb_sigma_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sigma_6.jpg",
+      "brand": "Sigma",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 572,
+      "thumbnail": "thumbs/thumb_sigma_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sigma_7.jpg",
+      "brand": "Sigma",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 573,
+      "thumbnail": "thumbs/thumb_sigma_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sigma_8.jpg",
+      "brand": "Sigma",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 574,
+      "thumbnail": "thumbs/thumb_sigma_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sigma_9.jpg",
+      "brand": "Sigma",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 575,
+      "thumbnail": "thumbs/thumb_sigma_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sigma_10.jpg",
+      "brand": "Sigma",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 576,
+      "thumbnail": "thumbs/thumb_sigma_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hong_kong_jockey_club_0.jpg",
+      "brand": "Hong Kong Jockey Club",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 577,
+      "thumbnail": "thumbs/thumb_hong_kong_jockey_club_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hong_kong_jockey_club_1.jpg",
+      "brand": "Hong Kong Jockey Club",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 578,
+      "thumbnail": "thumbs/thumb_hong_kong_jockey_club_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hong_kong_jockey_club_2.jpg",
+      "brand": "Hong Kong Jockey Club",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 579,
+      "thumbnail": "thumbs/thumb_hong_kong_jockey_club_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hong_kong_jockey_club_3.jpg",
+      "brand": "Hong Kong Jockey Club",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 580,
+      "thumbnail": "thumbs/thumb_hong_kong_jockey_club_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hong_kong_jockey_club_4.jpg",
+      "brand": "Hong Kong Jockey Club",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 581,
+      "thumbnail": "thumbs/thumb_hong_kong_jockey_club_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hong_kong_jockey_club_5.jpg",
+      "brand": "Hong Kong Jockey Club",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 582,
+      "thumbnail": "thumbs/thumb_hong_kong_jockey_club_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hong_kong_jockey_club_6.jpg",
+      "brand": "Hong Kong Jockey Club",
+      "location": "TVGI Text - Race Name",
+      "sort_order": 583,
+      "thumbnail": "thumbs/thumb_hong_kong_jockey_club_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hong_kong_jockey_club_7.jpg",
+      "brand": "Hong Kong Jockey Club",
+      "location": "Mounting Yard LED Gate Signage",
+      "sort_order": 584,
+      "thumbnail": "thumbs/thumb_hong_kong_jockey_club_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hong_kong_jockey_club_8.jpg",
+      "brand": "Hong Kong Jockey Club",
+      "location": "Superscreen Billboard",
+      "sort_order": 585,
+      "thumbnail": "thumbs/thumb_hong_kong_jockey_club_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hong_kong_jockey_club_9.jpg",
+      "brand": "Hong Kong Jockey Club",
+      "location": "Starting Stalls Signage",
+      "sort_order": 586,
+      "thumbnail": "thumbs/thumb_hong_kong_jockey_club_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "smirnoff_0.jpg",
+      "brand": "Smirnoff",
+      "location": "Precinct Signage",
+      "sort_order": 587,
+      "thumbnail": "thumbs/thumb_smirnoff_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "herald_sun_0.jpg",
+      "brand": "Herald Sun",
+      "location": "Superscreen LED",
+      "sort_order": 588,
+      "thumbnail": "thumbs/thumb_herald_sun_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "didi_0.jpg",
+      "brand": "DiDi",
+      "location": "Umbrella",
+      "sort_order": 589,
+      "thumbnail": "thumbs/thumb_didi_0.jpg"
+    }
+  ],
+  "annotation_images": [],
+  "created_at": "2026-12-06T11:16:06.826044",
+  "source_file_sha256": "a37df18cadfd734a85db60e359184b1f4805d29b5cb79298260f8c9360d5685b"
+}
