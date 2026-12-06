@@ -1,0 +1,3982 @@
+{
+  "id": "brief-20261206103941",
+  "client": "",
+  "event": "20261126",
+  "competition": null,
+  "sport": null,
+  "broadcaster": "SC",
+  "date_start": "2026-11-26",
+  "date_end": null,
+  "notes": null,
+  "rules": null,
+  "source_clips": [
+    "20261126_20261126_SC_Adelaide_Day01_Fox_1315_1315",
+    "20261127_20261127_SC_Adelaide_Day02_Fox_0800_0800",
+    "20261128_20261128_SC_Adelaide_Day03_Fox_0910_0910",
+    "20261129_20261129_SC_Adelaide_Day04_Fox_0910_0910"
+  ],
+  "brands": [
+    "Dunlop",
+    "Seiko",
+    "Pirtek",
+    "Supercars",
+    "Supercars Travel",
+    "Shannons",
+    "Repco",
+    "Coates",
+    "Coopers",
+    "Super2",
+    "Subaru",
+    "Volkswagen Amarok",
+    "BP",
+    "Boost Mobile",
+    "Thrifty",
+    "Repco Rewards",
+    "Foxtel",
+    "Kayo",
+    "Penrite",
+    "Commvault",
+    "Logicalis",
+    "BLAHST",
+    "Adelaide",
+    "Toyota",
+    "Penrite/BLAHST",
+    "Valvoline",
+    "Hino",
+    "Vili's Pies",
+    "RAA",
+    "Airtouch",
+    "Niterra",
+    "Hi-Tec Oils",
+    "Wurth",
+    "Adelaide Marriott",
+    "Century Batteries",
+    "Fireball",
+    "The Advertiser",
+    "Smart Group",
+    "Pringles",
+    "Beacon Lighting",
+    "Armor All",
+    "Equip Super",
+    "Battery World",
+    "Tyrepower",
+    "Total Energies",
+    "Titanium Caravans",
+    "Bailey Ladders",
+    "McMahons",
+    "TRG",
+    "All Occasion Cruises",
+    "Canon",
+    "ACE IT",
+    "Mega Rewards",
+    "Simba Car Hire"
+  ],
+  "locations": [
+    "Winners Cap",
+    "Watch Tower",
+    "Victory Lane Bollard",
+    "Victory Lane",
+    "Tyres",
+    "TV Screen - Event Logo",
+    "Truck",
+    "Trophy Stand",
+    "Trophy",
+    "Staff Uniform",
+    "Side Skirt - Series Logo",
+    "Safety Car",
+    "Recovery Car",
+    "Presenter Desk",
+    "Presenter Clothing",
+    "Presenter Cap",
+    "Precinct Signage",
+    "Pole Position Arch",
+    "Pole Award Hat",
+    "Pole Award Cheque",
+    "Pit Garage Sign",
+    "Pit Building Balustrade",
+    "Pillar - Sprint Cup",
+    "Pillar",
+    "Microphone",
+    "Medical Car",
+    "Helmet",
+    "Garage",
+    "Flag",
+    "Driver Suit - Series Logo",
+    "Driver Introduction Backdrop",
+    "Cool Down Room",
+    "Commentator Backdrop",
+    "Car Roof - Super 2 Series Logo",
+    "Car Door Decal - Rear Qtr Window",
+    "Car Door Decal",
+    "Brand Ambassador",
+    "Board",
+    "Billboard - 100 Years - Main Straight",
+    "Podium",
+    "Billboard - Main Straight",
+    "Podium Backdrop",
+    "Brake Marker - 100 Years - Main Straight",
+    "Foam Sign - Pit Entry",
+    "Mesh Signage - Pit Entry",
+    "Virtual Billboard - Main Straight",
+    "Overtrack Bridge - 100 Years - Main Straight",
+    "Overtrack Bridge - Main Straight",
+    "Pit Lane Gantry",
+    "Pit Building Balustrade - 100 Years",
+    "Mesh Signage - Pit Lane",
+    "Tyre Rubber - Pit Entry",
+    "Virtual Barrier - Main Straight",
+    "Billboard - Pit Exit",
+    "Starter's box - Main Straight",
+    "Timing Tower",
+    "Virtual Victory Lane Arch",
+    "Virtual Billboard - Pit Entry",
+    "Virtual Victory Lane",
+    "Big Screen Header - Turn 1",
+    "Overtrack Bridge - Turn 10",
+    "Barrier Block - Turn 10",
+    "Banner - Turn 10",
+    "Barrier Block - Turn 11",
+    "Tyre Rubber - Turn 11",
+    "Grass Painting - Turn 11",
+    "Barrier Block - Turn 11-12",
+    "Overtrack Bridge - Turn 11-12",
+    "Mesh Signage - Turn 1-2",
+    "Tyre Bundle - Turn 1-2",
+    "Billboard - Turn 1-2",
+    "Tyre Rubber - Turn 1-2",
+    "Ground Painting - Turn 1-2",
+    "Barrier Block - Turn 12-13",
+    "Barrier Block - Turn 13",
+    "Virtual Billboard - Turn 13",
+    "Billboard - Turn 13-14",
+    "Banner - Turn 13-14",
+    "Ground Painting - Turn 13-14",
+    "Barrier Block - Turn 13-14",
+    "Quad Screen - Turn 14",
+    "Big Screen Header - Turn 14",
+    "Big Screen Panels - Turn 14",
+    "Barrier Block - Turn 14",
+    "Grass Painting - Turn 14",
+    "Barrier Block - Turn 3 Exit",
+    "Barrier Block - Turn 3",
+    "Billboard - Turn 3",
+    "Tyre Rubber - Turn 3",
+    "Virtual Billboard - Turn 3 Exit",
+    "Overtrack Bridge - Turn 3-4",
+    "Billboard - Turn 4 Run Off",
+    "Ground Painting - Turn 4",
+    "Barrier Block - Turn 4",
+    "Virtual Billboard - Turn 4 Entry",
+    "Virtual Billboard - Turn 4 Exit",
+    "Tyre Rubber - Turn 4-5",
+    "Barrier Block - Turn 4-5",
+    "Billboard - Turn 4-5",
+    "Barrier Block - Turn 5-6",
+    "Billboard - Turn 5-6",
+    "Barrier Block - Turn 6",
+    "Billboard - Turn 6",
+    "Virtual Billboard - Turn 6 Entry",
+    "Virtual Overtrack - Turn 6 Exit",
+    "Billboard - Turn 7",
+    "Barrier Block - Turn 7 Exit",
+    "Virtual Billboard - Turn 7",
+    "Virtual Overtrack - Turn 7 Exit",
+    "Virtual Billboard - Turn 7 Exit",
+    "Overtrack Bridge - Turn 7-8",
+    "Billboard - Turn 7-8",
+    "Barrier Block - Turn 7-8",
+    "Barrier Block - Turn 8",
+    "Top of Barrier Block - Turn 8",
+    "Barrier Block - Turn 8 Exit",
+    "Ground Painting - Turn 8 Exit",
+    "Virtual Billboard - Turn 8 Approach",
+    "Barrier Block - Turn 8-9",
+    "Barrier Block - Turn 9",
+    "Ground Painting - Turn 9",
+    "Tyre Rubber / Barrier Block - Turn 9",
+    "Billboard - Turn 9",
+    "Virtual Billboard - Turn 9",
+    "Starter's Box - Main Straight",
+    "Barrier Block - Main Straight",
+    "Big Screen Panels - Main Straight",
+    "Grandstand Valance",
+    "Ground Painting - Start/Finish Line",
+    "Billboard - Pit Entry",
+    "Pit Building Balustrade - Pit Entry",
+    "Ground Painting - Pit Entry",
+    "Pit Building Balustrade - Pit Exit",
+    "Rear of Start Lights",
+    "Ground Painting - Pit Lane",
+    "Barrier Block - Pit Lane"
+  ],
+  "combinations": [
+    {
+      "brand": "Dunlop",
+      "location": "Winners Cap",
+      "auto_closed": false
+    },
+    {
+      "brand": "Seiko",
+      "location": "Watch Tower",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dunlop",
+      "location": "Victory Lane Bollard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Pirtek",
+      "location": "Victory Lane Bollard",
+      "auto_closed": false
+    },
+    {
+      "brand": "Pirtek",
+      "location": "Victory Lane",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dunlop",
+      "location": "Tyres",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars",
+      "location": "TV Screen - Event Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars Travel",
+      "location": "Truck",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars",
+      "location": "Truck",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dunlop",
+      "location": "Truck",
+      "auto_closed": false
+    },
+    {
+      "brand": "Shannons",
+      "location": "Truck",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dunlop",
+      "location": "Trophy Stand",
+      "auto_closed": false
+    },
+    {
+      "brand": "Repco",
+      "location": "Trophy Stand",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars",
+      "location": "Trophy Stand",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "Repco",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coates",
+      "location": "Staff Uniform",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coopers",
+      "location": "Staff Uniform",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars",
+      "location": "Staff Uniform",
+      "auto_closed": false
+    },
+    {
+      "brand": "Super2",
+      "location": "Side Skirt - Series Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Shannons",
+      "location": "Safety Car",
+      "auto_closed": false
+    },
+    {
+      "brand": "Subaru",
+      "location": "Safety Car",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars",
+      "location": "Safety Car",
+      "auto_closed": false
+    },
+    {
+      "brand": "Volkswagen Amarok",
+      "location": "Recovery Car",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars",
+      "location": "Presenter Desk",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Presenter Clothing",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dunlop",
+      "location": "Presenter Clothing",
+      "auto_closed": false
+    },
+    {
+      "brand": "Repco",
+      "location": "Presenter Clothing",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars",
+      "location": "Presenter Clothing",
+      "auto_closed": false
+    },
+    {
+      "brand": "Repco",
+      "location": "Presenter Cap",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars",
+      "location": "Presenter Cap",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars",
+      "location": "Precinct Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Boost Mobile",
+      "location": "Pole Position Arch",
+      "auto_closed": false
+    },
+    {
+      "brand": "Repco",
+      "location": "Pole Position Arch",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars",
+      "location": "Pole Position Arch",
+      "auto_closed": false
+    },
+    {
+      "brand": "Boost Mobile",
+      "location": "Pole Award Hat",
+      "auto_closed": false
+    },
+    {
+      "brand": "Boost Mobile",
+      "location": "Pole Award Cheque",
+      "auto_closed": false
+    },
+    {
+      "brand": "Thrifty",
+      "location": "Pit Garage Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars",
+      "location": "Pit Building Balustrade",
+      "auto_closed": false
+    },
+    {
+      "brand": "Repco",
+      "location": "Pillar - Sprint Cup",
+      "auto_closed": false
+    },
+    {
+      "brand": "Repco Rewards",
+      "location": "Pillar",
+      "auto_closed": false
+    },
+    {
+      "brand": "Repco",
+      "location": "Pillar",
+      "auto_closed": false
+    },
+    {
+      "brand": "Pirtek",
+      "location": "Pillar",
+      "auto_closed": false
+    },
+    {
+      "brand": "Repco",
+      "location": "Microphone",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars",
+      "location": "Microphone",
+      "auto_closed": false
+    },
+    {
+      "brand": "Shannons",
+      "location": "Medical Car",
+      "auto_closed": false
+    },
+    {
+      "brand": "Boost Mobile",
+      "location": "Helmet",
+      "auto_closed": false
+    },
+    {
+      "brand": "Boost Mobile",
+      "location": "Garage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Repco",
+      "location": "Flag",
+      "auto_closed": false
+    },
+    {
+      "brand": "Boost Mobile",
+      "location": "Flag",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dunlop",
+      "location": "Flag",
+      "auto_closed": false
+    },
+    {
+      "brand": "Pirtek",
+      "location": "Flag",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coopers",
+      "location": "Flag",
+      "auto_closed": false
+    },
+    {
+      "brand": "Super2",
+      "location": "Driver Suit - Series Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars",
+      "location": "Driver Introduction Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Cool Down Room",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars",
+      "location": "Cool Down Room",
+      "auto_closed": false
+    },
+    {
+      "brand": "Repco",
+      "location": "Commentator Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars",
+      "location": "Commentator Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dunlop",
+      "location": "Car Roof - Super 2 Series Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Super2",
+      "location": "Car Roof - Super 2 Series Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Car Door Decal - Rear Qtr Window",
+      "auto_closed": false
+    },
+    {
+      "brand": "Foxtel",
+      "location": "Car Door Decal - Rear Qtr Window",
+      "auto_closed": false
+    },
+    {
+      "brand": "Kayo",
+      "location": "Car Door Decal - Rear Qtr Window",
+      "auto_closed": false
+    },
+    {
+      "brand": "Repco",
+      "location": "Car Door Decal - Rear Qtr Window",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars",
+      "location": "Car Door Decal",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dunlop",
+      "location": "Brand Ambassador",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dunlop",
+      "location": "Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Penrite",
+      "location": "Billboard - 100 Years - Main Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars",
+      "location": "Podium",
+      "auto_closed": false
+    },
+    {
+      "brand": "Penrite",
+      "location": "Billboard - Main Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "Supercars",
+      "location": "Podium Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "Repco",
+      "location": "Podium Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "Penrite",
+      "location": "Brake Marker - 100 Years - Main Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Foam Sign - Pit Entry",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coates",
+      "location": "Mesh Signage - Pit Entry",
+      "auto_closed": false
+    },
+    {
+      "brand": "Commvault",
+      "location": "Virtual Billboard - Main Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "Penrite",
+      "location": "Overtrack Bridge - 100 Years - Main Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "Penrite",
+      "location": "Overtrack Bridge - Main Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Pit Lane Gantry",
+      "auto_closed": false
+    },
+    {
+      "brand": "Penrite",
+      "location": "Pit Building Balustrade",
+      "auto_closed": false
+    },
+    {
+      "brand": "Penrite",
+      "location": "Pit Building Balustrade - 100 Years",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Mesh Signage - Pit Lane",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Tyre Rubber - Pit Entry",
+      "auto_closed": false
+    },
+    {
+      "brand": "Commvault",
+      "location": "Virtual Barrier - Main Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "Penrite",
+      "location": "Pit Garage Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Logicalis",
+      "location": "Virtual Billboard - Main Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coates",
+      "location": "Billboard - Pit Exit",
+      "auto_closed": false
+    },
+    {
+      "brand": "Penrite",
+      "location": "Podium",
+      "auto_closed": false
+    },
+    {
+      "brand": "Penrite",
+      "location": "Podium Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "Penrite",
+      "location": "Presenter Desk",
+      "auto_closed": false
+    },
+    {
+      "brand": "Penrite",
+      "location": "Starter's box - Main Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "Penrite",
+      "location": "Timing Tower",
+      "auto_closed": false
+    },
+    {
+      "brand": "Penrite",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "Pirtek",
+      "location": "Virtual Victory Lane Arch",
+      "auto_closed": false
+    },
+    {
+      "brand": "Penrite",
+      "location": "Virtual Billboard - Pit Entry",
+      "auto_closed": false
+    },
+    {
+      "brand": "BLAHST",
+      "location": "Virtual Billboard - Pit Entry",
+      "auto_closed": false
+    },
+    {
+      "brand": "Pirtek",
+      "location": "Virtual Victory Lane",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adelaide",
+      "location": "Big Screen Header - Turn 1",
+      "auto_closed": false
+    },
+    {
+      "brand": "Toyota",
+      "location": "Overtrack Bridge - Turn 10",
+      "auto_closed": false
+    },
+    {
+      "brand": "Toyota",
+      "location": "Barrier Block - Turn 10",
+      "auto_closed": false
+    },
+    {
+      "brand": "Toyota",
+      "location": "Banner - Turn 10",
+      "auto_closed": false
+    },
+    {
+      "brand": "Penrite/BLAHST",
+      "location": "Barrier Block - Turn 11",
+      "auto_closed": false
+    },
+    {
+      "brand": "Penrite/BLAHST",
+      "location": "Tyre Rubber - Turn 11",
+      "auto_closed": false
+    },
+    {
+      "brand": "Penrite/BLAHST",
+      "location": "Grass Painting - Turn 11",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Barrier Block - Turn 11-12",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Overtrack Bridge - Turn 11-12",
+      "auto_closed": false
+    },
+    {
+      "brand": "Valvoline",
+      "location": "Mesh Signage - Turn 1-2",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hino",
+      "location": "Tyre Bundle - Turn 1-2",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Billboard - Turn 1-2",
+      "auto_closed": false
+    },
+    {
+      "brand": "Vili's Pies",
+      "location": "Tyre Rubber - Turn 1-2",
+      "auto_closed": false
+    },
+    {
+      "brand": "Valvoline",
+      "location": "Tyre Rubber - Turn 1-2",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adelaide",
+      "location": "Ground Painting - Turn 1-2",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Barrier Block - Turn 12-13",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coopers",
+      "location": "Barrier Block - Turn 12-13",
+      "auto_closed": false
+    },
+    {
+      "brand": "Boost Mobile",
+      "location": "Barrier Block - Turn 13",
+      "auto_closed": false
+    },
+    {
+      "brand": "Boost Mobile",
+      "location": "Virtual Billboard - Turn 13",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dunlop",
+      "location": "Billboard - Turn 13-14",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Banner - Turn 13-14",
+      "auto_closed": false
+    },
+    {
+      "brand": "RAA",
+      "location": "Ground Painting - Turn 13-14",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adelaide",
+      "location": "Barrier Block - Turn 13-14",
+      "auto_closed": false
+    },
+    {
+      "brand": "RAA",
+      "location": "Quad Screen - Turn 14",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adelaide",
+      "location": "Big Screen Header - Turn 14",
+      "auto_closed": false
+    },
+    {
+      "brand": "RAA",
+      "location": "Big Screen Panels - Turn 14",
+      "auto_closed": false
+    },
+    {
+      "brand": "RAA",
+      "location": "Barrier Block - Turn 14",
+      "auto_closed": false
+    },
+    {
+      "brand": "Airtouch",
+      "location": "Grass Painting - Turn 14",
+      "auto_closed": false
+    },
+    {
+      "brand": "RAA",
+      "location": "Grass Painting - Turn 14",
+      "auto_closed": false
+    },
+    {
+      "brand": "Niterra",
+      "location": "Barrier Block - Turn 3 Exit",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Barrier Block - Turn 3",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Billboard - Turn 3",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Tyre Rubber - Turn 3",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coates",
+      "location": "Virtual Billboard - Turn 3 Exit",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hi-Tec Oils",
+      "location": "Overtrack Bridge - Turn 3-4",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coates",
+      "location": "Billboard - Turn 4 Run Off",
+      "auto_closed": false
+    },
+    {
+      "brand": "Wurth",
+      "location": "Ground Painting - Turn 4",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adelaide Marriott",
+      "location": "Barrier Block - Turn 4",
+      "auto_closed": false
+    },
+    {
+      "brand": "Wurth",
+      "location": "Barrier Block - Turn 4",
+      "auto_closed": false
+    },
+    {
+      "brand": "Century Batteries",
+      "location": "Virtual Billboard - Turn 4 Entry",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dunlop",
+      "location": "Virtual Billboard - Turn 4 Entry",
+      "auto_closed": false
+    },
+    {
+      "brand": "Fireball",
+      "location": "Virtual Billboard - Turn 4 Entry",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coopers",
+      "location": "Virtual Billboard - Turn 4 Entry",
+      "auto_closed": false
+    },
+    {
+      "brand": "The Advertiser",
+      "location": "Virtual Billboard - Turn 4 Exit",
+      "auto_closed": false
+    },
+    {
+      "brand": "Wurth",
+      "location": "Tyre Rubber - Turn 4-5",
+      "auto_closed": false
+    },
+    {
+      "brand": "Smart Group",
+      "location": "Barrier Block - Turn 4-5",
+      "auto_closed": false
+    },
+    {
+      "brand": "Smart Group",
+      "location": "Billboard - Turn 4-5",
+      "auto_closed": false
+    },
+    {
+      "brand": "Wurth",
+      "location": "Barrier Block - Turn 5-6",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dunlop",
+      "location": "Billboard - Turn 5-6",
+      "auto_closed": false
+    },
+    {
+      "brand": "Repco",
+      "location": "Barrier Block - Turn 6",
+      "auto_closed": false
+    },
+    {
+      "brand": "Repco",
+      "location": "Billboard - Turn 6",
+      "auto_closed": false
+    },
+    {
+      "brand": "Coates",
+      "location": "Billboard - Turn 6",
+      "auto_closed": false
+    },
+    {
+      "brand": "Boost Mobile",
+      "location": "Virtual Billboard - Turn 6 Entry",
+      "auto_closed": false
+    },
+    {
+      "brand": "BLAHST",
+      "location": "Virtual Billboard - Turn 6 Entry",
+      "auto_closed": false
+    },
+    {
+      "brand": "Pringles",
+      "location": "Virtual Overtrack - Turn 6 Exit",
+      "auto_closed": false
+    },
+    {
+      "brand": "Beacon Lighting",
+      "location": "Virtual Overtrack - Turn 6 Exit",
+      "auto_closed": false
+    },
+    {
+      "brand": "Repco",
+      "location": "Billboard - Turn 7",
+      "auto_closed": false
+    },
+    {
+      "brand": "Armor All",
+      "location": "Barrier Block - Turn 7 Exit",
+      "auto_closed": false
+    },
+    {
+      "brand": "Equip Super",
+      "location": "Barrier Block - Turn 7 Exit",
+      "auto_closed": false
+    },
+    {
+      "brand": "Battery World",
+      "location": "Virtual Billboard - Turn 7",
+      "auto_closed": false
+    },
+    {
+      "brand": "Tyrepower",
+      "location": "Virtual Billboard - Turn 7",
+      "auto_closed": false
+    },
+    {
+      "brand": "Kayo",
+      "location": "Virtual Overtrack - Turn 7 Exit",
+      "auto_closed": false
+    },
+    {
+      "brand": "Total Energies",
+      "location": "Virtual Overtrack - Turn 7 Exit",
+      "auto_closed": false
+    },
+    {
+      "brand": "Titanium Caravans",
+      "location": "Virtual Billboard - Turn 7 Exit",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bailey Ladders",
+      "location": "Virtual Billboard - Turn 7 Exit",
+      "auto_closed": false
+    },
+    {
+      "brand": "Armor All",
+      "location": "Virtual Billboard - Turn 7 Exit",
+      "auto_closed": false
+    },
+    {
+      "brand": "Valvoline",
+      "location": "Overtrack Bridge - Turn 7-8",
+      "auto_closed": false
+    },
+    {
+      "brand": "Total Energies",
+      "location": "Billboard - Turn 7-8",
+      "auto_closed": false
+    },
+    {
+      "brand": "Total Energies",
+      "location": "Barrier Block - Turn 7-8",
+      "auto_closed": false
+    },
+    {
+      "brand": "Battery World",
+      "location": "Barrier Block - Turn 8",
+      "auto_closed": false
+    },
+    {
+      "brand": "Battery World",
+      "location": "Top of Barrier Block - Turn 8",
+      "auto_closed": false
+    },
+    {
+      "brand": "McMahons",
+      "location": "Barrier Block - Turn 8 Exit",
+      "auto_closed": false
+    },
+    {
+      "brand": "McMahons",
+      "location": "Ground Painting - Turn 8 Exit",
+      "auto_closed": false
+    },
+    {
+      "brand": "TRG",
+      "location": "Barrier Block - Turn 8",
+      "auto_closed": false
+    },
+    {
+      "brand": "All Occasion Cruises",
+      "location": "Virtual Billboard - Turn 8 Approach",
+      "auto_closed": false
+    },
+    {
+      "brand": "Canon",
+      "location": "Barrier Block - Turn 8-9",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hino",
+      "location": "Barrier Block - Turn 8-9",
+      "auto_closed": false
+    },
+    {
+      "brand": "Valvoline",
+      "location": "Barrier Block - Turn 9",
+      "auto_closed": false
+    },
+    {
+      "brand": "Valvoline",
+      "location": "Ground Painting - Turn 9",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adelaide Marriott",
+      "location": "Barrier Block - Turn 9",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hi-Tec Oils",
+      "location": "Tyre Rubber / Barrier Block - Turn 9",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hi-Tec Oils",
+      "location": "Billboard - Turn 9",
+      "auto_closed": false
+    },
+    {
+      "brand": "Shannons",
+      "location": "Virtual Billboard - Turn 9",
+      "auto_closed": false
+    },
+    {
+      "brand": "Valvoline",
+      "location": "Virtual Billboard - Turn 9",
+      "auto_closed": false
+    },
+    {
+      "brand": "ACE IT",
+      "location": "Starter's Box - Main Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "Mega Rewards",
+      "location": "Barrier Block - Main Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "Simba Car Hire",
+      "location": "Barrier Block - Main Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Barrier Block - Main Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adelaide",
+      "location": "Barrier Block - Main Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "Airtouch",
+      "location": "Big Screen Panels - Main Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adelaide",
+      "location": "Grandstand Valance",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adelaide",
+      "location": "Ground Painting - Start/Finish Line",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Overtrack Bridge - Main Straight",
+      "auto_closed": false
+    },
+    {
+      "brand": "Boost Mobile",
+      "location": "Billboard - Pit Entry",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adelaide",
+      "location": "Pit Building Balustrade - Pit Entry",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adelaide",
+      "location": "Ground Painting - Pit Entry",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Pit Building Balustrade - Pit Exit",
+      "auto_closed": false
+    },
+    {
+      "brand": "ACE IT",
+      "location": "Rear of Start Lights",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Ground Painting - Pit Lane",
+      "auto_closed": false
+    },
+    {
+      "brand": "BP",
+      "location": "Barrier Block - Pit Lane",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adelaide",
+      "location": "Barrier Block - Pit Lane",
+      "auto_closed": false
+    }
+  ],
+  "images": [
+    {
+      "type": "example",
+      "filename": "dunlop_0.jpg",
+      "brand": "Dunlop",
+      "location": "Winners Cap",
+      "sort_order": 0,
+      "thumbnail": "thumbs/thumb_dunlop_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_1.jpg",
+      "brand": "Dunlop",
+      "location": "Winners Cap",
+      "sort_order": 1,
+      "thumbnail": "thumbs/thumb_dunlop_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_2.jpg",
+      "brand": "Dunlop",
+      "location": "Winners Cap",
+      "sort_order": 2,
+      "thumbnail": "thumbs/thumb_dunlop_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_3.jpg",
+      "brand": "Dunlop",
+      "location": "Winners Cap",
+      "sort_order": 3,
+      "thumbnail": "thumbs/thumb_dunlop_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_4.jpg",
+      "brand": "Dunlop",
+      "location": "Winners Cap",
+      "sort_order": 4,
+      "thumbnail": "thumbs/thumb_dunlop_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_5.jpg",
+      "brand": "Dunlop",
+      "location": "Victory Lane Bollard",
+      "sort_order": 5,
+      "thumbnail": "thumbs/thumb_dunlop_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_6.jpg",
+      "brand": "Dunlop",
+      "location": "Tyres",
+      "sort_order": 6,
+      "thumbnail": "thumbs/thumb_dunlop_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_7.jpg",
+      "brand": "Dunlop",
+      "location": "Tyres",
+      "sort_order": 7,
+      "thumbnail": "thumbs/thumb_dunlop_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_8.jpg",
+      "brand": "Dunlop",
+      "location": "Truck",
+      "sort_order": 8,
+      "thumbnail": "thumbs/thumb_dunlop_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_9.jpg",
+      "brand": "Dunlop",
+      "location": "Truck",
+      "sort_order": 9,
+      "thumbnail": "thumbs/thumb_dunlop_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_10.jpg",
+      "brand": "Dunlop",
+      "location": "Trophy Stand",
+      "sort_order": 10,
+      "thumbnail": "thumbs/thumb_dunlop_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_11.jpg",
+      "brand": "Dunlop",
+      "location": "Presenter Clothing",
+      "sort_order": 11,
+      "thumbnail": "thumbs/thumb_dunlop_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_12.jpg",
+      "brand": "Dunlop",
+      "location": "Presenter Clothing",
+      "sort_order": 12,
+      "thumbnail": "thumbs/thumb_dunlop_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_13.jpg",
+      "brand": "Dunlop",
+      "location": "Flag",
+      "sort_order": 13,
+      "thumbnail": "thumbs/thumb_dunlop_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_14.jpg",
+      "brand": "Dunlop",
+      "location": "Flag",
+      "sort_order": 14,
+      "thumbnail": "thumbs/thumb_dunlop_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_15.jpg",
+      "brand": "Dunlop",
+      "location": "Car Roof - Super 2 Series Logo",
+      "sort_order": 15,
+      "thumbnail": "thumbs/thumb_dunlop_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_16.jpg",
+      "brand": "Dunlop",
+      "location": "Brand Ambassador",
+      "sort_order": 16,
+      "thumbnail": "thumbs/thumb_dunlop_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_17.jpg",
+      "brand": "Dunlop",
+      "location": "Brand Ambassador",
+      "sort_order": 17,
+      "thumbnail": "thumbs/thumb_dunlop_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_18.jpg",
+      "brand": "Dunlop",
+      "location": "Board",
+      "sort_order": 18,
+      "thumbnail": "thumbs/thumb_dunlop_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_19.jpg",
+      "brand": "Dunlop",
+      "location": "Billboard - Turn 13-14",
+      "sort_order": 19,
+      "thumbnail": "thumbs/thumb_dunlop_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_20.jpg",
+      "brand": "Dunlop",
+      "location": "Virtual Billboard - Turn 4 Entry",
+      "sort_order": 20,
+      "thumbnail": "thumbs/thumb_dunlop_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_21.jpg",
+      "brand": "Dunlop",
+      "location": "Billboard - Turn 5-6",
+      "sort_order": 21,
+      "thumbnail": "thumbs/thumb_dunlop_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "seiko_0.jpg",
+      "brand": "Seiko",
+      "location": "Watch Tower",
+      "sort_order": 22,
+      "thumbnail": "thumbs/thumb_seiko_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "seiko_1.jpg",
+      "brand": "Seiko",
+      "location": "Watch Tower",
+      "sort_order": 23,
+      "thumbnail": "thumbs/thumb_seiko_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "seiko_2.jpg",
+      "brand": "Seiko",
+      "location": "Watch Tower",
+      "sort_order": 24,
+      "thumbnail": "thumbs/thumb_seiko_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "pirtek_0.jpg",
+      "brand": "Pirtek",
+      "location": "Victory Lane Bollard",
+      "sort_order": 25,
+      "thumbnail": "thumbs/thumb_pirtek_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "pirtek_1.jpg",
+      "brand": "Pirtek",
+      "location": "Victory Lane",
+      "sort_order": 26,
+      "thumbnail": "thumbs/thumb_pirtek_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "pirtek_2.jpg",
+      "brand": "Pirtek",
+      "location": "Victory Lane",
+      "sort_order": 27,
+      "thumbnail": "thumbs/thumb_pirtek_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "pirtek_3.jpg",
+      "brand": "Pirtek",
+      "location": "Victory Lane",
+      "sort_order": 28,
+      "thumbnail": "thumbs/thumb_pirtek_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "pirtek_4.jpg",
+      "brand": "Pirtek",
+      "location": "Victory Lane",
+      "sort_order": 29,
+      "thumbnail": "thumbs/thumb_pirtek_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "pirtek_5.jpg",
+      "brand": "Pirtek",
+      "location": "Pillar",
+      "sort_order": 30,
+      "thumbnail": "thumbs/thumb_pirtek_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "pirtek_6.jpg",
+      "brand": "Pirtek",
+      "location": "Flag",
+      "sort_order": 31,
+      "thumbnail": "thumbs/thumb_pirtek_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "pirtek_7.jpg",
+      "brand": "Pirtek",
+      "location": "Flag",
+      "sort_order": 32,
+      "thumbnail": "thumbs/thumb_pirtek_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "pirtek_8.jpg",
+      "brand": "Pirtek",
+      "location": "Virtual Victory Lane Arch",
+      "sort_order": 33,
+      "thumbnail": "thumbs/thumb_pirtek_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "pirtek_9.jpg",
+      "brand": "Pirtek",
+      "location": "Virtual Victory Lane",
+      "sort_order": 34,
+      "thumbnail": "thumbs/thumb_pirtek_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_0.jpg",
+      "brand": "Supercars",
+      "location": "TV Screen - Event Logo",
+      "sort_order": 35,
+      "thumbnail": "thumbs/thumb_supercars_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_1.jpg",
+      "brand": "Supercars",
+      "location": "Truck",
+      "sort_order": 36,
+      "thumbnail": "thumbs/thumb_supercars_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_2.jpg",
+      "brand": "Supercars",
+      "location": "Trophy Stand",
+      "sort_order": 37,
+      "thumbnail": "thumbs/thumb_supercars_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_3.jpg",
+      "brand": "Supercars",
+      "location": "Trophy",
+      "sort_order": 38,
+      "thumbnail": "thumbs/thumb_supercars_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_4.jpg",
+      "brand": "Supercars",
+      "location": "Trophy",
+      "sort_order": 39,
+      "thumbnail": "thumbs/thumb_supercars_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_5.jpg",
+      "brand": "Supercars",
+      "location": "Trophy",
+      "sort_order": 40,
+      "thumbnail": "thumbs/thumb_supercars_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_6.jpg",
+      "brand": "Supercars",
+      "location": "Staff Uniform",
+      "sort_order": 41,
+      "thumbnail": "thumbs/thumb_supercars_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_7.jpg",
+      "brand": "Supercars",
+      "location": "Staff Uniform",
+      "sort_order": 42,
+      "thumbnail": "thumbs/thumb_supercars_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_8.jpg",
+      "brand": "Supercars",
+      "location": "Staff Uniform",
+      "sort_order": 43,
+      "thumbnail": "thumbs/thumb_supercars_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_9.jpg",
+      "brand": "Supercars",
+      "location": "Staff Uniform",
+      "sort_order": 44,
+      "thumbnail": "thumbs/thumb_supercars_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_10.jpg",
+      "brand": "Supercars",
+      "location": "Staff Uniform",
+      "sort_order": 45,
+      "thumbnail": "thumbs/thumb_supercars_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_11.jpg",
+      "brand": "Supercars",
+      "location": "Safety Car",
+      "sort_order": 46,
+      "thumbnail": "thumbs/thumb_supercars_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_12.jpg",
+      "brand": "Supercars",
+      "location": "Safety Car",
+      "sort_order": 47,
+      "thumbnail": "thumbs/thumb_supercars_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_13.jpg",
+      "brand": "Supercars",
+      "location": "Safety Car",
+      "sort_order": 48,
+      "thumbnail": "thumbs/thumb_supercars_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_14.jpg",
+      "brand": "Supercars",
+      "location": "Presenter Desk",
+      "sort_order": 49,
+      "thumbnail": "thumbs/thumb_supercars_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_15.jpg",
+      "brand": "Supercars",
+      "location": "Presenter Desk",
+      "sort_order": 50,
+      "thumbnail": "thumbs/thumb_supercars_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_16.jpg",
+      "brand": "Supercars",
+      "location": "Presenter Desk",
+      "sort_order": 51,
+      "thumbnail": "thumbs/thumb_supercars_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_17.jpg",
+      "brand": "Supercars",
+      "location": "Presenter Clothing",
+      "sort_order": 52,
+      "thumbnail": "thumbs/thumb_supercars_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_18.jpg",
+      "brand": "Supercars",
+      "location": "Presenter Clothing",
+      "sort_order": 53,
+      "thumbnail": "thumbs/thumb_supercars_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_19.jpg",
+      "brand": "Supercars",
+      "location": "Presenter Clothing",
+      "sort_order": 54,
+      "thumbnail": "thumbs/thumb_supercars_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_20.jpg",
+      "brand": "Supercars",
+      "location": "Presenter Clothing",
+      "sort_order": 55,
+      "thumbnail": "thumbs/thumb_supercars_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_21.jpg",
+      "brand": "Supercars",
+      "location": "Presenter Clothing",
+      "sort_order": 56,
+      "thumbnail": "thumbs/thumb_supercars_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_22.jpg",
+      "brand": "Supercars",
+      "location": "Presenter Cap",
+      "sort_order": 57,
+      "thumbnail": "thumbs/thumb_supercars_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_23.jpg",
+      "brand": "Supercars",
+      "location": "Precinct Signage",
+      "sort_order": 58,
+      "thumbnail": "thumbs/thumb_supercars_23.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_24.jpg",
+      "brand": "Supercars",
+      "location": "Pole Position Arch",
+      "sort_order": 59,
+      "thumbnail": "thumbs/thumb_supercars_24.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_25.jpg",
+      "brand": "Supercars",
+      "location": "Pole Position Arch",
+      "sort_order": 60,
+      "thumbnail": "thumbs/thumb_supercars_25.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_26.jpg",
+      "brand": "Supercars",
+      "location": "Pit Building Balustrade",
+      "sort_order": 61,
+      "thumbnail": "thumbs/thumb_supercars_26.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_27.jpg",
+      "brand": "Supercars",
+      "location": "Microphone",
+      "sort_order": 62,
+      "thumbnail": "thumbs/thumb_supercars_27.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_28.jpg",
+      "brand": "Supercars",
+      "location": "Microphone",
+      "sort_order": 63,
+      "thumbnail": "thumbs/thumb_supercars_28.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_29.jpg",
+      "brand": "Supercars",
+      "location": "Driver Introduction Backdrop",
+      "sort_order": 64,
+      "thumbnail": "thumbs/thumb_supercars_29.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_30.jpg",
+      "brand": "Supercars",
+      "location": "Driver Introduction Backdrop",
+      "sort_order": 65,
+      "thumbnail": "thumbs/thumb_supercars_30.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_31.jpg",
+      "brand": "Supercars",
+      "location": "Cool Down Room",
+      "sort_order": 66,
+      "thumbnail": "thumbs/thumb_supercars_31.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_32.jpg",
+      "brand": "Supercars",
+      "location": "Cool Down Room",
+      "sort_order": 67,
+      "thumbnail": "thumbs/thumb_supercars_32.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_33.jpg",
+      "brand": "Supercars",
+      "location": "Commentator Backdrop",
+      "sort_order": 68,
+      "thumbnail": "thumbs/thumb_supercars_33.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_34.jpg",
+      "brand": "Supercars",
+      "location": "Car Door Decal",
+      "sort_order": 69,
+      "thumbnail": "thumbs/thumb_supercars_34.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_35.jpg",
+      "brand": "Supercars",
+      "location": "Podium",
+      "sort_order": 70,
+      "thumbnail": "thumbs/thumb_supercars_35.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_36.jpg",
+      "brand": "Supercars",
+      "location": "Podium Backdrop",
+      "sort_order": 71,
+      "thumbnail": "thumbs/thumb_supercars_36.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_37.jpg",
+      "brand": "Supercars",
+      "location": "Podium Backdrop",
+      "sort_order": 72,
+      "thumbnail": "thumbs/thumb_supercars_37.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_38.jpg",
+      "brand": "Supercars",
+      "location": "Podium Backdrop",
+      "sort_order": 73,
+      "thumbnail": "thumbs/thumb_supercars_38.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "supercars_travel_0.jpg",
+      "brand": "Supercars Travel",
+      "location": "Truck",
+      "sort_order": 74,
+      "thumbnail": "thumbs/thumb_supercars_travel_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "shannons_0.jpg",
+      "brand": "Shannons",
+      "location": "Truck",
+      "sort_order": 75,
+      "thumbnail": "thumbs/thumb_shannons_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "shannons_1.jpg",
+      "brand": "Shannons",
+      "location": "Safety Car",
+      "sort_order": 76,
+      "thumbnail": "thumbs/thumb_shannons_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "shannons_2.jpg",
+      "brand": "Shannons",
+      "location": "Safety Car",
+      "sort_order": 77,
+      "thumbnail": "thumbs/thumb_shannons_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "shannons_3.jpg",
+      "brand": "Shannons",
+      "location": "Safety Car",
+      "sort_order": 78,
+      "thumbnail": "thumbs/thumb_shannons_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "shannons_4.jpg",
+      "brand": "Shannons",
+      "location": "Safety Car",
+      "sort_order": 79,
+      "thumbnail": "thumbs/thumb_shannons_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "shannons_5.jpg",
+      "brand": "Shannons",
+      "location": "Medical Car",
+      "sort_order": 80,
+      "thumbnail": "thumbs/thumb_shannons_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "shannons_6.jpg",
+      "brand": "Shannons",
+      "location": "Virtual Billboard - Turn 9",
+      "sort_order": 81,
+      "thumbnail": "thumbs/thumb_shannons_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_0.jpg",
+      "brand": "Repco",
+      "location": "Trophy Stand",
+      "sort_order": 82,
+      "thumbnail": "thumbs/thumb_repco_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_1.jpg",
+      "brand": "Repco",
+      "location": "Trophy Stand",
+      "sort_order": 83,
+      "thumbnail": "thumbs/thumb_repco_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_2.jpg",
+      "brand": "Repco",
+      "location": "Trophy",
+      "sort_order": 84,
+      "thumbnail": "thumbs/thumb_repco_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_3.jpg",
+      "brand": "Repco",
+      "location": "Presenter Clothing",
+      "sort_order": 85,
+      "thumbnail": "thumbs/thumb_repco_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_4.jpg",
+      "brand": "Repco",
+      "location": "Presenter Clothing",
+      "sort_order": 86,
+      "thumbnail": "thumbs/thumb_repco_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_5.jpg",
+      "brand": "Repco",
+      "location": "Presenter Clothing",
+      "sort_order": 87,
+      "thumbnail": "thumbs/thumb_repco_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_6.jpg",
+      "brand": "Repco",
+      "location": "Presenter Cap",
+      "sort_order": 88,
+      "thumbnail": "thumbs/thumb_repco_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_7.jpg",
+      "brand": "Repco",
+      "location": "Pole Position Arch",
+      "sort_order": 89,
+      "thumbnail": "thumbs/thumb_repco_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_8.jpg",
+      "brand": "Repco",
+      "location": "Pole Position Arch",
+      "sort_order": 90,
+      "thumbnail": "thumbs/thumb_repco_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_9.jpg",
+      "brand": "Repco",
+      "location": "Pillar - Sprint Cup",
+      "sort_order": 91,
+      "thumbnail": "thumbs/thumb_repco_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_10.jpg",
+      "brand": "Repco",
+      "location": "Pillar",
+      "sort_order": 92,
+      "thumbnail": "thumbs/thumb_repco_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_11.jpg",
+      "brand": "Repco",
+      "location": "Pillar",
+      "sort_order": 93,
+      "thumbnail": "thumbs/thumb_repco_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_12.jpg",
+      "brand": "Repco",
+      "location": "Pillar",
+      "sort_order": 94,
+      "thumbnail": "thumbs/thumb_repco_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_13.jpg",
+      "brand": "Repco",
+      "location": "Microphone",
+      "sort_order": 95,
+      "thumbnail": "thumbs/thumb_repco_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_14.jpg",
+      "brand": "Repco",
+      "location": "Microphone",
+      "sort_order": 96,
+      "thumbnail": "thumbs/thumb_repco_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_15.jpg",
+      "brand": "Repco",
+      "location": "Microphone",
+      "sort_order": 97,
+      "thumbnail": "thumbs/thumb_repco_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_16.jpg",
+      "brand": "Repco",
+      "location": "Flag",
+      "sort_order": 98,
+      "thumbnail": "thumbs/thumb_repco_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_17.jpg",
+      "brand": "Repco",
+      "location": "Flag",
+      "sort_order": 99,
+      "thumbnail": "thumbs/thumb_repco_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_18.jpg",
+      "brand": "Repco",
+      "location": "Flag",
+      "sort_order": 100,
+      "thumbnail": "thumbs/thumb_repco_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_19.jpg",
+      "brand": "Repco",
+      "location": "Commentator Backdrop",
+      "sort_order": 101,
+      "thumbnail": "thumbs/thumb_repco_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_20.jpg",
+      "brand": "Repco",
+      "location": "Car Door Decal - Rear Qtr Window",
+      "sort_order": 102,
+      "thumbnail": "thumbs/thumb_repco_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_21.jpg",
+      "brand": "Repco",
+      "location": "Podium Backdrop",
+      "sort_order": 103,
+      "thumbnail": "thumbs/thumb_repco_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_22.jpg",
+      "brand": "Repco",
+      "location": "Podium Backdrop",
+      "sort_order": 104,
+      "thumbnail": "thumbs/thumb_repco_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_23.jpg",
+      "brand": "Repco",
+      "location": "Barrier Block - Turn 6",
+      "sort_order": 105,
+      "thumbnail": "thumbs/thumb_repco_23.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_24.jpg",
+      "brand": "Repco",
+      "location": "Billboard - Turn 6",
+      "sort_order": 106,
+      "thumbnail": "thumbs/thumb_repco_24.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_25.jpg",
+      "brand": "Repco",
+      "location": "Billboard - Turn 7",
+      "sort_order": 107,
+      "thumbnail": "thumbs/thumb_repco_25.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coates_0.jpg",
+      "brand": "Coates",
+      "location": "Staff Uniform",
+      "sort_order": 108,
+      "thumbnail": "thumbs/thumb_coates_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coates_1.jpg",
+      "brand": "Coates",
+      "location": "Staff Uniform",
+      "sort_order": 109,
+      "thumbnail": "thumbs/thumb_coates_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coates_2.jpg",
+      "brand": "Coates",
+      "location": "Mesh Signage - Pit Entry",
+      "sort_order": 110,
+      "thumbnail": "thumbs/thumb_coates_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coates_3.jpg",
+      "brand": "Coates",
+      "location": "Mesh Signage - Pit Entry",
+      "sort_order": 111,
+      "thumbnail": "thumbs/thumb_coates_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coates_4.jpg",
+      "brand": "Coates",
+      "location": "Billboard - Pit Exit",
+      "sort_order": 112,
+      "thumbnail": "thumbs/thumb_coates_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coates_5.jpg",
+      "brand": "Coates",
+      "location": "Virtual Billboard - Turn 3 Exit",
+      "sort_order": 113,
+      "thumbnail": "thumbs/thumb_coates_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coates_6.jpg",
+      "brand": "Coates",
+      "location": "Billboard - Turn 4 Run Off",
+      "sort_order": 114,
+      "thumbnail": "thumbs/thumb_coates_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coates_7.jpg",
+      "brand": "Coates",
+      "location": "Billboard - Turn 6",
+      "sort_order": 115,
+      "thumbnail": "thumbs/thumb_coates_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coopers_0.jpg",
+      "brand": "Coopers",
+      "location": "Staff Uniform",
+      "sort_order": 116,
+      "thumbnail": "thumbs/thumb_coopers_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coopers_1.jpg",
+      "brand": "Coopers",
+      "location": "Flag",
+      "sort_order": 117,
+      "thumbnail": "thumbs/thumb_coopers_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coopers_2.jpg",
+      "brand": "Coopers",
+      "location": "Barrier Block - Turn 12-13",
+      "sort_order": 118,
+      "thumbnail": "thumbs/thumb_coopers_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "coopers_3.jpg",
+      "brand": "Coopers",
+      "location": "Virtual Billboard - Turn 4 Entry",
+      "sort_order": 119,
+      "thumbnail": "thumbs/thumb_coopers_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "super2_0.jpg",
+      "brand": "Super2",
+      "location": "Side Skirt - Series Logo",
+      "sort_order": 120,
+      "thumbnail": "thumbs/thumb_super2_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "super2_1.jpg",
+      "brand": "Super2",
+      "location": "Side Skirt - Series Logo",
+      "sort_order": 121,
+      "thumbnail": "thumbs/thumb_super2_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "super2_2.jpg",
+      "brand": "Super2",
+      "location": "Driver Suit - Series Logo",
+      "sort_order": 122,
+      "thumbnail": "thumbs/thumb_super2_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "super2_3.jpg",
+      "brand": "Super2",
+      "location": "Car Roof - Super 2 Series Logo",
+      "sort_order": 123,
+      "thumbnail": "thumbs/thumb_super2_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "subaru_0.jpg",
+      "brand": "Subaru",
+      "location": "Safety Car",
+      "sort_order": 124,
+      "thumbnail": "thumbs/thumb_subaru_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "subaru_1.jpg",
+      "brand": "Subaru",
+      "location": "Safety Car",
+      "sort_order": 125,
+      "thumbnail": "thumbs/thumb_subaru_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "volkswagen_amarok_0.jpg",
+      "brand": "Volkswagen Amarok",
+      "location": "Recovery Car",
+      "sort_order": 126,
+      "thumbnail": "thumbs/thumb_volkswagen_amarok_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_0.jpg",
+      "brand": "BP",
+      "location": "Presenter Clothing",
+      "sort_order": 127,
+      "thumbnail": "thumbs/thumb_bp_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_1.jpg",
+      "brand": "BP",
+      "location": "Presenter Clothing",
+      "sort_order": 128,
+      "thumbnail": "thumbs/thumb_bp_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_2.jpg",
+      "brand": "BP",
+      "location": "Cool Down Room",
+      "sort_order": 129,
+      "thumbnail": "thumbs/thumb_bp_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_3.jpg",
+      "brand": "BP",
+      "location": "Cool Down Room",
+      "sort_order": 130,
+      "thumbnail": "thumbs/thumb_bp_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_4.jpg",
+      "brand": "BP",
+      "location": "Cool Down Room",
+      "sort_order": 131,
+      "thumbnail": "thumbs/thumb_bp_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_5.jpg",
+      "brand": "BP",
+      "location": "Cool Down Room",
+      "sort_order": 132,
+      "thumbnail": "thumbs/thumb_bp_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_6.jpg",
+      "brand": "BP",
+      "location": "Car Door Decal - Rear Qtr Window",
+      "sort_order": 133,
+      "thumbnail": "thumbs/thumb_bp_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_7.jpg",
+      "brand": "BP",
+      "location": "Foam Sign - Pit Entry",
+      "sort_order": 134,
+      "thumbnail": "thumbs/thumb_bp_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_8.jpg",
+      "brand": "BP",
+      "location": "Foam Sign - Pit Entry",
+      "sort_order": 135,
+      "thumbnail": "thumbs/thumb_bp_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_9.jpg",
+      "brand": "BP",
+      "location": "Foam Sign - Pit Entry",
+      "sort_order": 136,
+      "thumbnail": "thumbs/thumb_bp_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_10.jpg",
+      "brand": "BP",
+      "location": "Foam Sign - Pit Entry",
+      "sort_order": 137,
+      "thumbnail": "thumbs/thumb_bp_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_11.jpg",
+      "brand": "BP",
+      "location": "Foam Sign - Pit Entry",
+      "sort_order": 138,
+      "thumbnail": "thumbs/thumb_bp_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_12.jpg",
+      "brand": "BP",
+      "location": "Pit Lane Gantry",
+      "sort_order": 139,
+      "thumbnail": "thumbs/thumb_bp_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_13.jpg",
+      "brand": "BP",
+      "location": "Pit Lane Gantry",
+      "sort_order": 140,
+      "thumbnail": "thumbs/thumb_bp_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_14.jpg",
+      "brand": "BP",
+      "location": "Pit Lane Gantry",
+      "sort_order": 141,
+      "thumbnail": "thumbs/thumb_bp_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_15.jpg",
+      "brand": "BP",
+      "location": "Pit Lane Gantry",
+      "sort_order": 142,
+      "thumbnail": "thumbs/thumb_bp_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_16.jpg",
+      "brand": "BP",
+      "location": "Pit Lane Gantry",
+      "sort_order": 143,
+      "thumbnail": "thumbs/thumb_bp_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_17.jpg",
+      "brand": "BP",
+      "location": "Mesh Signage - Pit Lane",
+      "sort_order": 144,
+      "thumbnail": "thumbs/thumb_bp_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_18.jpg",
+      "brand": "BP",
+      "location": "Mesh Signage - Pit Lane",
+      "sort_order": 145,
+      "thumbnail": "thumbs/thumb_bp_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_19.jpg",
+      "brand": "BP",
+      "location": "Mesh Signage - Pit Lane",
+      "sort_order": 146,
+      "thumbnail": "thumbs/thumb_bp_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_20.jpg",
+      "brand": "BP",
+      "location": "Mesh Signage - Pit Lane",
+      "sort_order": 147,
+      "thumbnail": "thumbs/thumb_bp_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_21.jpg",
+      "brand": "BP",
+      "location": "Mesh Signage - Pit Lane",
+      "sort_order": 148,
+      "thumbnail": "thumbs/thumb_bp_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_22.jpg",
+      "brand": "BP",
+      "location": "Tyre Rubber - Pit Entry",
+      "sort_order": 149,
+      "thumbnail": "thumbs/thumb_bp_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_23.jpg",
+      "brand": "BP",
+      "location": "Tyre Rubber - Pit Entry",
+      "sort_order": 150,
+      "thumbnail": "thumbs/thumb_bp_23.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_24.jpg",
+      "brand": "BP",
+      "location": "Barrier Block - Turn 11-12",
+      "sort_order": 151,
+      "thumbnail": "thumbs/thumb_bp_24.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_25.jpg",
+      "brand": "BP",
+      "location": "Overtrack Bridge - Turn 11-12",
+      "sort_order": 152,
+      "thumbnail": "thumbs/thumb_bp_25.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_26.jpg",
+      "brand": "BP",
+      "location": "Billboard - Turn 1-2",
+      "sort_order": 153,
+      "thumbnail": "thumbs/thumb_bp_26.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_27.jpg",
+      "brand": "BP",
+      "location": "Barrier Block - Turn 12-13",
+      "sort_order": 154,
+      "thumbnail": "thumbs/thumb_bp_27.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_28.jpg",
+      "brand": "BP",
+      "location": "Banner - Turn 13-14",
+      "sort_order": 155,
+      "thumbnail": "thumbs/thumb_bp_28.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_29.jpg",
+      "brand": "BP",
+      "location": "Barrier Block - Turn 3",
+      "sort_order": 156,
+      "thumbnail": "thumbs/thumb_bp_29.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_30.jpg",
+      "brand": "BP",
+      "location": "Billboard - Turn 3",
+      "sort_order": 157,
+      "thumbnail": "thumbs/thumb_bp_30.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_31.jpg",
+      "brand": "BP",
+      "location": "Tyre Rubber - Turn 3",
+      "sort_order": 158,
+      "thumbnail": "thumbs/thumb_bp_31.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_32.jpg",
+      "brand": "BP",
+      "location": "Barrier Block - Main Straight",
+      "sort_order": 159,
+      "thumbnail": "thumbs/thumb_bp_32.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_33.jpg",
+      "brand": "BP",
+      "location": "Overtrack Bridge - Main Straight",
+      "sort_order": 160,
+      "thumbnail": "thumbs/thumb_bp_33.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_34.jpg",
+      "brand": "BP",
+      "location": "Pit Building Balustrade - Pit Exit",
+      "sort_order": 161,
+      "thumbnail": "thumbs/thumb_bp_34.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_35.jpg",
+      "brand": "BP",
+      "location": "Ground Painting - Pit Lane",
+      "sort_order": 162,
+      "thumbnail": "thumbs/thumb_bp_35.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bp_36.jpg",
+      "brand": "BP",
+      "location": "Barrier Block - Pit Lane",
+      "sort_order": 163,
+      "thumbnail": "thumbs/thumb_bp_36.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "boost_mobile_0.jpg",
+      "brand": "Boost Mobile",
+      "location": "Pole Position Arch",
+      "sort_order": 164,
+      "thumbnail": "thumbs/thumb_boost_mobile_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "boost_mobile_1.jpg",
+      "brand": "Boost Mobile",
+      "location": "Pole Position Arch",
+      "sort_order": 165,
+      "thumbnail": "thumbs/thumb_boost_mobile_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "boost_mobile_2.jpg",
+      "brand": "Boost Mobile",
+      "location": "Pole Position Arch",
+      "sort_order": 166,
+      "thumbnail": "thumbs/thumb_boost_mobile_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "boost_mobile_3.jpg",
+      "brand": "Boost Mobile",
+      "location": "Pole Position Arch",
+      "sort_order": 167,
+      "thumbnail": "thumbs/thumb_boost_mobile_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "boost_mobile_4.jpg",
+      "brand": "Boost Mobile",
+      "location": "Pole Award Hat",
+      "sort_order": 168,
+      "thumbnail": "thumbs/thumb_boost_mobile_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "boost_mobile_5.jpg",
+      "brand": "Boost Mobile",
+      "location": "Pole Award Hat",
+      "sort_order": 169,
+      "thumbnail": "thumbs/thumb_boost_mobile_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "boost_mobile_6.jpg",
+      "brand": "Boost Mobile",
+      "location": "Pole Award Hat",
+      "sort_order": 170,
+      "thumbnail": "thumbs/thumb_boost_mobile_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "boost_mobile_7.jpg",
+      "brand": "Boost Mobile",
+      "location": "Pole Award Cheque",
+      "sort_order": 171,
+      "thumbnail": "thumbs/thumb_boost_mobile_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "boost_mobile_8.jpg",
+      "brand": "Boost Mobile",
+      "location": "Pole Award Cheque",
+      "sort_order": 172,
+      "thumbnail": "thumbs/thumb_boost_mobile_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "boost_mobile_9.jpg",
+      "brand": "Boost Mobile",
+      "location": "Helmet",
+      "sort_order": 173,
+      "thumbnail": "thumbs/thumb_boost_mobile_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "boost_mobile_10.jpg",
+      "brand": "Boost Mobile",
+      "location": "Garage",
+      "sort_order": 174,
+      "thumbnail": "thumbs/thumb_boost_mobile_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "boost_mobile_11.jpg",
+      "brand": "Boost Mobile",
+      "location": "Garage",
+      "sort_order": 175,
+      "thumbnail": "thumbs/thumb_boost_mobile_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "boost_mobile_12.jpg",
+      "brand": "Boost Mobile",
+      "location": "Flag",
+      "sort_order": 176,
+      "thumbnail": "thumbs/thumb_boost_mobile_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "boost_mobile_13.jpg",
+      "brand": "Boost Mobile",
+      "location": "Flag",
+      "sort_order": 177,
+      "thumbnail": "thumbs/thumb_boost_mobile_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "boost_mobile_14.jpg",
+      "brand": "Boost Mobile",
+      "location": "Barrier Block - Turn 13",
+      "sort_order": 178,
+      "thumbnail": "thumbs/thumb_boost_mobile_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "boost_mobile_15.jpg",
+      "brand": "Boost Mobile",
+      "location": "Virtual Billboard - Turn 13",
+      "sort_order": 179,
+      "thumbnail": "thumbs/thumb_boost_mobile_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "boost_mobile_16.jpg",
+      "brand": "Boost Mobile",
+      "location": "Virtual Billboard - Turn 6 Entry",
+      "sort_order": 180,
+      "thumbnail": "thumbs/thumb_boost_mobile_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "boost_mobile_17.jpg",
+      "brand": "Boost Mobile",
+      "location": "Virtual Billboard - Turn 6 Entry",
+      "sort_order": 181,
+      "thumbnail": "thumbs/thumb_boost_mobile_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "boost_mobile_18.jpg",
+      "brand": "Boost Mobile",
+      "location": "Billboard - Pit Entry",
+      "sort_order": 182,
+      "thumbnail": "thumbs/thumb_boost_mobile_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "thrifty_0.jpg",
+      "brand": "Thrifty",
+      "location": "Pit Garage Sign",
+      "sort_order": 183,
+      "thumbnail": "thumbs/thumb_thrifty_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "thrifty_1.jpg",
+      "brand": "Thrifty",
+      "location": "Pit Garage Sign",
+      "sort_order": 184,
+      "thumbnail": "thumbs/thumb_thrifty_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "thrifty_2.jpg",
+      "brand": "Thrifty",
+      "location": "Pit Garage Sign",
+      "sort_order": 185,
+      "thumbnail": "thumbs/thumb_thrifty_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "repco_rewards_0.jpg",
+      "brand": "Repco Rewards",
+      "location": "Pillar",
+      "sort_order": 186,
+      "thumbnail": "thumbs/thumb_repco_rewards_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "foxtel_0.jpg",
+      "brand": "Foxtel",
+      "location": "Car Door Decal - Rear Qtr Window",
+      "sort_order": 187,
+      "thumbnail": "thumbs/thumb_foxtel_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "kayo_0.jpg",
+      "brand": "Kayo",
+      "location": "Car Door Decal - Rear Qtr Window",
+      "sort_order": 188,
+      "thumbnail": "thumbs/thumb_kayo_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "kayo_1.jpg",
+      "brand": "Kayo",
+      "location": "Virtual Overtrack - Turn 7 Exit",
+      "sort_order": 189,
+      "thumbnail": "thumbs/thumb_kayo_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_0.jpg",
+      "brand": "Penrite",
+      "location": "Billboard - 100 Years - Main Straight",
+      "sort_order": 190,
+      "thumbnail": "thumbs/thumb_penrite_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_1.jpg",
+      "brand": "Penrite",
+      "location": "Billboard - 100 Years - Main Straight",
+      "sort_order": 191,
+      "thumbnail": "thumbs/thumb_penrite_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_2.jpg",
+      "brand": "Penrite",
+      "location": "Billboard - 100 Years - Main Straight",
+      "sort_order": 192,
+      "thumbnail": "thumbs/thumb_penrite_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_3.jpg",
+      "brand": "Penrite",
+      "location": "Billboard - Main Straight",
+      "sort_order": 193,
+      "thumbnail": "thumbs/thumb_penrite_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_4.jpg",
+      "brand": "Penrite",
+      "location": "Billboard - Main Straight",
+      "sort_order": 194,
+      "thumbnail": "thumbs/thumb_penrite_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_5.jpg",
+      "brand": "Penrite",
+      "location": "Billboard - Main Straight",
+      "sort_order": 195,
+      "thumbnail": "thumbs/thumb_penrite_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_6.jpg",
+      "brand": "Penrite",
+      "location": "Billboard - Main Straight",
+      "sort_order": 196,
+      "thumbnail": "thumbs/thumb_penrite_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_7.jpg",
+      "brand": "Penrite",
+      "location": "Billboard - Main Straight",
+      "sort_order": 197,
+      "thumbnail": "thumbs/thumb_penrite_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_8.jpg",
+      "brand": "Penrite",
+      "location": "Brake Marker - 100 Years - Main Straight",
+      "sort_order": 198,
+      "thumbnail": "thumbs/thumb_penrite_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_9.jpg",
+      "brand": "Penrite",
+      "location": "Brake Marker - 100 Years - Main Straight",
+      "sort_order": 199,
+      "thumbnail": "thumbs/thumb_penrite_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_10.jpg",
+      "brand": "Penrite",
+      "location": "Brake Marker - 100 Years - Main Straight",
+      "sort_order": 200,
+      "thumbnail": "thumbs/thumb_penrite_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_11.jpg",
+      "brand": "Penrite",
+      "location": "Brake Marker - 100 Years - Main Straight",
+      "sort_order": 201,
+      "thumbnail": "thumbs/thumb_penrite_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_12.jpg",
+      "brand": "Penrite",
+      "location": "Brake Marker - 100 Years - Main Straight",
+      "sort_order": 202,
+      "thumbnail": "thumbs/thumb_penrite_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_13.jpg",
+      "brand": "Penrite",
+      "location": "Overtrack Bridge - 100 Years - Main Straight",
+      "sort_order": 203,
+      "thumbnail": "thumbs/thumb_penrite_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_14.jpg",
+      "brand": "Penrite",
+      "location": "Overtrack Bridge - 100 Years - Main Straight",
+      "sort_order": 204,
+      "thumbnail": "thumbs/thumb_penrite_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_15.jpg",
+      "brand": "Penrite",
+      "location": "Overtrack Bridge - 100 Years - Main Straight",
+      "sort_order": 205,
+      "thumbnail": "thumbs/thumb_penrite_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_16.jpg",
+      "brand": "Penrite",
+      "location": "Overtrack Bridge - 100 Years - Main Straight",
+      "sort_order": 206,
+      "thumbnail": "thumbs/thumb_penrite_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_17.jpg",
+      "brand": "Penrite",
+      "location": "Overtrack Bridge - 100 Years - Main Straight",
+      "sort_order": 207,
+      "thumbnail": "thumbs/thumb_penrite_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_18.jpg",
+      "brand": "Penrite",
+      "location": "Overtrack Bridge - Main Straight",
+      "sort_order": 208,
+      "thumbnail": "thumbs/thumb_penrite_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_19.jpg",
+      "brand": "Penrite",
+      "location": "Overtrack Bridge - Main Straight",
+      "sort_order": 209,
+      "thumbnail": "thumbs/thumb_penrite_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_20.jpg",
+      "brand": "Penrite",
+      "location": "Overtrack Bridge - Main Straight",
+      "sort_order": 210,
+      "thumbnail": "thumbs/thumb_penrite_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_21.jpg",
+      "brand": "Penrite",
+      "location": "Overtrack Bridge - Main Straight",
+      "sort_order": 211,
+      "thumbnail": "thumbs/thumb_penrite_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_22.jpg",
+      "brand": "Penrite",
+      "location": "Overtrack Bridge - Main Straight",
+      "sort_order": 212,
+      "thumbnail": "thumbs/thumb_penrite_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_23.jpg",
+      "brand": "Penrite",
+      "location": "Pit Building Balustrade",
+      "sort_order": 213,
+      "thumbnail": "thumbs/thumb_penrite_23.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_24.jpg",
+      "brand": "Penrite",
+      "location": "Pit Building Balustrade",
+      "sort_order": 214,
+      "thumbnail": "thumbs/thumb_penrite_24.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_25.jpg",
+      "brand": "Penrite",
+      "location": "Pit Building Balustrade - 100 Years",
+      "sort_order": 215,
+      "thumbnail": "thumbs/thumb_penrite_25.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_26.jpg",
+      "brand": "Penrite",
+      "location": "Pit Building Balustrade - 100 Years",
+      "sort_order": 216,
+      "thumbnail": "thumbs/thumb_penrite_26.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_27.jpg",
+      "brand": "Penrite",
+      "location": "Pit Garage Sign",
+      "sort_order": 217,
+      "thumbnail": "thumbs/thumb_penrite_27.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_28.jpg",
+      "brand": "Penrite",
+      "location": "Podium",
+      "sort_order": 218,
+      "thumbnail": "thumbs/thumb_penrite_28.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_29.jpg",
+      "brand": "Penrite",
+      "location": "Podium",
+      "sort_order": 219,
+      "thumbnail": "thumbs/thumb_penrite_29.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_30.jpg",
+      "brand": "Penrite",
+      "location": "Podium Backdrop",
+      "sort_order": 220,
+      "thumbnail": "thumbs/thumb_penrite_30.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_31.jpg",
+      "brand": "Penrite",
+      "location": "Presenter Desk",
+      "sort_order": 221,
+      "thumbnail": "thumbs/thumb_penrite_31.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_32.jpg",
+      "brand": "Penrite",
+      "location": "Starter's box - Main Straight",
+      "sort_order": 222,
+      "thumbnail": "thumbs/thumb_penrite_32.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_33.jpg",
+      "brand": "Penrite",
+      "location": "Starter's box - Main Straight",
+      "sort_order": 223,
+      "thumbnail": "thumbs/thumb_penrite_33.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_34.jpg",
+      "brand": "Penrite",
+      "location": "Starter's box - Main Straight",
+      "sort_order": 224,
+      "thumbnail": "thumbs/thumb_penrite_34.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_35.jpg",
+      "brand": "Penrite",
+      "location": "Timing Tower",
+      "sort_order": 225,
+      "thumbnail": "thumbs/thumb_penrite_35.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_36.jpg",
+      "brand": "Penrite",
+      "location": "Timing Tower",
+      "sort_order": 226,
+      "thumbnail": "thumbs/thumb_penrite_36.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_37.jpg",
+      "brand": "Penrite",
+      "location": "Timing Tower",
+      "sort_order": 227,
+      "thumbnail": "thumbs/thumb_penrite_37.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_38.jpg",
+      "brand": "Penrite",
+      "location": "Timing Tower",
+      "sort_order": 228,
+      "thumbnail": "thumbs/thumb_penrite_38.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_39.jpg",
+      "brand": "Penrite",
+      "location": "Trophy",
+      "sort_order": 229,
+      "thumbnail": "thumbs/thumb_penrite_39.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_40.jpg",
+      "brand": "Penrite",
+      "location": "Virtual Billboard - Pit Entry",
+      "sort_order": 230,
+      "thumbnail": "thumbs/thumb_penrite_40.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_41.jpg",
+      "brand": "Penrite",
+      "location": "Virtual Billboard - Pit Entry",
+      "sort_order": 231,
+      "thumbnail": "thumbs/thumb_penrite_41.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "commvault_0.jpg",
+      "brand": "Commvault",
+      "location": "Virtual Billboard - Main Straight",
+      "sort_order": 232,
+      "thumbnail": "thumbs/thumb_commvault_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "commvault_1.jpg",
+      "brand": "Commvault",
+      "location": "Virtual Barrier - Main Straight",
+      "sort_order": 233,
+      "thumbnail": "thumbs/thumb_commvault_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "logicalis_0.jpg",
+      "brand": "Logicalis",
+      "location": "Virtual Billboard - Main Straight",
+      "sort_order": 234,
+      "thumbnail": "thumbs/thumb_logicalis_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "logicalis_1.jpg",
+      "brand": "Logicalis",
+      "location": "Virtual Billboard - Main Straight",
+      "sort_order": 235,
+      "thumbnail": "thumbs/thumb_logicalis_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "blahst_0.jpg",
+      "brand": "BLAHST",
+      "location": "Virtual Billboard - Pit Entry",
+      "sort_order": 236,
+      "thumbnail": "thumbs/thumb_blahst_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "blahst_1.jpg",
+      "brand": "BLAHST",
+      "location": "Virtual Billboard - Turn 6 Entry",
+      "sort_order": 237,
+      "thumbnail": "thumbs/thumb_blahst_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adelaide_0.jpg",
+      "brand": "Adelaide",
+      "location": "Big Screen Header - Turn 1",
+      "sort_order": 238,
+      "thumbnail": "thumbs/thumb_adelaide_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adelaide_1.jpg",
+      "brand": "Adelaide",
+      "location": "Ground Painting - Turn 1-2",
+      "sort_order": 239,
+      "thumbnail": "thumbs/thumb_adelaide_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adelaide_2.jpg",
+      "brand": "Adelaide",
+      "location": "Barrier Block - Turn 13-14",
+      "sort_order": 240,
+      "thumbnail": "thumbs/thumb_adelaide_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adelaide_3.jpg",
+      "brand": "Adelaide",
+      "location": "Big Screen Header - Turn 14",
+      "sort_order": 241,
+      "thumbnail": "thumbs/thumb_adelaide_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adelaide_4.jpg",
+      "brand": "Adelaide",
+      "location": "Barrier Block - Main Straight",
+      "sort_order": 242,
+      "thumbnail": "thumbs/thumb_adelaide_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adelaide_5.jpg",
+      "brand": "Adelaide",
+      "location": "Grandstand Valance",
+      "sort_order": 243,
+      "thumbnail": "thumbs/thumb_adelaide_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adelaide_6.jpg",
+      "brand": "Adelaide",
+      "location": "Ground Painting - Start/Finish Line",
+      "sort_order": 244,
+      "thumbnail": "thumbs/thumb_adelaide_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adelaide_7.jpg",
+      "brand": "Adelaide",
+      "location": "Pit Building Balustrade - Pit Entry",
+      "sort_order": 245,
+      "thumbnail": "thumbs/thumb_adelaide_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adelaide_8.jpg",
+      "brand": "Adelaide",
+      "location": "Ground Painting - Pit Entry",
+      "sort_order": 246,
+      "thumbnail": "thumbs/thumb_adelaide_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adelaide_9.jpg",
+      "brand": "Adelaide",
+      "location": "Barrier Block - Pit Lane",
+      "sort_order": 247,
+      "thumbnail": "thumbs/thumb_adelaide_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_0.jpg",
+      "brand": "Toyota",
+      "location": "Overtrack Bridge - Turn 10",
+      "sort_order": 248,
+      "thumbnail": "thumbs/thumb_toyota_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_1.jpg",
+      "brand": "Toyota",
+      "location": "Barrier Block - Turn 10",
+      "sort_order": 249,
+      "thumbnail": "thumbs/thumb_toyota_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_2.jpg",
+      "brand": "Toyota",
+      "location": "Banner - Turn 10",
+      "sort_order": 250,
+      "thumbnail": "thumbs/thumb_toyota_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_0.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Billboard - 100 Years - Main Straight",
+      "sort_order": 251,
+      "thumbnail": "thumbs/thumb_penrite_blahst_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_1.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Billboard - 100 Years - Main Straight",
+      "sort_order": 252,
+      "thumbnail": "thumbs/thumb_penrite_blahst_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_2.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Billboard - 100 Years - Main Straight",
+      "sort_order": 253,
+      "thumbnail": "thumbs/thumb_penrite_blahst_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_3.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Billboard - Main Straight",
+      "sort_order": 254,
+      "thumbnail": "thumbs/thumb_penrite_blahst_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_4.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Billboard - Main Straight",
+      "sort_order": 255,
+      "thumbnail": "thumbs/thumb_penrite_blahst_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_5.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Billboard - Main Straight",
+      "sort_order": 256,
+      "thumbnail": "thumbs/thumb_penrite_blahst_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_6.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Billboard - Main Straight",
+      "sort_order": 257,
+      "thumbnail": "thumbs/thumb_penrite_blahst_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_7.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Billboard - Main Straight",
+      "sort_order": 258,
+      "thumbnail": "thumbs/thumb_penrite_blahst_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_8.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Brake Marker - 100 Years - Main Straight",
+      "sort_order": 259,
+      "thumbnail": "thumbs/thumb_penrite_blahst_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_9.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Brake Marker - 100 Years - Main Straight",
+      "sort_order": 260,
+      "thumbnail": "thumbs/thumb_penrite_blahst_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_10.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Brake Marker - 100 Years - Main Straight",
+      "sort_order": 261,
+      "thumbnail": "thumbs/thumb_penrite_blahst_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_11.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Brake Marker - 100 Years - Main Straight",
+      "sort_order": 262,
+      "thumbnail": "thumbs/thumb_penrite_blahst_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_12.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Brake Marker - 100 Years - Main Straight",
+      "sort_order": 263,
+      "thumbnail": "thumbs/thumb_penrite_blahst_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_13.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Overtrack Bridge - 100 Years - Main Straight",
+      "sort_order": 264,
+      "thumbnail": "thumbs/thumb_penrite_blahst_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_14.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Overtrack Bridge - 100 Years - Main Straight",
+      "sort_order": 265,
+      "thumbnail": "thumbs/thumb_penrite_blahst_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_15.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Overtrack Bridge - 100 Years - Main Straight",
+      "sort_order": 266,
+      "thumbnail": "thumbs/thumb_penrite_blahst_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_16.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Overtrack Bridge - 100 Years - Main Straight",
+      "sort_order": 267,
+      "thumbnail": "thumbs/thumb_penrite_blahst_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_17.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Overtrack Bridge - 100 Years - Main Straight",
+      "sort_order": 268,
+      "thumbnail": "thumbs/thumb_penrite_blahst_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_18.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Overtrack Bridge - Main Straight",
+      "sort_order": 269,
+      "thumbnail": "thumbs/thumb_penrite_blahst_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_19.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Overtrack Bridge - Main Straight",
+      "sort_order": 270,
+      "thumbnail": "thumbs/thumb_penrite_blahst_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_20.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Overtrack Bridge - Main Straight",
+      "sort_order": 271,
+      "thumbnail": "thumbs/thumb_penrite_blahst_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_21.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Overtrack Bridge - Main Straight",
+      "sort_order": 272,
+      "thumbnail": "thumbs/thumb_penrite_blahst_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_22.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Overtrack Bridge - Main Straight",
+      "sort_order": 273,
+      "thumbnail": "thumbs/thumb_penrite_blahst_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_23.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Pit Building Balustrade",
+      "sort_order": 274,
+      "thumbnail": "thumbs/thumb_penrite_blahst_23.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_24.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Pit Building Balustrade",
+      "sort_order": 275,
+      "thumbnail": "thumbs/thumb_penrite_blahst_24.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_25.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Pit Building Balustrade - 100 Years",
+      "sort_order": 276,
+      "thumbnail": "thumbs/thumb_penrite_blahst_25.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_26.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Pit Building Balustrade - 100 Years",
+      "sort_order": 277,
+      "thumbnail": "thumbs/thumb_penrite_blahst_26.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_27.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Pit Garage Sign",
+      "sort_order": 278,
+      "thumbnail": "thumbs/thumb_penrite_blahst_27.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_28.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Podium",
+      "sort_order": 279,
+      "thumbnail": "thumbs/thumb_penrite_blahst_28.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_29.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Podium",
+      "sort_order": 280,
+      "thumbnail": "thumbs/thumb_penrite_blahst_29.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_30.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Podium Backdrop",
+      "sort_order": 281,
+      "thumbnail": "thumbs/thumb_penrite_blahst_30.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_31.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Presenter Desk",
+      "sort_order": 282,
+      "thumbnail": "thumbs/thumb_penrite_blahst_31.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_32.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Starter's box - Main Straight",
+      "sort_order": 283,
+      "thumbnail": "thumbs/thumb_penrite_blahst_32.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_33.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Starter's box - Main Straight",
+      "sort_order": 284,
+      "thumbnail": "thumbs/thumb_penrite_blahst_33.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_34.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Starter's box - Main Straight",
+      "sort_order": 285,
+      "thumbnail": "thumbs/thumb_penrite_blahst_34.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_35.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Timing Tower",
+      "sort_order": 286,
+      "thumbnail": "thumbs/thumb_penrite_blahst_35.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_36.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Timing Tower",
+      "sort_order": 287,
+      "thumbnail": "thumbs/thumb_penrite_blahst_36.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_37.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Timing Tower",
+      "sort_order": 288,
+      "thumbnail": "thumbs/thumb_penrite_blahst_37.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_38.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Timing Tower",
+      "sort_order": 289,
+      "thumbnail": "thumbs/thumb_penrite_blahst_38.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_39.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Trophy",
+      "sort_order": 290,
+      "thumbnail": "thumbs/thumb_penrite_blahst_39.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_40.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Virtual Billboard - Pit Entry",
+      "sort_order": 291,
+      "thumbnail": "thumbs/thumb_penrite_blahst_40.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "penrite_blahst_41.jpg",
+      "brand": "Penrite/BLAHST",
+      "location": "Virtual Billboard - Pit Entry",
+      "sort_order": 292,
+      "thumbnail": "thumbs/thumb_penrite_blahst_41.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "valvoline_0.jpg",
+      "brand": "Valvoline",
+      "location": "Mesh Signage - Turn 1-2",
+      "sort_order": 293,
+      "thumbnail": "thumbs/thumb_valvoline_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "valvoline_1.jpg",
+      "brand": "Valvoline",
+      "location": "Tyre Rubber - Turn 1-2",
+      "sort_order": 294,
+      "thumbnail": "thumbs/thumb_valvoline_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "valvoline_2.jpg",
+      "brand": "Valvoline",
+      "location": "Overtrack Bridge - Turn 7-8",
+      "sort_order": 295,
+      "thumbnail": "thumbs/thumb_valvoline_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "valvoline_3.jpg",
+      "brand": "Valvoline",
+      "location": "Barrier Block - Turn 9",
+      "sort_order": 296,
+      "thumbnail": "thumbs/thumb_valvoline_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "valvoline_4.jpg",
+      "brand": "Valvoline",
+      "location": "Ground Painting - Turn 9",
+      "sort_order": 297,
+      "thumbnail": "thumbs/thumb_valvoline_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "valvoline_5.jpg",
+      "brand": "Valvoline",
+      "location": "Virtual Billboard - Turn 9",
+      "sort_order": 298,
+      "thumbnail": "thumbs/thumb_valvoline_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hino_0.jpg",
+      "brand": "Hino",
+      "location": "Tyre Bundle - Turn 1-2",
+      "sort_order": 299,
+      "thumbnail": "thumbs/thumb_hino_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hino_1.jpg",
+      "brand": "Hino",
+      "location": "Barrier Block - Turn 8-9",
+      "sort_order": 300,
+      "thumbnail": "thumbs/thumb_hino_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "raa_0.jpg",
+      "brand": "RAA",
+      "location": "Ground Painting - Turn 13-14",
+      "sort_order": 301,
+      "thumbnail": "thumbs/thumb_raa_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "raa_1.jpg",
+      "brand": "RAA",
+      "location": "Quad Screen - Turn 14",
+      "sort_order": 302,
+      "thumbnail": "thumbs/thumb_raa_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "raa_2.jpg",
+      "brand": "RAA",
+      "location": "Big Screen Panels - Turn 14",
+      "sort_order": 303,
+      "thumbnail": "thumbs/thumb_raa_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "raa_3.jpg",
+      "brand": "RAA",
+      "location": "Barrier Block - Turn 14",
+      "sort_order": 304,
+      "thumbnail": "thumbs/thumb_raa_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "raa_4.jpg",
+      "brand": "RAA",
+      "location": "Grass Painting - Turn 14",
+      "sort_order": 305,
+      "thumbnail": "thumbs/thumb_raa_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "airtouch_0.jpg",
+      "brand": "Airtouch",
+      "location": "Grass Painting - Turn 14",
+      "sort_order": 306,
+      "thumbnail": "thumbs/thumb_airtouch_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "airtouch_1.jpg",
+      "brand": "Airtouch",
+      "location": "Big Screen Panels - Main Straight",
+      "sort_order": 307,
+      "thumbnail": "thumbs/thumb_airtouch_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "niterra_0.jpg",
+      "brand": "Niterra",
+      "location": "Barrier Block - Turn 3 Exit",
+      "sort_order": 308,
+      "thumbnail": "thumbs/thumb_niterra_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hi_tec_oils_0.jpg",
+      "brand": "Hi-Tec Oils",
+      "location": "Overtrack Bridge - Turn 3-4",
+      "sort_order": 309,
+      "thumbnail": "thumbs/thumb_hi_tec_oils_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hi_tec_oils_1.jpg",
+      "brand": "Hi-Tec Oils",
+      "location": "Tyre Rubber / Barrier Block - Turn 9",
+      "sort_order": 310,
+      "thumbnail": "thumbs/thumb_hi_tec_oils_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hi_tec_oils_2.jpg",
+      "brand": "Hi-Tec Oils",
+      "location": "Billboard - Turn 9",
+      "sort_order": 311,
+      "thumbnail": "thumbs/thumb_hi_tec_oils_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "wurth_0.jpg",
+      "brand": "Wurth",
+      "location": "Ground Painting - Turn 4",
+      "sort_order": 312,
+      "thumbnail": "thumbs/thumb_wurth_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "wurth_1.jpg",
+      "brand": "Wurth",
+      "location": "Barrier Block - Turn 4",
+      "sort_order": 313,
+      "thumbnail": "thumbs/thumb_wurth_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "wurth_2.jpg",
+      "brand": "Wurth",
+      "location": "Tyre Rubber - Turn 4-5",
+      "sort_order": 314,
+      "thumbnail": "thumbs/thumb_wurth_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "wurth_3.jpg",
+      "brand": "Wurth",
+      "location": "Barrier Block - Turn 5-6",
+      "sort_order": 315,
+      "thumbnail": "thumbs/thumb_wurth_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adelaide_marriott_0.jpg",
+      "brand": "Adelaide Marriott",
+      "location": "Barrier Block - Turn 4",
+      "sort_order": 316,
+      "thumbnail": "thumbs/thumb_adelaide_marriott_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adelaide_marriott_1.jpg",
+      "brand": "Adelaide Marriott",
+      "location": "Barrier Block - Turn 9",
+      "sort_order": 317,
+      "thumbnail": "thumbs/thumb_adelaide_marriott_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "century_batteries_0.jpg",
+      "brand": "Century Batteries",
+      "location": "Virtual Billboard - Turn 4 Entry",
+      "sort_order": 318,
+      "thumbnail": "thumbs/thumb_century_batteries_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "fireball_0.jpg",
+      "brand": "Fireball",
+      "location": "Virtual Billboard - Turn 4 Entry",
+      "sort_order": 319,
+      "thumbnail": "thumbs/thumb_fireball_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "the_advertiser_0.jpg",
+      "brand": "The Advertiser",
+      "location": "Virtual Billboard - Turn 4 Exit",
+      "sort_order": 320,
+      "thumbnail": "thumbs/thumb_the_advertiser_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "smart_group_0.jpg",
+      "brand": "Smart Group",
+      "location": "Barrier Block - Turn 4-5",
+      "sort_order": 321,
+      "thumbnail": "thumbs/thumb_smart_group_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "smart_group_1.jpg",
+      "brand": "Smart Group",
+      "location": "Billboard - Turn 4-5",
+      "sort_order": 322,
+      "thumbnail": "thumbs/thumb_smart_group_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "pringles_0.jpg",
+      "brand": "Pringles",
+      "location": "Virtual Overtrack - Turn 6 Exit",
+      "sort_order": 323,
+      "thumbnail": "thumbs/thumb_pringles_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "beacon_lighting_0.jpg",
+      "brand": "Beacon Lighting",
+      "location": "Virtual Overtrack - Turn 6 Exit",
+      "sort_order": 324,
+      "thumbnail": "thumbs/thumb_beacon_lighting_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "armor_all_0.jpg",
+      "brand": "Armor All",
+      "location": "Barrier Block - Turn 7 Exit",
+      "sort_order": 325,
+      "thumbnail": "thumbs/thumb_armor_all_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "armor_all_1.jpg",
+      "brand": "Armor All",
+      "location": "Virtual Billboard - Turn 7 Exit",
+      "sort_order": 326,
+      "thumbnail": "thumbs/thumb_armor_all_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "equip_super_0.jpg",
+      "brand": "Equip Super",
+      "location": "Barrier Block - Turn 7 Exit",
+      "sort_order": 327,
+      "thumbnail": "thumbs/thumb_equip_super_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "battery_world_0.jpg",
+      "brand": "Battery World",
+      "location": "Virtual Billboard - Turn 7",
+      "sort_order": 328,
+      "thumbnail": "thumbs/thumb_battery_world_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "battery_world_1.jpg",
+      "brand": "Battery World",
+      "location": "Barrier Block - Turn 8",
+      "sort_order": 329,
+      "thumbnail": "thumbs/thumb_battery_world_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "battery_world_2.jpg",
+      "brand": "Battery World",
+      "location": "Top of Barrier Block - Turn 8",
+      "sort_order": 330,
+      "thumbnail": "thumbs/thumb_battery_world_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tyrepower_0.jpg",
+      "brand": "Tyrepower",
+      "location": "Virtual Billboard - Turn 7",
+      "sort_order": 331,
+      "thumbnail": "thumbs/thumb_tyrepower_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "total_energies_0.jpg",
+      "brand": "Total Energies",
+      "location": "Virtual Overtrack - Turn 7 Exit",
+      "sort_order": 332,
+      "thumbnail": "thumbs/thumb_total_energies_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "total_energies_1.jpg",
+      "brand": "Total Energies",
+      "location": "Billboard - Turn 7-8",
+      "sort_order": 333,
+      "thumbnail": "thumbs/thumb_total_energies_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "total_energies_2.jpg",
+      "brand": "Total Energies",
+      "location": "Barrier Block - Turn 7-8",
+      "sort_order": 334,
+      "thumbnail": "thumbs/thumb_total_energies_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "titanium_caravans_0.jpg",
+      "brand": "Titanium Caravans",
+      "location": "Virtual Billboard - Turn 7 Exit",
+      "sort_order": 335,
+      "thumbnail": "thumbs/thumb_titanium_caravans_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bailey_ladders_0.jpg",
+      "brand": "Bailey Ladders",
+      "location": "Virtual Billboard - Turn 7 Exit",
+      "sort_order": 336,
+      "thumbnail": "thumbs/thumb_bailey_ladders_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "mcmahons_0.jpg",
+      "brand": "McMahons",
+      "location": "Barrier Block - Turn 8 Exit",
+      "sort_order": 337,
+      "thumbnail": "thumbs/thumb_mcmahons_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "mcmahons_1.jpg",
+      "brand": "McMahons",
+      "location": "Ground Painting - Turn 8 Exit",
+      "sort_order": 338,
+      "thumbnail": "thumbs/thumb_mcmahons_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "trg_0.jpg",
+      "brand": "TRG",
+      "location": "Barrier Block - Turn 8",
+      "sort_order": 339,
+      "thumbnail": "thumbs/thumb_trg_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "all_occasion_cruises_0.jpg",
+      "brand": "All Occasion Cruises",
+      "location": "Virtual Billboard - Turn 8 Approach",
+      "sort_order": 340,
+      "thumbnail": "thumbs/thumb_all_occasion_cruises_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "canon_0.jpg",
+      "brand": "Canon",
+      "location": "Barrier Block - Turn 8-9",
+      "sort_order": 341,
+      "thumbnail": "thumbs/thumb_canon_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "ace_it_0.jpg",
+      "brand": "ACE IT",
+      "location": "Starter's Box - Main Straight",
+      "sort_order": 342,
+      "thumbnail": "thumbs/thumb_ace_it_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "ace_it_1.jpg",
+      "brand": "ACE IT",
+      "location": "Rear of Start Lights",
+      "sort_order": 343,
+      "thumbnail": "thumbs/thumb_ace_it_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "mega_rewards_0.jpg",
+      "brand": "Mega Rewards",
+      "location": "Barrier Block - Main Straight",
+      "sort_order": 344,
+      "thumbnail": "thumbs/thumb_mega_rewards_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "simba_car_hire_0.jpg",
+      "brand": "Simba Car Hire",
+      "location": "Barrier Block - Main Straight",
+      "sort_order": 345,
+      "thumbnail": "thumbs/thumb_simba_car_hire_0.jpg"
+    }
+  ],
+  "annotation_images": [],
+  "created_at": "2026-12-06T10:40:36.863523",
+  "source_file_sha256": "ea3d8b2c7708846efc9d9625e1afc8e1209c67a840748b1133aaeff1720679e5"
+}
