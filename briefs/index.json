@@ -1,5 +1,40 @@
 [
   {
+    "id": "brief-20261209183957",
+    "client": "",
+    "event": "2026 Adelaide Grand Final SuperUtes",
+    "competition": null,
+    "sport": null,
+    "date_start": null,
+    "date_end": null,
+    "brand_count": 3,
+    "location_count": 15,
+    "combination_count": 16,
+    "brands": [
+      "Uniden",
+      "Tyrepower",
+      "Yokohama"
+    ],
+    "locations": [
+      "In-car camera",
+      "In-car camera - Car 49",
+      "Windscreen",
+      "TVGI - Logo",
+      "Rear Number Plate",
+      "Rear Windscreen",
+      "Front Number Plate",
+      "Front Bumper",
+      "Rear Bumper",
+      "Side Rail",
+      "TVGI - Text",
+      "Car Side - Car 49",
+      "Car Rear - Car 49",
+      "Rear Wheel Upper - Car 49",
+      "Side Mirror - Car 49"
+    ],
+    "created_at": "2026-12-09T18:40:01.263517"
+  },
+  {
     "id": "brief-20261209183258",
     "client": "",
     "event": "2026 PCC Master Brief - Adelaide",

@@ -1,0 +1,378 @@
+{
+  "id": "brief-20261209183957",
+  "client": "",
+  "event": "2026 Adelaide Grand Final SuperUtes",
+  "competition": null,
+  "sport": null,
+  "broadcaster": null,
+  "date_start": null,
+  "date_end": null,
+  "notes": null,
+  "rules": null,
+  "source_clips": null,
+  "brands": [
+    "Uniden",
+    "Tyrepower",
+    "Yokohama"
+  ],
+  "locations": [
+    "In-car camera",
+    "In-car camera - Car 49",
+    "Windscreen",
+    "TVGI - Logo",
+    "Rear Number Plate",
+    "Rear Windscreen",
+    "Front Number Plate",
+    "Front Bumper",
+    "Rear Bumper",
+    "Side Rail",
+    "TVGI - Text",
+    "Car Side - Car 49",
+    "Car Rear - Car 49",
+    "Rear Wheel Upper - Car 49",
+    "Side Mirror - Car 49"
+  ],
+  "combinations": [
+    {
+      "brand": "Uniden",
+      "location": "In-car camera",
+      "auto_closed": false
+    },
+    {
+      "brand": "Uniden",
+      "location": "In-car camera - Car 49",
+      "auto_closed": false
+    },
+    {
+      "brand": "Tyrepower",
+      "location": "Windscreen",
+      "auto_closed": false
+    },
+    {
+      "brand": "Tyrepower",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Uniden",
+      "location": "Rear Number Plate",
+      "auto_closed": false
+    },
+    {
+      "brand": "Uniden",
+      "location": "Rear Windscreen",
+      "auto_closed": false
+    },
+    {
+      "brand": "Uniden",
+      "location": "Front Number Plate",
+      "auto_closed": false
+    },
+    {
+      "brand": "Yokohama",
+      "location": "Front Bumper",
+      "auto_closed": false
+    },
+    {
+      "brand": "Yokohama",
+      "location": "Rear Bumper",
+      "auto_closed": false
+    },
+    {
+      "brand": "Tyrepower",
+      "location": "Side Rail",
+      "auto_closed": false
+    },
+    {
+      "brand": "Tyrepower",
+      "location": "TVGI - Text",
+      "auto_closed": false
+    },
+    {
+      "brand": "Uniden",
+      "location": "Car Side - Car 49",
+      "auto_closed": false
+    },
+    {
+      "brand": "Tyrepower",
+      "location": "In-car camera",
+      "auto_closed": false
+    },
+    {
+      "brand": "Uniden",
+      "location": "Car Rear - Car 49",
+      "auto_closed": false
+    },
+    {
+      "brand": "Uniden",
+      "location": "Rear Wheel Upper - Car 49",
+      "auto_closed": false
+    },
+    {
+      "brand": "Uniden",
+      "location": "Side Mirror - Car 49",
+      "auto_closed": false
+    }
+  ],
+  "images": [
+    {
+      "type": "example",
+      "filename": "uniden_0.jpg",
+      "brand": "Uniden",
+      "location": "In-car camera",
+      "sort_order": 0,
+      "thumbnail": "thumbs/thumb_uniden_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "uniden_1.jpg",
+      "brand": "Uniden",
+      "location": "In-car camera - Car 49",
+      "sort_order": 1,
+      "thumbnail": "thumbs/thumb_uniden_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "uniden_2.jpg",
+      "brand": "Uniden",
+      "location": "In-car camera - Car 49",
+      "sort_order": 2,
+      "thumbnail": "thumbs/thumb_uniden_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "uniden_3.jpg",
+      "brand": "Uniden",
+      "location": "Rear Number Plate",
+      "sort_order": 3,
+      "thumbnail": "thumbs/thumb_uniden_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "uniden_4.jpg",
+      "brand": "Uniden",
+      "location": "Rear Number Plate",
+      "sort_order": 4,
+      "thumbnail": "thumbs/thumb_uniden_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "uniden_5.jpg",
+      "brand": "Uniden",
+      "location": "Rear Windscreen",
+      "sort_order": 5,
+      "thumbnail": "thumbs/thumb_uniden_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "uniden_6.jpg",
+      "brand": "Uniden",
+      "location": "Rear Windscreen",
+      "sort_order": 6,
+      "thumbnail": "thumbs/thumb_uniden_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "uniden_7.jpg",
+      "brand": "Uniden",
+      "location": "Rear Windscreen",
+      "sort_order": 7,
+      "thumbnail": "thumbs/thumb_uniden_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "uniden_8.jpg",
+      "brand": "Uniden",
+      "location": "Front Number Plate",
+      "sort_order": 8,
+      "thumbnail": "thumbs/thumb_uniden_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "uniden_9.jpg",
+      "brand": "Uniden",
+      "location": "Front Number Plate",
+      "sort_order": 9,
+      "thumbnail": "thumbs/thumb_uniden_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "uniden_10.jpg",
+      "brand": "Uniden",
+      "location": "Front Number Plate",
+      "sort_order": 10,
+      "thumbnail": "thumbs/thumb_uniden_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "uniden_11.jpg",
+      "brand": "Uniden",
+      "location": "Car Side - Car 49",
+      "sort_order": 11,
+      "thumbnail": "thumbs/thumb_uniden_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "uniden_12.jpg",
+      "brand": "Uniden",
+      "location": "Car Side - Car 49",
+      "sort_order": 12,
+      "thumbnail": "thumbs/thumb_uniden_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "uniden_13.jpg",
+      "brand": "Uniden",
+      "location": "Car Rear - Car 49",
+      "sort_order": 13,
+      "thumbnail": "thumbs/thumb_uniden_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "uniden_14.jpg",
+      "brand": "Uniden",
+      "location": "Car Rear - Car 49",
+      "sort_order": 14,
+      "thumbnail": "thumbs/thumb_uniden_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tyrepower_0.jpg",
+      "brand": "Tyrepower",
+      "location": "Windscreen",
+      "sort_order": 15,
+      "thumbnail": "thumbs/thumb_tyrepower_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tyrepower_1.jpg",
+      "brand": "Tyrepower",
+      "location": "Windscreen",
+      "sort_order": 16,
+      "thumbnail": "thumbs/thumb_tyrepower_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tyrepower_2.jpg",
+      "brand": "Tyrepower",
+      "location": "TVGI - Logo",
+      "sort_order": 17,
+      "thumbnail": "thumbs/thumb_tyrepower_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tyrepower_3.jpg",
+      "brand": "Tyrepower",
+      "location": "TVGI - Logo",
+      "sort_order": 18,
+      "thumbnail": "thumbs/thumb_tyrepower_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tyrepower_4.jpg",
+      "brand": "Tyrepower",
+      "location": "Side Rail",
+      "sort_order": 19,
+      "thumbnail": "thumbs/thumb_tyrepower_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tyrepower_5.jpg",
+      "brand": "Tyrepower",
+      "location": "Side Rail",
+      "sort_order": 20,
+      "thumbnail": "thumbs/thumb_tyrepower_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tyrepower_6.jpg",
+      "brand": "Tyrepower",
+      "location": "Side Rail",
+      "sort_order": 21,
+      "thumbnail": "thumbs/thumb_tyrepower_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tyrepower_7.jpg",
+      "brand": "Tyrepower",
+      "location": "TVGI - Text",
+      "sort_order": 22,
+      "thumbnail": "thumbs/thumb_tyrepower_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tyrepower_8.jpg",
+      "brand": "Tyrepower",
+      "location": "TVGI - Text",
+      "sort_order": 23,
+      "thumbnail": "thumbs/thumb_tyrepower_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tyrepower_9.jpg",
+      "brand": "Tyrepower",
+      "location": "TVGI - Text",
+      "sort_order": 24,
+      "thumbnail": "thumbs/thumb_tyrepower_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tyrepower_10.jpg",
+      "brand": "Tyrepower",
+      "location": "In-car camera",
+      "sort_order": 25,
+      "thumbnail": "thumbs/thumb_tyrepower_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tyrepower_11.jpg",
+      "brand": "Tyrepower",
+      "location": "In-car camera",
+      "sort_order": 26,
+      "thumbnail": "thumbs/thumb_tyrepower_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "yokohama_0.jpg",
+      "brand": "Yokohama",
+      "location": "Front Bumper",
+      "sort_order": 27,
+      "thumbnail": "thumbs/thumb_yokohama_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "yokohama_1.jpg",
+      "brand": "Yokohama",
+      "location": "Front Bumper",
+      "sort_order": 28,
+      "thumbnail": "thumbs/thumb_yokohama_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "yokohama_2.jpg",
+      "brand": "Yokohama",
+      "location": "Front Bumper",
+      "sort_order": 29,
+      "thumbnail": "thumbs/thumb_yokohama_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "yokohama_3.jpg",
+      "brand": "Yokohama",
+      "location": "Rear Bumper",
+      "sort_order": 30,
+      "thumbnail": "thumbs/thumb_yokohama_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "yokohama_4.jpg",
+      "brand": "Yokohama",
+      "location": "Rear Bumper",
+      "sort_order": 31,
+      "thumbnail": "thumbs/thumb_yokohama_4.jpg"
+    }
+  ],
+  "annotation_images": [],
+  "created_at": "2026-12-09T18:40:01.263517",
+  "source_file_sha256": "382e92442921fd6ddd0aee4fcdbdd125be7fc97bb85b4f13d43ce06c18e4c7c4"
+}
