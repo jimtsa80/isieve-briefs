@@ -1,0 +1,2670 @@
+{
+  "id": "brief-20261209085027",
+  "client": "",
+  "event": "",
+  "competition": null,
+  "sport": null,
+  "broadcaster": null,
+  "date_start": null,
+  "date_end": null,
+  "notes": null,
+  "rules": null,
+  "source_clips": [
+    "Reference file",
+    "20250705_ABINT25G1_New_Zealand_v_France_0000",
+    "20250712_ABINT25G2_New_Zealand_v_France_0000",
+    "20250719_ABINT25G3_New_Zealand_v_France_0000",
+    "20250817_TRC25RD01G2_Argentina_v_New_Zealand_0000",
+    "20250824_TRC25RD02G2_Argentina_v_New_Zealand_0000",
+    "20250906_TRC25RD03G2_New_Zealand_v_South_Africa_0000",
+    "20250913_TRC25RD04G2_New_Zealand_v_South_Africa_0000",
+    "20250927_TRC25RD05G1_New_Zealand_v_Australia_0000",
+    "20251004_TRC25RD06G1_Australia_v_New_Zealand_0000",
+    "20251102_RUINT_New_Zealand_v_Ireland_0000",
+    "20251109_RUINT_New_Zealand_v_Scotland_0000",
+    "20251116_RUINT_New_Zealand_v_England_0000",
+    "20251123_RUINT_New_Zealand_v_Wales_0000",
+    "20250517_25PAC4_RD02G1_New_Zealand_v_Canada_0000",
+    "20250524_25PAC4_RD03G2_New_Zealand_v_United_States_0000",
+    "https://isieve.blob.core.windows.net/nzrugby/2026/Social Media"
+  ],
+  "brands": [
+    "Brands",
+    "Adidas",
+    "Altrad",
+    "ASB",
+    "Bupa",
+    "Cadbury",
+    "Gallagher",
+    "Gilbert",
+    "LipovitanD",
+    "Powerade",
+    "Steinlager",
+    "Toyota",
+    "Tudor",
+    "Yeti"
+  ],
+  "locations": [
+    "Assets",
+    "Ball Kids Uniform",
+    "Bolster",
+    "Changing Room Signage",
+    "Coaches Box",
+    "Goal Posts",
+    "LED Grandstand",
+    "LED Sign",
+    "LED Sign - Black Ferns Jersey",
+    "LED Sign - Out Now Adidas.com",
+    "LED Sign - Women's RWC",
+    "Media Backdrop",
+    "Medic Bib",
+    "Photographer Bibs",
+    "Player Jersey Front",
+    "Player Shoes",
+    "Player Shorts Front",
+    "Player Socks",
+    "Player Tunnel",
+    "Players Bench",
+    "Stadium Jacket - Chest",
+    "Static Board",
+    "Subs Bib",
+    "Training Kit - Chest",
+    "Training Kit - Shorts",
+    "Training Kit - Sleeve",
+    "Water Bib",
+    "LED Grandstand - Visit Altrad.com",
+    "LED Sign - Celebrate 40 Years",
+    "LED Sign - Equipment and Products",
+    "LED Sign - Industrial Services",
+    "LED Sign - Logos",
+    "LED Sign - Together Building the Future",
+    "LED Sign - Visit Altrad.com",
+    "Player Jersey Back",
+    "Stadium Jacket - Centre Back",
+    "Training Kit - Back",
+    "Training Kit - Cap",
+    "Virtual Grass Sign - 10m Line",
+    "Virtual Grass Sign - 22",
+    "LED Sign - #asbgoosey",
+    "LED Sign - asbgoosey.co.nz",
+    "LED Sign - Enter Now to Win",
+    "LED Sign - Have you got NZ's Greatest Goosey",
+    "LED Sign - One Step Ahead",
+    "Carrier Bags",
+    "LED Grandstand - Health is Strength",
+    "LED Grandstand - Proud Healthcare Partner",
+    "LED Sign - Health is Endurance",
+    "LED Sign - Health is Spirit",
+    "LED Sign - Health is Strength",
+    "LED Sign - Proud Healthcare Partner",
+    "Medic Bag",
+    "Medic Bib - Back",
+    "Medic Bib - Front",
+    "Medical Transit Case",
+    "Towels",
+    "Virtual Grass Sign - In-Goal Near Side",
+    "LED Sign - Be In To Win",
+    "LED Sign - Cadburytrytime.co.nz",
+    "LED Sign - Try Time!",
+    "LED Grandstand - Your Trusted Insurance Broker",
+    "LED Sign - Insurance",
+    "LED Sign - Your People Strategy Partner",
+    "Player Shorts Back",
+    "Trophy Stand",
+    "TVGI Series Logo",
+    "Virtual Grass Sign - In-Goal Far Side",
+    "Virtual Grass Sign - Series Logo",
+    "LED Sign - Ball",
+    "LED Sign - Gilbert is Rugby",
+    "LED Sign - Gilbert Rugby Socials",
+    "LED Sign - Proud partner of NZ Rugby",
+    "Match Ball",
+    "Assistant Referee Flags",
+    "LED Sign - Bottle",
+    "LED Sign - Japanese",
+    "Media Table Product Placement",
+    "Touchline flag",
+    "Virtual Grass Sign - Halfway",
+    "Bottles",
+    "Chilly Bins",
+    "Media Conference Product Placement",
+    "LED Sign - New Zealand's Finest",
+    "LED Grandstand - Let's Go Places",
+    "LED Grandstand - Let's Go Rugby",
+    "LED Sign - Let's Go Places",
+    "LED Sign - Let's Go Rugby",
+    "LED Grandstand - Born to Dare",
+    "LED Sign - Born to Dare",
+    "Match Clock",
+    "LED Sign - Built for the Wild"
+  ],
+  "combinations": [
+    {
+      "brand": "Brands",
+      "location": "Assets",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Ball Kids Uniform",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Bolster",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Changing Room Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Coaches Box",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Goal Posts",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "LED Grandstand",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "LED Sign - Black Ferns Jersey",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "LED Sign - Out Now Adidas.com",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "LED Sign - Women's RWC",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Media Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Medic Bib",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Photographer Bibs",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Player Jersey Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Player Shoes",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Player Shorts Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Player Socks",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Player Tunnel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Players Bench",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Stadium Jacket - Chest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Static Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Subs Bib",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Training Kit - Chest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Training Kit - Shorts",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Training Kit - Sleeve",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Water Bib",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "Bolster",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "Coaches Box",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "LED Grandstand - Visit Altrad.com",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "LED Sign - Celebrate 40 Years",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "LED Sign - Equipment and Products",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "LED Sign - Industrial Services",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "LED Sign - Logos",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "LED Sign - Together Building the Future",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "LED Sign - Visit Altrad.com",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "Media Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "Player Jersey Back",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "Player Jersey Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "Player Tunnel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "Players Bench",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "Stadium Jacket - Centre Back",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "Static Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "Subs Bib",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "Training Kit - Back",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "Training Kit - Cap",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "Training Kit - Sleeve",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "Virtual Grass Sign - 10m Line",
+      "auto_closed": false
+    },
+    {
+      "brand": "Altrad",
+      "location": "Virtual Grass Sign - 22",
+      "auto_closed": false
+    },
+    {
+      "brand": "ASB",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "ASB",
+      "location": "LED Sign - #asbgoosey",
+      "auto_closed": false
+    },
+    {
+      "brand": "ASB",
+      "location": "LED Sign - asbgoosey.co.nz",
+      "auto_closed": false
+    },
+    {
+      "brand": "ASB",
+      "location": "LED Sign - Enter Now to Win",
+      "auto_closed": false
+    },
+    {
+      "brand": "ASB",
+      "location": "LED Sign - Have you got NZ's Greatest Goosey",
+      "auto_closed": false
+    },
+    {
+      "brand": "ASB",
+      "location": "LED Sign - One Step Ahead",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bupa",
+      "location": "Carrier Bags",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bupa",
+      "location": "LED Grandstand",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bupa",
+      "location": "LED Grandstand - Health is Strength",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bupa",
+      "location": "LED Grandstand - Proud Healthcare Partner",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bupa",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bupa",
+      "location": "LED Sign - Health is Endurance",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bupa",
+      "location": "LED Sign - Health is Spirit",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bupa",
+      "location": "LED Sign - Health is Strength",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bupa",
+      "location": "LED Sign - Proud Healthcare Partner",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bupa",
+      "location": "Medic Bag",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bupa",
+      "location": "Medic Bib - Back",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bupa",
+      "location": "Medic Bib - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bupa",
+      "location": "Medical Transit Case",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bupa",
+      "location": "Static Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bupa",
+      "location": "Towels",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bupa",
+      "location": "Virtual Grass Sign - In-Goal Near Side",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cadbury",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cadbury",
+      "location": "LED Sign - Be In To Win",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cadbury",
+      "location": "LED Sign - Cadburytrytime.co.nz",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cadbury",
+      "location": "LED Sign - Try Time!",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gallagher",
+      "location": "Coaches Box",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gallagher",
+      "location": "Goal Posts",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gallagher",
+      "location": "LED Grandstand",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gallagher",
+      "location": "LED Grandstand - Your Trusted Insurance Broker",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gallagher",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gallagher",
+      "location": "LED Sign - Insurance",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gallagher",
+      "location": "LED Sign - Your People Strategy Partner",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gallagher",
+      "location": "Media Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gallagher",
+      "location": "Player Shorts Back",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gallagher",
+      "location": "Player Tunnel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gallagher",
+      "location": "Players Bench",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gallagher",
+      "location": "Static Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gallagher",
+      "location": "Training Kit - Shorts",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gallagher",
+      "location": "Trophy Stand",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gallagher",
+      "location": "TVGI Series Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gallagher",
+      "location": "Virtual Grass Sign - 10m Line",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gallagher",
+      "location": "Virtual Grass Sign - In-Goal Far Side",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gallagher",
+      "location": "Virtual Grass Sign - Series Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gilbert",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gilbert",
+      "location": "LED Sign - Ball",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gilbert",
+      "location": "LED Sign - Gilbert is Rugby",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gilbert",
+      "location": "LED Sign - Gilbert Rugby Socials",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gilbert",
+      "location": "LED Sign - Proud partner of NZ Rugby",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gilbert",
+      "location": "Match Ball",
+      "auto_closed": false
+    },
+    {
+      "brand": "LipovitanD",
+      "location": "Assistant Referee Flags",
+      "auto_closed": false
+    },
+    {
+      "brand": "LipovitanD",
+      "location": "Bolster",
+      "auto_closed": false
+    },
+    {
+      "brand": "LipovitanD",
+      "location": "Coaches Box",
+      "auto_closed": false
+    },
+    {
+      "brand": "LipovitanD",
+      "location": "LED Grandstand",
+      "auto_closed": false
+    },
+    {
+      "brand": "LipovitanD",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "LipovitanD",
+      "location": "LED Sign - Bottle",
+      "auto_closed": false
+    },
+    {
+      "brand": "LipovitanD",
+      "location": "LED Sign - Japanese",
+      "auto_closed": false
+    },
+    {
+      "brand": "LipovitanD",
+      "location": "Media Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "LipovitanD",
+      "location": "Media Table Product Placement",
+      "auto_closed": false
+    },
+    {
+      "brand": "LipovitanD",
+      "location": "Player Tunnel",
+      "auto_closed": false
+    },
+    {
+      "brand": "LipovitanD",
+      "location": "Static Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "LipovitanD",
+      "location": "Touchline flag",
+      "auto_closed": false
+    },
+    {
+      "brand": "LipovitanD",
+      "location": "TVGI Series Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "LipovitanD",
+      "location": "Virtual Grass Sign - 22",
+      "auto_closed": false
+    },
+    {
+      "brand": "LipovitanD",
+      "location": "Virtual Grass Sign - Halfway",
+      "auto_closed": false
+    },
+    {
+      "brand": "LipovitanD",
+      "location": "Virtual Grass Sign - In-Goal Far Side",
+      "auto_closed": false
+    },
+    {
+      "brand": "LipovitanD",
+      "location": "Virtual Grass Sign - Series Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Powerade",
+      "location": "Bottles",
+      "auto_closed": false
+    },
+    {
+      "brand": "Powerade",
+      "location": "Carrier Bags",
+      "auto_closed": false
+    },
+    {
+      "brand": "Powerade",
+      "location": "Changing Room Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Powerade",
+      "location": "Chilly Bins",
+      "auto_closed": false
+    },
+    {
+      "brand": "Powerade",
+      "location": "Media Conference Product Placement",
+      "auto_closed": false
+    },
+    {
+      "brand": "Steinlager",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Steinlager",
+      "location": "LED Sign - New Zealand's Finest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Toyota",
+      "location": "Coaches Box",
+      "auto_closed": false
+    },
+    {
+      "brand": "Toyota",
+      "location": "LED Grandstand",
+      "auto_closed": false
+    },
+    {
+      "brand": "Toyota",
+      "location": "LED Grandstand - Let's Go Places",
+      "auto_closed": false
+    },
+    {
+      "brand": "Toyota",
+      "location": "LED Grandstand - Let's Go Rugby",
+      "auto_closed": false
+    },
+    {
+      "brand": "Toyota",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Toyota",
+      "location": "LED Sign - Let's Go Places",
+      "auto_closed": false
+    },
+    {
+      "brand": "Toyota",
+      "location": "LED Sign - Let's Go Rugby",
+      "auto_closed": false
+    },
+    {
+      "brand": "Toyota",
+      "location": "Media Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "Toyota",
+      "location": "Player Tunnel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Toyota",
+      "location": "Players Bench",
+      "auto_closed": false
+    },
+    {
+      "brand": "Toyota",
+      "location": "Static Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Toyota",
+      "location": "Training Kit - Back",
+      "auto_closed": false
+    },
+    {
+      "brand": "Toyota",
+      "location": "Training Kit - Chest",
+      "auto_closed": false
+    },
+    {
+      "brand": "Toyota",
+      "location": "Virtual Grass Sign - In-Goal Far Side",
+      "auto_closed": false
+    },
+    {
+      "brand": "Tudor",
+      "location": "LED Grandstand",
+      "auto_closed": false
+    },
+    {
+      "brand": "Tudor",
+      "location": "LED Grandstand - Born to Dare",
+      "auto_closed": false
+    },
+    {
+      "brand": "Tudor",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Tudor",
+      "location": "LED Sign - Born to Dare",
+      "auto_closed": false
+    },
+    {
+      "brand": "Tudor",
+      "location": "Match Clock",
+      "auto_closed": false
+    },
+    {
+      "brand": "Tudor",
+      "location": "Virtual Grass Sign - In-Goal Near Side",
+      "auto_closed": false
+    },
+    {
+      "brand": "Yeti",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Yeti",
+      "location": "LED Sign - Built for the Wild",
+      "auto_closed": false
+    }
+  ],
+  "images": [
+    {
+      "type": "example",
+      "filename": "adidas_0.jpg",
+      "brand": "Adidas",
+      "location": "Bolster",
+      "sort_order": 0,
+      "thumbnail": "thumbs/thumb_adidas_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_1.jpg",
+      "brand": "Adidas",
+      "location": "Coaches Box",
+      "sort_order": 1,
+      "thumbnail": "thumbs/thumb_adidas_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_2.jpg",
+      "brand": "Adidas",
+      "location": "Goal Posts",
+      "sort_order": 2,
+      "thumbnail": "thumbs/thumb_adidas_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_3.jpg",
+      "brand": "Adidas",
+      "location": "LED Grandstand",
+      "sort_order": 3,
+      "thumbnail": "thumbs/thumb_adidas_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_4.jpg",
+      "brand": "Adidas",
+      "location": "LED Sign",
+      "sort_order": 4,
+      "thumbnail": "thumbs/thumb_adidas_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_5.jpg",
+      "brand": "Adidas",
+      "location": "LED Sign - Black Ferns Jersey",
+      "sort_order": 5,
+      "thumbnail": "thumbs/thumb_adidas_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_6.jpg",
+      "brand": "Adidas",
+      "location": "LED Sign - Out Now Adidas.com",
+      "sort_order": 6,
+      "thumbnail": "thumbs/thumb_adidas_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_7.jpg",
+      "brand": "Adidas",
+      "location": "LED Sign - Women's RWC",
+      "sort_order": 7,
+      "thumbnail": "thumbs/thumb_adidas_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_8.jpg",
+      "brand": "Adidas",
+      "location": "Media Backdrop",
+      "sort_order": 8,
+      "thumbnail": "thumbs/thumb_adidas_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_9.jpg",
+      "brand": "Adidas",
+      "location": "Medic Bib",
+      "sort_order": 9,
+      "thumbnail": "thumbs/thumb_adidas_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_10.jpg",
+      "brand": "Adidas",
+      "location": "Player Jersey Front",
+      "sort_order": 10,
+      "thumbnail": "thumbs/thumb_adidas_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_11.jpg",
+      "brand": "Adidas",
+      "location": "Player Shoes",
+      "sort_order": 11,
+      "thumbnail": "thumbs/thumb_adidas_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_12.jpg",
+      "brand": "Adidas",
+      "location": "Player Socks",
+      "sort_order": 12,
+      "thumbnail": "thumbs/thumb_adidas_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_13.jpg",
+      "brand": "Adidas",
+      "location": "Static Board",
+      "sort_order": 13,
+      "thumbnail": "thumbs/thumb_adidas_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_14.jpg",
+      "brand": "Adidas",
+      "location": "Static Board",
+      "sort_order": 14,
+      "thumbnail": "thumbs/thumb_adidas_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_15.jpg",
+      "brand": "Adidas",
+      "location": "Subs Bib",
+      "sort_order": 15,
+      "thumbnail": "thumbs/thumb_adidas_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_16.jpg",
+      "brand": "Adidas",
+      "location": "Training Kit - Chest",
+      "sort_order": 16,
+      "thumbnail": "thumbs/thumb_adidas_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_17.jpg",
+      "brand": "Adidas",
+      "location": "Training Kit - Chest",
+      "sort_order": 17,
+      "thumbnail": "thumbs/thumb_adidas_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_18.jpg",
+      "brand": "Adidas",
+      "location": "Training Kit - Sleeve",
+      "sort_order": 18,
+      "thumbnail": "thumbs/thumb_adidas_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_19.jpg",
+      "brand": "Adidas",
+      "location": "Training Kit - Shorts",
+      "sort_order": 19,
+      "thumbnail": "thumbs/thumb_adidas_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_20.jpg",
+      "brand": "Adidas",
+      "location": "Stadium Jacket - Chest",
+      "sort_order": 20,
+      "thumbnail": "thumbs/thumb_adidas_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_21.jpg",
+      "brand": "Adidas",
+      "location": "Water Bib",
+      "sort_order": 21,
+      "thumbnail": "thumbs/thumb_adidas_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_22.jpg",
+      "brand": "Adidas",
+      "location": "Player Shorts Front",
+      "sort_order": 22,
+      "thumbnail": "thumbs/thumb_adidas_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_23.jpg",
+      "brand": "Adidas",
+      "location": "Player Tunnel",
+      "sort_order": 23,
+      "thumbnail": "thumbs/thumb_adidas_23.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_24.jpg",
+      "brand": "Adidas",
+      "location": "Player Tunnel",
+      "sort_order": 24,
+      "thumbnail": "thumbs/thumb_adidas_24.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_25.jpg",
+      "brand": "Adidas",
+      "location": "Ball Kids Uniform",
+      "sort_order": 25,
+      "thumbnail": "thumbs/thumb_adidas_25.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_26.jpg",
+      "brand": "Adidas",
+      "location": "Players Bench",
+      "sort_order": 26,
+      "thumbnail": "thumbs/thumb_adidas_26.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_27.jpg",
+      "brand": "Adidas",
+      "location": "Changing Room Signage",
+      "sort_order": 27,
+      "thumbnail": "thumbs/thumb_adidas_27.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_28.jpg",
+      "brand": "Adidas",
+      "location": "Photographer Bibs",
+      "sort_order": 28,
+      "thumbnail": "thumbs/thumb_adidas_28.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_29.jpg",
+      "brand": "Adidas",
+      "location": "Hoody - Front Chest",
+      "sort_order": 29,
+      "thumbnail": "thumbs/thumb_adidas_29.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_30.jpg",
+      "brand": "Adidas",
+      "location": "Presentation Tee - Front Chest",
+      "sort_order": 30,
+      "thumbnail": "thumbs/thumb_adidas_30.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_31.jpg",
+      "brand": "Adidas",
+      "location": "Headgear",
+      "sort_order": 31,
+      "thumbnail": "thumbs/thumb_adidas_31.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_32.jpg",
+      "brand": "Adidas",
+      "location": "Spectator Apparel",
+      "sort_order": 32,
+      "thumbnail": "thumbs/thumb_adidas_32.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_33.jpg",
+      "brand": "Adidas",
+      "location": "Grandstand",
+      "sort_order": 33,
+      "thumbnail": "thumbs/thumb_adidas_33.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_34.jpg",
+      "brand": "Adidas",
+      "location": "Banner",
+      "sort_order": 34,
+      "thumbnail": "thumbs/thumb_adidas_34.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_35.jpg",
+      "brand": "Adidas",
+      "location": "Touchline Post",
+      "sort_order": 35,
+      "thumbnail": "thumbs/thumb_adidas_35.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_36.jpg",
+      "brand": "Adidas",
+      "location": "Touchline Post",
+      "sort_order": 36,
+      "thumbnail": "thumbs/thumb_adidas_36.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_37.jpg",
+      "brand": "Adidas",
+      "location": "Giant Screen",
+      "sort_order": 37,
+      "thumbnail": "thumbs/thumb_adidas_37.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_38.jpg",
+      "brand": "Adidas",
+      "location": "Fan Items",
+      "sort_order": 38,
+      "thumbnail": "thumbs/thumb_adidas_38.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_0.jpg",
+      "brand": "Altrad",
+      "location": "Bolster",
+      "sort_order": 39,
+      "thumbnail": "thumbs/thumb_altrad_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_1.jpg",
+      "brand": "Altrad",
+      "location": "Coaches Box",
+      "sort_order": 40,
+      "thumbnail": "thumbs/thumb_altrad_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_2.jpg",
+      "brand": "Altrad",
+      "location": "LED Grandstand - Visit Altrad.com",
+      "sort_order": 41,
+      "thumbnail": "thumbs/thumb_altrad_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_3.jpg",
+      "brand": "Altrad",
+      "location": "LED Sign",
+      "sort_order": 42,
+      "thumbnail": "thumbs/thumb_altrad_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_4.jpg",
+      "brand": "Altrad",
+      "location": "LED Sign",
+      "sort_order": 43,
+      "thumbnail": "thumbs/thumb_altrad_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_5.jpg",
+      "brand": "Altrad",
+      "location": "LED Sign - Celebrate 40 Years",
+      "sort_order": 44,
+      "thumbnail": "thumbs/thumb_altrad_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_6.jpg",
+      "brand": "Altrad",
+      "location": "LED Sign - Celebrate 40 Years",
+      "sort_order": 45,
+      "thumbnail": "thumbs/thumb_altrad_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_7.jpg",
+      "brand": "Altrad",
+      "location": "LED Sign - Equipment and Products",
+      "sort_order": 46,
+      "thumbnail": "thumbs/thumb_altrad_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_8.jpg",
+      "brand": "Altrad",
+      "location": "LED Sign - Industrial Services",
+      "sort_order": 47,
+      "thumbnail": "thumbs/thumb_altrad_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_9.jpg",
+      "brand": "Altrad",
+      "location": "LED Sign - Logos",
+      "sort_order": 48,
+      "thumbnail": "thumbs/thumb_altrad_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_10.jpg",
+      "brand": "Altrad",
+      "location": "LED Sign - Together Building the Future",
+      "sort_order": 49,
+      "thumbnail": "thumbs/thumb_altrad_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_11.jpg",
+      "brand": "Altrad",
+      "location": "LED Sign - Visit Altrad.com",
+      "sort_order": 50,
+      "thumbnail": "thumbs/thumb_altrad_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_12.jpg",
+      "brand": "Altrad",
+      "location": "Media Backdrop",
+      "sort_order": 51,
+      "thumbnail": "thumbs/thumb_altrad_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_13.jpg",
+      "brand": "Altrad",
+      "location": "Player Jersey Back",
+      "sort_order": 52,
+      "thumbnail": "thumbs/thumb_altrad_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_14.jpg",
+      "brand": "Altrad",
+      "location": "Player Jersey Front",
+      "sort_order": 53,
+      "thumbnail": "thumbs/thumb_altrad_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_15.jpg",
+      "brand": "Altrad",
+      "location": "Player Jersey Front",
+      "sort_order": 54,
+      "thumbnail": "thumbs/thumb_altrad_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_16.jpg",
+      "brand": "Altrad",
+      "location": "Static Board",
+      "sort_order": 55,
+      "thumbnail": "thumbs/thumb_altrad_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_17.jpg",
+      "brand": "Altrad",
+      "location": "Subs Bib",
+      "sort_order": 56,
+      "thumbnail": "thumbs/thumb_altrad_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_18.jpg",
+      "brand": "Altrad",
+      "location": "Training Kit - Back",
+      "sort_order": 57,
+      "thumbnail": "thumbs/thumb_altrad_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_19.jpg",
+      "brand": "Altrad",
+      "location": "Training Kit - Sleeve",
+      "sort_order": 58,
+      "thumbnail": "thumbs/thumb_altrad_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_20.jpg",
+      "brand": "Altrad",
+      "location": "Training Kit - Sleeve",
+      "sort_order": 59,
+      "thumbnail": "thumbs/thumb_altrad_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_21.jpg",
+      "brand": "Altrad",
+      "location": "Training Kit - Cap",
+      "sort_order": 60,
+      "thumbnail": "thumbs/thumb_altrad_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_22.jpg",
+      "brand": "Altrad",
+      "location": "Virtual Grass Sign - 10m Line",
+      "sort_order": 61,
+      "thumbnail": "thumbs/thumb_altrad_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_23.jpg",
+      "brand": "Altrad",
+      "location": "Virtual Grass Sign - 10m Line",
+      "sort_order": 62,
+      "thumbnail": "thumbs/thumb_altrad_23.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_24.jpg",
+      "brand": "Altrad",
+      "location": "Player Tunnel",
+      "sort_order": 63,
+      "thumbnail": "thumbs/thumb_altrad_24.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_25.jpg",
+      "brand": "Altrad",
+      "location": "Player Tunnel",
+      "sort_order": 64,
+      "thumbnail": "thumbs/thumb_altrad_25.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_26.jpg",
+      "brand": "Altrad",
+      "location": "Player Tunnel",
+      "sort_order": 65,
+      "thumbnail": "thumbs/thumb_altrad_26.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_27.jpg",
+      "brand": "Altrad",
+      "location": "Players Bench",
+      "sort_order": 66,
+      "thumbnail": "thumbs/thumb_altrad_27.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_28.jpg",
+      "brand": "Altrad",
+      "location": "Stadium Jacket - Centre Back",
+      "sort_order": 67,
+      "thumbnail": "thumbs/thumb_altrad_28.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_29.jpg",
+      "brand": "Altrad",
+      "location": "Virtual Grass Sign - 22",
+      "sort_order": 68,
+      "thumbnail": "thumbs/thumb_altrad_29.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_30.jpg",
+      "brand": "Altrad",
+      "location": "Medic Apparel",
+      "sort_order": 69,
+      "thumbnail": "thumbs/thumb_altrad_30.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_31.jpg",
+      "brand": "Altrad",
+      "location": "LED Grandstand - VisitAltrad.com",
+      "sort_order": 70,
+      "thumbnail": "thumbs/thumb_altrad_31.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_32.jpg",
+      "brand": "Altrad",
+      "location": "LED Grandstand - Together Building the Future",
+      "sort_order": 71,
+      "thumbnail": "thumbs/thumb_altrad_32.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_33.jpg",
+      "brand": "Altrad",
+      "location": "Grandstand",
+      "sort_order": 72,
+      "thumbnail": "thumbs/thumb_altrad_33.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_34.jpg",
+      "brand": "Altrad",
+      "location": "Banner",
+      "sort_order": 73,
+      "thumbnail": "thumbs/thumb_altrad_34.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_35.jpg",
+      "brand": "Altrad",
+      "location": "Grandstand Banner",
+      "sort_order": 74,
+      "thumbnail": "thumbs/thumb_altrad_35.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_36.jpg",
+      "brand": "Altrad",
+      "location": "LED Grandstand - Industrial Services",
+      "sort_order": 75,
+      "thumbnail": "thumbs/thumb_altrad_36.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_37.jpg",
+      "brand": "Altrad",
+      "location": "LED Grandstand - Equipment and Products",
+      "sort_order": 76,
+      "thumbnail": "thumbs/thumb_altrad_37.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_38.jpg",
+      "brand": "Altrad",
+      "location": "Spectator Apparel",
+      "sort_order": 77,
+      "thumbnail": "thumbs/thumb_altrad_38.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_39.jpg",
+      "brand": "Altrad",
+      "location": "Assistant Referee Flags",
+      "sort_order": 78,
+      "thumbnail": "thumbs/thumb_altrad_39.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "altrad_40.jpg",
+      "brand": "Altrad",
+      "location": "LED Grandstand",
+      "sort_order": 79,
+      "thumbnail": "thumbs/thumb_altrad_40.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asb_0.jpg",
+      "brand": "ASB",
+      "location": "LED Sign",
+      "sort_order": 80,
+      "thumbnail": "thumbs/thumb_asb_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asb_1.jpg",
+      "brand": "ASB",
+      "location": "LED Sign",
+      "sort_order": 81,
+      "thumbnail": "thumbs/thumb_asb_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asb_2.jpg",
+      "brand": "ASB",
+      "location": "LED Sign - #asbgoosey",
+      "sort_order": 82,
+      "thumbnail": "thumbs/thumb_asb_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asb_3.jpg",
+      "brand": "ASB",
+      "location": "LED Sign - asbgoosey.co.nz",
+      "sort_order": 83,
+      "thumbnail": "thumbs/thumb_asb_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asb_4.jpg",
+      "brand": "ASB",
+      "location": "LED Sign - Enter Now to Win",
+      "sort_order": 84,
+      "thumbnail": "thumbs/thumb_asb_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asb_5.jpg",
+      "brand": "ASB",
+      "location": "LED Sign - Have you got NZ's Greatest Goosey",
+      "sort_order": 85,
+      "thumbnail": "thumbs/thumb_asb_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asb_6.jpg",
+      "brand": "ASB",
+      "location": "LED Sign - Have you got NZ's Greatest Goosey",
+      "sort_order": 86,
+      "thumbnail": "thumbs/thumb_asb_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asb_7.jpg",
+      "brand": "ASB",
+      "location": "LED Sign - One Step Ahead",
+      "sort_order": 87,
+      "thumbnail": "thumbs/thumb_asb_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bupa_0.jpg",
+      "brand": "Bupa",
+      "location": "LED Grandstand",
+      "sort_order": 88,
+      "thumbnail": "thumbs/thumb_bupa_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bupa_1.jpg",
+      "brand": "Bupa",
+      "location": "LED Grandstand - Health is Strength",
+      "sort_order": 89,
+      "thumbnail": "thumbs/thumb_bupa_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bupa_2.jpg",
+      "brand": "Bupa",
+      "location": "LED Grandstand - Proud Healthcare Partner",
+      "sort_order": 90,
+      "thumbnail": "thumbs/thumb_bupa_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bupa_3.jpg",
+      "brand": "Bupa",
+      "location": "LED Sign",
+      "sort_order": 91,
+      "thumbnail": "thumbs/thumb_bupa_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bupa_4.jpg",
+      "brand": "Bupa",
+      "location": "LED Sign - Health is Endurance",
+      "sort_order": 92,
+      "thumbnail": "thumbs/thumb_bupa_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bupa_5.jpg",
+      "brand": "Bupa",
+      "location": "LED Sign - Health is Spirit",
+      "sort_order": 93,
+      "thumbnail": "thumbs/thumb_bupa_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bupa_6.jpg",
+      "brand": "Bupa",
+      "location": "LED Sign - Health is Strength",
+      "sort_order": 94,
+      "thumbnail": "thumbs/thumb_bupa_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bupa_7.jpg",
+      "brand": "Bupa",
+      "location": "LED Sign - Proud Healthcare Partner",
+      "sort_order": 95,
+      "thumbnail": "thumbs/thumb_bupa_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bupa_8.jpg",
+      "brand": "Bupa",
+      "location": "LED Sign - Proud Healthcare Partner",
+      "sort_order": 96,
+      "thumbnail": "thumbs/thumb_bupa_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bupa_9.jpg",
+      "brand": "Bupa",
+      "location": "Medic Bag",
+      "sort_order": 97,
+      "thumbnail": "thumbs/thumb_bupa_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bupa_10.jpg",
+      "brand": "Bupa",
+      "location": "Medic Bib - Front",
+      "sort_order": 98,
+      "thumbnail": "thumbs/thumb_bupa_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bupa_11.jpg",
+      "brand": "Bupa",
+      "location": "Medic Bib - Back",
+      "sort_order": 99,
+      "thumbnail": "thumbs/thumb_bupa_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bupa_12.jpg",
+      "brand": "Bupa",
+      "location": "Medical Transit Case",
+      "sort_order": 100,
+      "thumbnail": "thumbs/thumb_bupa_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bupa_13.jpg",
+      "brand": "Bupa",
+      "location": "Virtual Grass Sign - In-Goal Near Side",
+      "sort_order": 101,
+      "thumbnail": "thumbs/thumb_bupa_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bupa_14.jpg",
+      "brand": "Bupa",
+      "location": "Virtual Grass Sign - In-Goal Near Side",
+      "sort_order": 102,
+      "thumbnail": "thumbs/thumb_bupa_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bupa_15.jpg",
+      "brand": "Bupa",
+      "location": "Static Board",
+      "sort_order": 103,
+      "thumbnail": "thumbs/thumb_bupa_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bupa_16.jpg",
+      "brand": "Bupa",
+      "location": "Towels",
+      "sort_order": 104,
+      "thumbnail": "thumbs/thumb_bupa_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bupa_17.jpg",
+      "brand": "Bupa",
+      "location": "Drinks Bag",
+      "sort_order": 105,
+      "thumbnail": "thumbs/thumb_bupa_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bupa_18.jpg",
+      "brand": "Bupa",
+      "location": "Medic Bag",
+      "sort_order": 106,
+      "thumbnail": "thumbs/thumb_bupa_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cadbury_0.jpg",
+      "brand": "Cadbury",
+      "location": "LED Sign - Be In To Win",
+      "sort_order": 107,
+      "thumbnail": "thumbs/thumb_cadbury_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cadbury_1.jpg",
+      "brand": "Cadbury",
+      "location": "LED Sign",
+      "sort_order": 108,
+      "thumbnail": "thumbs/thumb_cadbury_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cadbury_2.jpg",
+      "brand": "Cadbury",
+      "location": "LED Sign - Try Time!",
+      "sort_order": 109,
+      "thumbnail": "thumbs/thumb_cadbury_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cadbury_3.jpg",
+      "brand": "Cadbury",
+      "location": "LED Sign - Cadburytrytime.co.nz",
+      "sort_order": 110,
+      "thumbnail": "thumbs/thumb_cadbury_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cadbury_4.jpg",
+      "brand": "Cadbury",
+      "location": "TVGI - Winning Jersey",
+      "sort_order": 111,
+      "thumbnail": "thumbs/thumb_cadbury_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_0.jpg",
+      "brand": "Gallagher",
+      "location": "Coaches Box",
+      "sort_order": 112,
+      "thumbnail": "thumbs/thumb_gallagher_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_1.jpg",
+      "brand": "Gallagher",
+      "location": "LED Grandstand",
+      "sort_order": 113,
+      "thumbnail": "thumbs/thumb_gallagher_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_2.jpg",
+      "brand": "Gallagher",
+      "location": "LED Grandstand - Your Trusted Insurance Broker",
+      "sort_order": 114,
+      "thumbnail": "thumbs/thumb_gallagher_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_3.jpg",
+      "brand": "Gallagher",
+      "location": "LED Sign",
+      "sort_order": 115,
+      "thumbnail": "thumbs/thumb_gallagher_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_4.jpg",
+      "brand": "Gallagher",
+      "location": "LED Sign - Insurance",
+      "sort_order": 116,
+      "thumbnail": "thumbs/thumb_gallagher_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_5.jpg",
+      "brand": "Gallagher",
+      "location": "LED Sign - Your People Strategy Partner",
+      "sort_order": 117,
+      "thumbnail": "thumbs/thumb_gallagher_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_6.jpg",
+      "brand": "Gallagher",
+      "location": "Media Backdrop",
+      "sort_order": 118,
+      "thumbnail": "thumbs/thumb_gallagher_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_7.jpg",
+      "brand": "Gallagher",
+      "location": "Player Shorts Back",
+      "sort_order": 119,
+      "thumbnail": "thumbs/thumb_gallagher_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_8.jpg",
+      "brand": "Gallagher",
+      "location": "Player Tunnel",
+      "sort_order": 120,
+      "thumbnail": "thumbs/thumb_gallagher_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_9.jpg",
+      "brand": "Gallagher",
+      "location": "Player Tunnel",
+      "sort_order": 121,
+      "thumbnail": "thumbs/thumb_gallagher_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_10.jpg",
+      "brand": "Gallagher",
+      "location": "Static Board",
+      "sort_order": 122,
+      "thumbnail": "thumbs/thumb_gallagher_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_11.jpg",
+      "brand": "Gallagher",
+      "location": "Static Board",
+      "sort_order": 123,
+      "thumbnail": "thumbs/thumb_gallagher_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_12.jpg",
+      "brand": "Gallagher",
+      "location": "Training Kit - Shorts",
+      "sort_order": 124,
+      "thumbnail": "thumbs/thumb_gallagher_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_13.jpg",
+      "brand": "Gallagher",
+      "location": "Virtual Grass Sign - In-Goal Far Side",
+      "sort_order": 125,
+      "thumbnail": "thumbs/thumb_gallagher_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_14.jpg",
+      "brand": "Gallagher",
+      "location": "Players Bench",
+      "sort_order": 126,
+      "thumbnail": "thumbs/thumb_gallagher_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_15.jpg",
+      "brand": "Gallagher",
+      "location": "TVGI Series Logo",
+      "sort_order": 127,
+      "thumbnail": "thumbs/thumb_gallagher_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_16.jpg",
+      "brand": "Gallagher",
+      "location": "TVGI Series Logo",
+      "sort_order": 128,
+      "thumbnail": "thumbs/thumb_gallagher_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_17.jpg",
+      "brand": "Gallagher",
+      "location": "Media Backdrop",
+      "sort_order": 129,
+      "thumbnail": "thumbs/thumb_gallagher_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_18.jpg",
+      "brand": "Gallagher",
+      "location": "Trophy Stand",
+      "sort_order": 130,
+      "thumbnail": "thumbs/thumb_gallagher_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_19.jpg",
+      "brand": "Gallagher",
+      "location": "Virtual Grass Sign - Series Logo",
+      "sort_order": 131,
+      "thumbnail": "thumbs/thumb_gallagher_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_20.jpg",
+      "brand": "Gallagher",
+      "location": "Virtual Grass Sign - 10m Line",
+      "sort_order": 132,
+      "thumbnail": "thumbs/thumb_gallagher_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_21.jpg",
+      "brand": "Gallagher",
+      "location": "Goal Posts",
+      "sort_order": 133,
+      "thumbnail": "thumbs/thumb_gallagher_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_22.jpg",
+      "brand": "Gallagher",
+      "location": "Static Board",
+      "sort_order": 134,
+      "thumbnail": "thumbs/thumb_gallagher_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_23.jpg",
+      "brand": "Gallagher",
+      "location": "LED Grandstand - Your People Strategy Partner",
+      "sort_order": 135,
+      "thumbnail": "thumbs/thumb_gallagher_23.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_24.jpg",
+      "brand": "Gallagher",
+      "location": "Coach Apparel",
+      "sort_order": 136,
+      "thumbnail": "thumbs/thumb_gallagher_24.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gallagher_25.jpg",
+      "brand": "Gallagher",
+      "location": "Grandstand",
+      "sort_order": 137,
+      "thumbnail": "thumbs/thumb_gallagher_25.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gilbert_0.jpg",
+      "brand": "Gilbert",
+      "location": "LED Sign",
+      "sort_order": 138,
+      "thumbnail": "thumbs/thumb_gilbert_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gilbert_1.jpg",
+      "brand": "Gilbert",
+      "location": "LED Sign",
+      "sort_order": 139,
+      "thumbnail": "thumbs/thumb_gilbert_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gilbert_2.jpg",
+      "brand": "Gilbert",
+      "location": "LED Sign - Ball",
+      "sort_order": 140,
+      "thumbnail": "thumbs/thumb_gilbert_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gilbert_3.jpg",
+      "brand": "Gilbert",
+      "location": "LED Sign - Gilbert is Rugby",
+      "sort_order": 141,
+      "thumbnail": "thumbs/thumb_gilbert_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gilbert_4.jpg",
+      "brand": "Gilbert",
+      "location": "LED Sign - Gilbert Rugby Socials",
+      "sort_order": 142,
+      "thumbnail": "thumbs/thumb_gilbert_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gilbert_5.jpg",
+      "brand": "Gilbert",
+      "location": "LED Sign - Proud partner of NZ Rugby",
+      "sort_order": 143,
+      "thumbnail": "thumbs/thumb_gilbert_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gilbert_6.jpg",
+      "brand": "Gilbert",
+      "location": "Match Ball",
+      "sort_order": 144,
+      "thumbnail": "thumbs/thumb_gilbert_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gilbert_7.jpg",
+      "brand": "Gilbert",
+      "location": "LED Sign - Proud Official Ball Supplier of New Zealand Rugby",
+      "sort_order": 145,
+      "thumbnail": "thumbs/thumb_gilbert_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_0.jpg",
+      "brand": "LipovitanD",
+      "location": "Assistant Referee Flags",
+      "sort_order": 146,
+      "thumbnail": "thumbs/thumb_lipovitand_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_1.jpg",
+      "brand": "LipovitanD",
+      "location": "Bolster",
+      "sort_order": 147,
+      "thumbnail": "thumbs/thumb_lipovitand_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_2.jpg",
+      "brand": "LipovitanD",
+      "location": "Bolster",
+      "sort_order": 148,
+      "thumbnail": "thumbs/thumb_lipovitand_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_3.jpg",
+      "brand": "LipovitanD",
+      "location": "Coaches Box",
+      "sort_order": 149,
+      "thumbnail": "thumbs/thumb_lipovitand_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_4.jpg",
+      "brand": "LipovitanD",
+      "location": "LED Grandstand",
+      "sort_order": 150,
+      "thumbnail": "thumbs/thumb_lipovitand_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_5.jpg",
+      "brand": "LipovitanD",
+      "location": "LED Sign",
+      "sort_order": 151,
+      "thumbnail": "thumbs/thumb_lipovitand_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_6.jpg",
+      "brand": "LipovitanD",
+      "location": "LED Sign",
+      "sort_order": 152,
+      "thumbnail": "thumbs/thumb_lipovitand_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_7.jpg",
+      "brand": "LipovitanD",
+      "location": "LED Sign - Bottle",
+      "sort_order": 153,
+      "thumbnail": "thumbs/thumb_lipovitand_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_8.jpg",
+      "brand": "LipovitanD",
+      "location": "LED Sign - Japanese",
+      "sort_order": 154,
+      "thumbnail": "thumbs/thumb_lipovitand_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_9.jpg",
+      "brand": "LipovitanD",
+      "location": "Media Backdrop",
+      "sort_order": 155,
+      "thumbnail": "thumbs/thumb_lipovitand_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_10.jpg",
+      "brand": "LipovitanD",
+      "location": "Player Tunnel",
+      "sort_order": 156,
+      "thumbnail": "thumbs/thumb_lipovitand_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_11.jpg",
+      "brand": "LipovitanD",
+      "location": "Player Tunnel",
+      "sort_order": 157,
+      "thumbnail": "thumbs/thumb_lipovitand_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_12.jpg",
+      "brand": "LipovitanD",
+      "location": "Player Tunnel",
+      "sort_order": 158,
+      "thumbnail": "thumbs/thumb_lipovitand_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_13.jpg",
+      "brand": "LipovitanD",
+      "location": "Static Board",
+      "sort_order": 159,
+      "thumbnail": "thumbs/thumb_lipovitand_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_14.jpg",
+      "brand": "LipovitanD",
+      "location": "Static Board",
+      "sort_order": 160,
+      "thumbnail": "thumbs/thumb_lipovitand_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_15.jpg",
+      "brand": "LipovitanD",
+      "location": "Static Board",
+      "sort_order": 161,
+      "thumbnail": "thumbs/thumb_lipovitand_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_16.jpg",
+      "brand": "LipovitanD",
+      "location": "Touchline flag",
+      "sort_order": 162,
+      "thumbnail": "thumbs/thumb_lipovitand_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_17.jpg",
+      "brand": "LipovitanD",
+      "location": "Touchline flag",
+      "sort_order": 163,
+      "thumbnail": "thumbs/thumb_lipovitand_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_18.jpg",
+      "brand": "LipovitanD",
+      "location": "Touchline flag",
+      "sort_order": 164,
+      "thumbnail": "thumbs/thumb_lipovitand_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_19.jpg",
+      "brand": "LipovitanD",
+      "location": "TVGI Series Logo",
+      "sort_order": 165,
+      "thumbnail": "thumbs/thumb_lipovitand_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_20.jpg",
+      "brand": "LipovitanD",
+      "location": "Virtual Grass Sign - 22",
+      "sort_order": 166,
+      "thumbnail": "thumbs/thumb_lipovitand_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_21.jpg",
+      "brand": "LipovitanD",
+      "location": "Virtual Grass Sign - Halfway",
+      "sort_order": 167,
+      "thumbnail": "thumbs/thumb_lipovitand_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_22.jpg",
+      "brand": "LipovitanD",
+      "location": "Virtual Grass Sign - Series Logo",
+      "sort_order": 168,
+      "thumbnail": "thumbs/thumb_lipovitand_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_23.jpg",
+      "brand": "LipovitanD",
+      "location": "Virtual Grass Sign - Series Logo",
+      "sort_order": 169,
+      "thumbnail": "thumbs/thumb_lipovitand_23.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_24.jpg",
+      "brand": "LipovitanD",
+      "location": "Virtual Grass Sign - In-Goal Far Side",
+      "sort_order": 170,
+      "thumbnail": "thumbs/thumb_lipovitand_24.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_25.jpg",
+      "brand": "LipovitanD",
+      "location": "LED Grandstand - Japanese",
+      "sort_order": 171,
+      "thumbnail": "thumbs/thumb_lipovitand_25.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_26.jpg",
+      "brand": "LipovitanD",
+      "location": "LED Grandstand - Japanese",
+      "sort_order": 172,
+      "thumbnail": "thumbs/thumb_lipovitand_26.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_27.jpg",
+      "brand": "LipovitanD",
+      "location": "Banner",
+      "sort_order": 173,
+      "thumbnail": "thumbs/thumb_lipovitand_27.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lipovitand_28.jpg",
+      "brand": "LipovitanD",
+      "location": "Touchline post",
+      "sort_order": 174,
+      "thumbnail": "thumbs/thumb_lipovitand_28.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "powerade_0.jpg",
+      "brand": "Powerade",
+      "location": "Bottles",
+      "sort_order": 175,
+      "thumbnail": "thumbs/thumb_powerade_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "powerade_1.jpg",
+      "brand": "Powerade",
+      "location": "Changing Room Signage",
+      "sort_order": 176,
+      "thumbnail": "thumbs/thumb_powerade_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "powerade_2.jpg",
+      "brand": "Powerade",
+      "location": "Chilly Bins",
+      "sort_order": 177,
+      "thumbnail": "thumbs/thumb_powerade_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "powerade_3.jpg",
+      "brand": "Powerade",
+      "location": "Chilly Bins",
+      "sort_order": 178,
+      "thumbnail": "thumbs/thumb_powerade_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "powerade_4.jpg",
+      "brand": "Powerade",
+      "location": "Esky",
+      "sort_order": 179,
+      "thumbnail": "thumbs/thumb_powerade_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "powerade_5.jpg",
+      "brand": "Powerade",
+      "location": "Drinks Cannister",
+      "sort_order": 180,
+      "thumbnail": "thumbs/thumb_powerade_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "powerade_6.jpg",
+      "brand": "Powerade",
+      "location": "Hydration Bib",
+      "sort_order": 181,
+      "thumbnail": "thumbs/thumb_powerade_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "powerade_7.jpg",
+      "brand": "Powerade",
+      "location": "Media Conference Product Placement",
+      "sort_order": 182,
+      "thumbnail": "thumbs/thumb_powerade_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "steinlager_0.jpg",
+      "brand": "Steinlager",
+      "location": "LED Sign",
+      "sort_order": 183,
+      "thumbnail": "thumbs/thumb_steinlager_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "steinlager_1.jpg",
+      "brand": "Steinlager",
+      "location": "LED Sign - New Zealand's Finest",
+      "sort_order": 184,
+      "thumbnail": "thumbs/thumb_steinlager_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "steinlager_2.jpg",
+      "brand": "Steinlager",
+      "location": "LED Grandstand",
+      "sort_order": 185,
+      "thumbnail": "thumbs/thumb_steinlager_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "steinlager_3.jpg",
+      "brand": "Steinlager",
+      "location": "LED Grandstand - New Zealand's Finest",
+      "sort_order": 186,
+      "thumbnail": "thumbs/thumb_steinlager_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "steinlager_4.jpg",
+      "brand": "Steinlager",
+      "location": "Giant Screen",
+      "sort_order": 187,
+      "thumbnail": "thumbs/thumb_steinlager_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_0.jpg",
+      "brand": "Toyota",
+      "location": "Coaches Box",
+      "sort_order": 188,
+      "thumbnail": "thumbs/thumb_toyota_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_1.jpg",
+      "brand": "Toyota",
+      "location": "LED Grandstand",
+      "sort_order": 189,
+      "thumbnail": "thumbs/thumb_toyota_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_2.jpg",
+      "brand": "Toyota",
+      "location": "LED Grandstand - Let's Go Places",
+      "sort_order": 190,
+      "thumbnail": "thumbs/thumb_toyota_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_3.jpg",
+      "brand": "Toyota",
+      "location": "LED Grandstand - Let's Go Rugby",
+      "sort_order": 191,
+      "thumbnail": "thumbs/thumb_toyota_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_4.jpg",
+      "brand": "Toyota",
+      "location": "LED Sign",
+      "sort_order": 192,
+      "thumbnail": "thumbs/thumb_toyota_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_5.jpg",
+      "brand": "Toyota",
+      "location": "LED Sign - Let's Go Places",
+      "sort_order": 193,
+      "thumbnail": "thumbs/thumb_toyota_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_6.jpg",
+      "brand": "Toyota",
+      "location": "LED Sign - Let's Go Rugby",
+      "sort_order": 194,
+      "thumbnail": "thumbs/thumb_toyota_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_7.jpg",
+      "brand": "Toyota",
+      "location": "Media Backdrop",
+      "sort_order": 195,
+      "thumbnail": "thumbs/thumb_toyota_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_8.jpg",
+      "brand": "Toyota",
+      "location": "Player Tunnel",
+      "sort_order": 196,
+      "thumbnail": "thumbs/thumb_toyota_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_9.jpg",
+      "brand": "Toyota",
+      "location": "Player Tunnel",
+      "sort_order": 197,
+      "thumbnail": "thumbs/thumb_toyota_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_10.jpg",
+      "brand": "Toyota",
+      "location": "Player Tunnel",
+      "sort_order": 198,
+      "thumbnail": "thumbs/thumb_toyota_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_11.jpg",
+      "brand": "Toyota",
+      "location": "Static Board",
+      "sort_order": 199,
+      "thumbnail": "thumbs/thumb_toyota_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_12.jpg",
+      "brand": "Toyota",
+      "location": "Training Kit - Chest",
+      "sort_order": 200,
+      "thumbnail": "thumbs/thumb_toyota_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_13.jpg",
+      "brand": "Toyota",
+      "location": "Training Kit - Back",
+      "sort_order": 201,
+      "thumbnail": "thumbs/thumb_toyota_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_14.jpg",
+      "brand": "Toyota",
+      "location": "Virtual Grass Sign - In-Goal Far Side",
+      "sort_order": 202,
+      "thumbnail": "thumbs/thumb_toyota_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_15.jpg",
+      "brand": "Toyota",
+      "location": "Players Bench",
+      "sort_order": 203,
+      "thumbnail": "thumbs/thumb_toyota_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_16.jpg",
+      "brand": "Toyota",
+      "location": "Training Kit - Sleeve",
+      "sort_order": 204,
+      "thumbnail": "thumbs/thumb_toyota_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_17.jpg",
+      "brand": "Toyota",
+      "location": "TVGI - Try Replay",
+      "sort_order": 205,
+      "thumbnail": "thumbs/thumb_toyota_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_18.jpg",
+      "brand": "Toyota",
+      "location": "TVGI - Logo",
+      "sort_order": 206,
+      "thumbnail": "thumbs/thumb_toyota_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_19.jpg",
+      "brand": "Toyota",
+      "location": "Banner",
+      "sort_order": 207,
+      "thumbnail": "thumbs/thumb_toyota_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_20.jpg",
+      "brand": "Toyota",
+      "location": "TVGI - Grounded Grants",
+      "sort_order": 208,
+      "thumbnail": "thumbs/thumb_toyota_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toyota_21.jpg",
+      "brand": "Toyota",
+      "location": "Grandstand",
+      "sort_order": 209,
+      "thumbnail": "thumbs/thumb_toyota_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tudor_0.jpg",
+      "brand": "Tudor",
+      "location": "LED Grandstand",
+      "sort_order": 210,
+      "thumbnail": "thumbs/thumb_tudor_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tudor_1.jpg",
+      "brand": "Tudor",
+      "location": "LED Grandstand - Born to Dare",
+      "sort_order": 211,
+      "thumbnail": "thumbs/thumb_tudor_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tudor_2.jpg",
+      "brand": "Tudor",
+      "location": "LED Sign",
+      "sort_order": 212,
+      "thumbnail": "thumbs/thumb_tudor_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tudor_3.jpg",
+      "brand": "Tudor",
+      "location": "LED Sign",
+      "sort_order": 213,
+      "thumbnail": "thumbs/thumb_tudor_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tudor_4.jpg",
+      "brand": "Tudor",
+      "location": "LED Sign - Born to Dare",
+      "sort_order": 214,
+      "thumbnail": "thumbs/thumb_tudor_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tudor_5.jpg",
+      "brand": "Tudor",
+      "location": "Match Clock",
+      "sort_order": 215,
+      "thumbnail": "thumbs/thumb_tudor_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tudor_6.jpg",
+      "brand": "Tudor",
+      "location": "Match Clock",
+      "sort_order": 216,
+      "thumbnail": "thumbs/thumb_tudor_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tudor_7.jpg",
+      "brand": "Tudor",
+      "location": "Virtual Grass Sign - In-Goal Near Side",
+      "sort_order": 217,
+      "thumbnail": "thumbs/thumb_tudor_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tudor_8.jpg",
+      "brand": "Tudor",
+      "location": "LED Grandstand",
+      "sort_order": 218,
+      "thumbnail": "thumbs/thumb_tudor_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tudor_9.jpg",
+      "brand": "Tudor",
+      "location": "Giant Screen",
+      "sort_order": 219,
+      "thumbnail": "thumbs/thumb_tudor_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tudor_10.jpg",
+      "brand": "Tudor",
+      "location": "Giant Screen - Watch",
+      "sort_order": 220,
+      "thumbnail": "thumbs/thumb_tudor_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "yeti_0.jpg",
+      "brand": "Yeti",
+      "location": "LED Sign",
+      "sort_order": 221,
+      "thumbnail": "thumbs/thumb_yeti_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "yeti_1.jpg",
+      "brand": "Yeti",
+      "location": "LED Sign - Built for the Wild",
+      "sort_order": 222,
+      "thumbnail": "thumbs/thumb_yeti_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "yeti_2.jpg",
+      "brand": "Yeti",
+      "location": "LED Sign - Stickers",
+      "sort_order": 223,
+      "thumbnail": "thumbs/thumb_yeti_2.jpg"
+    }
+  ],
+  "annotation_images": [],
+  "created_at": "2026-12-09T08:50:56.855251",
+  "source_file_sha256": "d367d87eec676fe0fb1a100c08f94d2af9a73597e0ad5052b7b07ff901d20cbe"
+}
