@@ -1,0 +1,709 @@
+{
+  "id": "brief-20261210211859",
+  "client": "",
+  "event": "New Lions Brief",
+  "competition": null,
+  "sport": null,
+  "broadcaster": "Stan",
+  "date_start": "2026-08-02",
+  "date_end": null,
+  "notes": null,
+  "rules": "Static Board\n20261003_URC_Lions_vs_Ospreys_345 — 1365 — 10bet — Static Board\n20261003_URC_Lions_vs_Ospreys_345 — 1365 — Johnson Workwear — Stadium Seat Covers\n20261003_URC_Lions_vs_Ospreys_345 — 1365 — Everest Wealth — Stadium Seat Covers\nBig Screen\nLED Sightscreen/LED Sign\nDugout\nTVGI\nBoundary Rope\nBig Screen - Static Signage\nLED Sign\nLED Sightscreen\nDugout - Seats\nTVGI - Info\nDugout - LED",
+  "source_clips": [
+    "20260802_LionsvsBulls_Stan_0105",
+    "20261003_URC_Lions_vs_Ospreys_345"
+  ],
+  "brands": [
+    "ACDC Express",
+    "Burger King",
+    "Everest Wealth",
+    "Fidelity",
+    "Fidelity ADT",
+    "Fidelity SecureDrive",
+    "Isorade",
+    "Jonnson Workwear",
+    "SPAR",
+    "The Capital Hotels",
+    "10bet",
+    "Vox",
+    "Midas"
+  ],
+  "locations": [
+    "Player Jersey - Shoulder",
+    "LED Board",
+    "Player Shorts - Rear",
+    "Player Jersey - Front",
+    "Flag",
+    "TVGI",
+    "TVGI Name",
+    "Player Jersey - Rear",
+    "Player Shorts - Side",
+    "Player Shorts - Front",
+    "Sleeve Shirt",
+    "Seat Cover",
+    "Second Tier LED Board",
+    "Bolster",
+    "Static Board",
+    "Tunnel Banner",
+    "Stadium Seat Covers"
+  ],
+  "combinations": [
+    {
+      "brand": "ACDC Express",
+      "location": "Player Jersey - Shoulder",
+      "auto_closed": false
+    },
+    {
+      "brand": "ACDC Express",
+      "location": "LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Burger King",
+      "location": "Player Shorts - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Burger King",
+      "location": "LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Everest Wealth",
+      "location": "Player Jersey - Shoulder",
+      "auto_closed": false
+    },
+    {
+      "brand": "Everest Wealth",
+      "location": "LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Fidelity",
+      "location": "Player Jersey - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Fidelity",
+      "location": "Player Jersey - Shoulder",
+      "auto_closed": false
+    },
+    {
+      "brand": "Fidelity",
+      "location": "Flag",
+      "auto_closed": false
+    },
+    {
+      "brand": "Fidelity",
+      "location": "TVGI",
+      "auto_closed": false
+    },
+    {
+      "brand": "Fidelity ADT",
+      "location": "Flag",
+      "auto_closed": false
+    },
+    {
+      "brand": "Fidelity ADT",
+      "location": "Player Jersey - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Fidelity ADT",
+      "location": "TVGI Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "Fidelity ADT",
+      "location": "TVGI",
+      "auto_closed": false
+    },
+    {
+      "brand": "Fidelity SecureDrive",
+      "location": "Flag",
+      "auto_closed": false
+    },
+    {
+      "brand": "Fidelity SecureDrive",
+      "location": "LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Fidelity SecureDrive",
+      "location": "Player Jersey - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Isorade",
+      "location": "LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Isorade",
+      "location": "Player Shorts - Side",
+      "auto_closed": false
+    },
+    {
+      "brand": "Jonnson Workwear",
+      "location": "LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Jonnson Workwear",
+      "location": "Player Jersey - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "SPAR",
+      "location": "Player Shorts - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "SPAR",
+      "location": "LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "The Capital Hotels",
+      "location": "Sleeve Shirt",
+      "auto_closed": false
+    },
+    {
+      "brand": "The Capital Hotels",
+      "location": "LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "10bet",
+      "location": "Player Jersey - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "10bet",
+      "location": "LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "10bet",
+      "location": "Seat Cover",
+      "auto_closed": false
+    },
+    {
+      "brand": "10bet",
+      "location": "Second Tier LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "10bet",
+      "location": "Bolster",
+      "auto_closed": false
+    },
+    {
+      "brand": "10bet",
+      "location": "Static Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "10bet",
+      "location": "Tunnel Banner",
+      "auto_closed": false
+    },
+    {
+      "brand": "Vox",
+      "location": "Player Jersey - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Vox",
+      "location": "Bolster",
+      "auto_closed": false
+    },
+    {
+      "brand": "Vox",
+      "location": "LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Midas",
+      "location": "Bolster",
+      "auto_closed": false
+    },
+    {
+      "brand": "Midas",
+      "location": "LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Jonnson Workwear",
+      "location": "Bolster",
+      "auto_closed": false
+    },
+    {
+      "brand": "Jonnson Workwear",
+      "location": "Stadium Seat Covers",
+      "auto_closed": false
+    },
+    {
+      "brand": "Everest Wealth",
+      "location": "Stadium Seat Covers",
+      "auto_closed": false
+    },
+    {
+      "brand": "Fidelity SecureDrive",
+      "location": "Bolster",
+      "auto_closed": false
+    }
+  ],
+  "images": [
+    {
+      "type": "example",
+      "filename": "acdc_express_0.jpg",
+      "brand": "ACDC Express",
+      "location": "Player Jersey - Shoulder",
+      "sort_order": 0,
+      "thumbnail": "thumbs/thumb_acdc_express_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "acdc_express_1.jpg",
+      "brand": "ACDC Express",
+      "location": "Player Jersey - Shoulder",
+      "sort_order": 1,
+      "thumbnail": "thumbs/thumb_acdc_express_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "acdc_express_2.jpg",
+      "brand": "ACDC Express",
+      "location": "LED Board",
+      "sort_order": 2,
+      "thumbnail": "thumbs/thumb_acdc_express_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "acdc_express_3.jpg",
+      "brand": "ACDC Express",
+      "location": "LED Board",
+      "sort_order": 3,
+      "thumbnail": "thumbs/thumb_acdc_express_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "burger_king_0.jpg",
+      "brand": "Burger King",
+      "location": "Player Shorts - Rear",
+      "sort_order": 4,
+      "thumbnail": "thumbs/thumb_burger_king_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "burger_king_1.jpg",
+      "brand": "Burger King",
+      "location": "LED Board",
+      "sort_order": 5,
+      "thumbnail": "thumbs/thumb_burger_king_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "everest_wealth_0.jpg",
+      "brand": "Everest Wealth",
+      "location": "Player Jersey - Shoulder",
+      "sort_order": 6,
+      "thumbnail": "thumbs/thumb_everest_wealth_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "everest_wealth_1.jpg",
+      "brand": "Everest Wealth",
+      "location": "LED Board",
+      "sort_order": 7,
+      "thumbnail": "thumbs/thumb_everest_wealth_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "everest_wealth_2.jpg",
+      "brand": "Everest Wealth",
+      "location": "Stadium Seat Covers",
+      "sort_order": 8,
+      "thumbnail": "thumbs/thumb_everest_wealth_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "fidelity_0.jpg",
+      "brand": "Fidelity",
+      "location": "Player Jersey - Shoulder",
+      "sort_order": 9,
+      "thumbnail": "thumbs/thumb_fidelity_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "fidelity_1.jpg",
+      "brand": "Fidelity",
+      "location": "Player Jersey - Front",
+      "sort_order": 10,
+      "thumbnail": "thumbs/thumb_fidelity_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "fidelity_2.jpg",
+      "brand": "Fidelity",
+      "location": "Flag",
+      "sort_order": 11,
+      "thumbnail": "thumbs/thumb_fidelity_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "fidelity_3.jpg",
+      "brand": "Fidelity",
+      "location": "TVGI",
+      "sort_order": 12,
+      "thumbnail": "thumbs/thumb_fidelity_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "fidelity_adt_0.jpg",
+      "brand": "Fidelity ADT",
+      "location": "Player Jersey - Shoulder",
+      "sort_order": 13,
+      "thumbnail": "thumbs/thumb_fidelity_adt_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "fidelity_adt_1.jpg",
+      "brand": "Fidelity ADT",
+      "location": "Player Jersey - Front",
+      "sort_order": 14,
+      "thumbnail": "thumbs/thumb_fidelity_adt_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "fidelity_adt_2.jpg",
+      "brand": "Fidelity ADT",
+      "location": "Flag",
+      "sort_order": 15,
+      "thumbnail": "thumbs/thumb_fidelity_adt_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "fidelity_adt_3.jpg",
+      "brand": "Fidelity ADT",
+      "location": "TVGI Name",
+      "sort_order": 16,
+      "thumbnail": "thumbs/thumb_fidelity_adt_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "fidelity_adt_4.jpg",
+      "brand": "Fidelity ADT",
+      "location": "TVGI",
+      "sort_order": 17,
+      "thumbnail": "thumbs/thumb_fidelity_adt_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "fidelity_securedrive_0.jpg",
+      "brand": "Fidelity SecureDrive",
+      "location": "Flag",
+      "sort_order": 18,
+      "thumbnail": "thumbs/thumb_fidelity_securedrive_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "fidelity_securedrive_1.jpg",
+      "brand": "Fidelity SecureDrive",
+      "location": "LED Board",
+      "sort_order": 19,
+      "thumbnail": "thumbs/thumb_fidelity_securedrive_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "fidelity_securedrive_2.jpg",
+      "brand": "Fidelity SecureDrive",
+      "location": "Player Jersey - Rear",
+      "sort_order": 20,
+      "thumbnail": "thumbs/thumb_fidelity_securedrive_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "fidelity_securedrive_3.jpg",
+      "brand": "Fidelity SecureDrive",
+      "location": "Bolster",
+      "sort_order": 21,
+      "thumbnail": "thumbs/thumb_fidelity_securedrive_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "isorade_0.jpg",
+      "brand": "Isorade",
+      "location": "LED Board",
+      "sort_order": 22,
+      "thumbnail": "thumbs/thumb_isorade_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "isorade_1.jpg",
+      "brand": "Isorade",
+      "location": "Player Shorts - Side",
+      "sort_order": 23,
+      "thumbnail": "thumbs/thumb_isorade_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "jonnson_workwear_0.jpg",
+      "brand": "Jonnson Workwear",
+      "location": "LED Board",
+      "sort_order": 24,
+      "thumbnail": "thumbs/thumb_jonnson_workwear_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "jonnson_workwear_1.jpg",
+      "brand": "Jonnson Workwear",
+      "location": "Player Jersey - Rear",
+      "sort_order": 25,
+      "thumbnail": "thumbs/thumb_jonnson_workwear_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "jonnson_workwear_2.jpg",
+      "brand": "Jonnson Workwear",
+      "location": "Bolster",
+      "sort_order": 26,
+      "thumbnail": "thumbs/thumb_jonnson_workwear_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "jonnson_workwear_3.jpg",
+      "brand": "Jonnson Workwear",
+      "location": "Stadium Seat Covers",
+      "sort_order": 27,
+      "thumbnail": "thumbs/thumb_jonnson_workwear_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "spar_0.jpg",
+      "brand": "SPAR",
+      "location": "Player Shorts - Front",
+      "sort_order": 28,
+      "thumbnail": "thumbs/thumb_spar_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "spar_1.jpg",
+      "brand": "SPAR",
+      "location": "LED Board",
+      "sort_order": 29,
+      "thumbnail": "thumbs/thumb_spar_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "the_capital_hotels_0.jpg",
+      "brand": "The Capital Hotels",
+      "location": "Sleeve Shirt",
+      "sort_order": 30,
+      "thumbnail": "thumbs/thumb_the_capital_hotels_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "the_capital_hotels_1.jpg",
+      "brand": "The Capital Hotels",
+      "location": "Sleeve Shirt",
+      "sort_order": 31,
+      "thumbnail": "thumbs/thumb_the_capital_hotels_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "the_capital_hotels_2.jpg",
+      "brand": "The Capital Hotels",
+      "location": "LED Board",
+      "sort_order": 32,
+      "thumbnail": "thumbs/thumb_the_capital_hotels_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "10bet_0.jpg",
+      "brand": "10bet",
+      "location": "Player Jersey - Front",
+      "sort_order": 33,
+      "thumbnail": "thumbs/thumb_10bet_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "10bet_1.jpg",
+      "brand": "10bet",
+      "location": "LED Board",
+      "sort_order": 34,
+      "thumbnail": "thumbs/thumb_10bet_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "10bet_2.jpg",
+      "brand": "10bet",
+      "location": "Seat Cover",
+      "sort_order": 35,
+      "thumbnail": "thumbs/thumb_10bet_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "10bet_3.jpg",
+      "brand": "10bet",
+      "location": "Second Tier LED Board",
+      "sort_order": 36,
+      "thumbnail": "thumbs/thumb_10bet_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "10bet_4.jpg",
+      "brand": "10bet",
+      "location": "A Frame Signage",
+      "sort_order": 37,
+      "thumbnail": "thumbs/thumb_10bet_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "10bet_5.jpg",
+      "brand": "10bet",
+      "location": "Static Board",
+      "sort_order": 38,
+      "thumbnail": "thumbs/thumb_10bet_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "10bet_6.jpg",
+      "brand": "10bet",
+      "location": "Static Board",
+      "sort_order": 39,
+      "thumbnail": "thumbs/thumb_10bet_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "10bet_7.jpg",
+      "brand": "10bet",
+      "location": "Tunnel Banner",
+      "sort_order": 40,
+      "thumbnail": "thumbs/thumb_10bet_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "vox_0.jpg",
+      "brand": "Vox",
+      "location": "Player Jersey - Front",
+      "sort_order": 41,
+      "thumbnail": "thumbs/thumb_vox_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "vox_1.jpg",
+      "brand": "Vox",
+      "location": "Bolster",
+      "sort_order": 42,
+      "thumbnail": "thumbs/thumb_vox_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "vox_2.jpg",
+      "brand": "Vox",
+      "location": "LED Board",
+      "sort_order": 43,
+      "thumbnail": "thumbs/thumb_vox_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "midas_0.jpg",
+      "brand": "Midas",
+      "location": "Bolster",
+      "sort_order": 44,
+      "thumbnail": "thumbs/thumb_midas_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "midas_1.jpg",
+      "brand": "Midas",
+      "location": "LED Board",
+      "sort_order": 45,
+      "thumbnail": "thumbs/thumb_midas_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "midas_2.jpg",
+      "brand": "Midas",
+      "location": "LED Board",
+      "sort_order": 46,
+      "thumbnail": "thumbs/thumb_midas_2.jpg"
+    }
+  ],
+  "annotation_images": [
+    {
+      "type": "annotation",
+      "filename": "annotation_0.jpg",
+      "annotation_type": "exclude",
+      "sort_order": 0,
+      "thumbnail": "thumbs/thumb_annotation_0.jpg"
+    },
+    {
+      "type": "annotation",
+      "filename": "annotation_1.jpg",
+      "annotation_type": "exclude",
+      "sort_order": 1,
+      "thumbnail": "thumbs/thumb_annotation_1.jpg"
+    },
+    {
+      "type": "annotation",
+      "filename": "annotation_2.jpg",
+      "annotation_type": "exclude",
+      "sort_order": 2,
+      "thumbnail": "thumbs/thumb_annotation_2.jpg"
+    },
+    {
+      "type": "annotation",
+      "filename": "annotation_3.jpg",
+      "annotation_type": "exclude",
+      "sort_order": 3,
+      "thumbnail": "thumbs/thumb_annotation_3.jpg"
+    },
+    {
+      "type": "annotation",
+      "filename": "annotation_4.jpg",
+      "annotation_type": "include",
+      "sort_order": 4,
+      "thumbnail": "thumbs/thumb_annotation_4.jpg"
+    },
+    {
+      "type": "annotation",
+      "filename": "annotation_5.jpg",
+      "annotation_type": "exclude",
+      "sort_order": 5,
+      "thumbnail": "thumbs/thumb_annotation_5.jpg"
+    },
+    {
+      "type": "annotation",
+      "filename": "annotation_6.jpg",
+      "annotation_type": "variant",
+      "sort_order": 6,
+      "thumbnail": "thumbs/thumb_annotation_6.jpg"
+    },
+    {
+      "type": "annotation",
+      "filename": "annotation_7.jpg",
+      "annotation_type": "exclude",
+      "sort_order": 7,
+      "thumbnail": "thumbs/thumb_annotation_7.jpg"
+    },
+    {
+      "type": "annotation",
+      "filename": "annotation_8.jpg",
+      "annotation_type": "exclude",
+      "sort_order": 8,
+      "thumbnail": "thumbs/thumb_annotation_8.jpg"
+    },
+    {
+      "type": "annotation",
+      "filename": "annotation_9.jpg",
+      "annotation_type": "exclude",
+      "sort_order": 9,
+      "thumbnail": "thumbs/thumb_annotation_9.jpg"
+    }
+  ],
+  "created_at": "2026-12-10T21:19:13.978226",
+  "source_file_sha256": "7c856620cf405189a276fe5f12ef2098a5b2973da07950804450ca4659388fe7"
+}
