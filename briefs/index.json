@@ -1,5 +1,38 @@
 [
   {
+    "id": "brief-20261215093227",
+    "client": "",
+    "event": "TEAMS-Bradjones Racing",
+    "competition": null,
+    "sport": null,
+    "date_start": null,
+    "date_end": null,
+    "brand_count": 6,
+    "location_count": 10,
+    "combination_count": 25,
+    "brands": [
+      "Dare",
+      "ARC",
+      "Schaeffler",
+      "TRG",
+      "Toyota",
+      "Farmers Union"
+    ],
+    "locations": [
+      "Car Side - Car 14",
+      "Car Rear - Car 14",
+      "Windscreen - Car 14",
+      "Front Bumper - Car 14",
+      "Bonnet - Car 14",
+      "Car Nose- Car 14",
+      "Drivers Suit - Car 14",
+      "Team Apparel - Car 14",
+      "Roof - Car 14",
+      "Garage - Car 14"
+    ],
+    "created_at": "2026-12-15T09:32:32.376251"
+  },
+  {
     "id": "brief-20261215093036",
     "client": "",
     "event": "TEAMS-Blanchard Racing",
