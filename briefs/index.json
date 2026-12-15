@@ -1,5 +1,37 @@
 [
   {
+    "id": "brief-20261215094039",
+    "client": "TEAMS-Erebus Motorsport",
+    "event": "",
+    "competition": null,
+    "sport": null,
+    "date_start": null,
+    "date_end": null,
+    "brand_count": 2,
+    "location_count": 13,
+    "combination_count": 18,
+    "brands": [
+      "Total Energies",
+      "Quartz Engine Oil"
+    ],
+    "locations": [
+      "Driver Cap - Car 99",
+      "Driver Suit - Car 99",
+      "Garage - Car 99",
+      "Car Side - Car 99",
+      "Team Apparel - Car 99",
+      "Flag",
+      "Truck",
+      "In-car camera - Car 99",
+      "TVGI - Text - Car 99",
+      "Bonnet - Car 99",
+      "Front Bumper - Car 99",
+      "Front Bumper - Car 9",
+      "Car Rear - Car 9"
+    ],
+    "created_at": "2026-12-15T09:40:41.490043"
+  },
+  {
     "id": "brief-20261215093227",
     "client": "",
     "event": "TEAMS-Bradjones Racing",
