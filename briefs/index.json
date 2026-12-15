@@ -1483,39 +1483,6 @@
     "created_at": "2026-11-25T08:31:47.663649"
   },
   {
-    "id": "brief-20261125082337",
-    "client": "",
-    "event": "Supercars Teams Bradjones Racing",
-    "competition": null,
-    "sport": null,
-    "date_start": null,
-    "date_end": null,
-    "brand_count": 6,
-    "location_count": 10,
-    "combination_count": 25,
-    "brands": [
-      "Dare",
-      "ARC",
-      "Schaeffler",
-      "TRG",
-      "Toyota",
-      "Farmers Union"
-    ],
-    "locations": [
-      "Car Side - Car 14",
-      "Car Rear - Car 14",
-      "Windscreen - Car 14",
-      "Front Bumper - Car 14",
-      "Bonnet - Car 14",
-      "Car Nose- Car 14",
-      "Drivers Suit - Car 14",
-      "Team Apparel - Car 14",
-      "Roof - Car 14",
-      "Garage - Car 14"
-    ],
-    "created_at": "2026-11-25T08:23:44.056000"
-  },
-  {
     "id": "brief-20261125003308",
     "client": "",
     "event": "Sandown 500 – Track & Venue",
