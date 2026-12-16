@@ -1,0 +1,448 @@
+{
+  "id": "brief-20261216001351",
+  "client": "",
+  "event": "2026 AO APAC Wildcard Playoff",
+  "competition": null,
+  "sport": null,
+  "broadcaster": "Wildcard",
+  "date_start": "2025-11-28",
+  "date_end": null,
+  "notes": null,
+  "rules": "Tier 2 North/South\nTier 1 North/South\nGrandstand\nTier 1 North/South - Back\nTier 1 North/South - company name\nTier 1 North/South - product name\nAO - Player Entrance - Event Name\nAO - Player Entrance - Event Name - Mandarin\nAO - Player Entrance\nUpper Tier Signage",
+  "source_clips": [
+    "20251128_AO_Wildcard_Playoffs_Day01_0000",
+    "20251129_AO_Wildcard_Playoffs_Day02_0000",
+    "Total hours",
+    "Notes",
+    "The AO watermark logo that appears in the bottom right of the screen on all images does not need to be monitored",
+    "Mastercard - the ellipses and/or the mastercard text count as an exposure",
+    "Dunlop Player Bag / Player Apparel are not needed",
+    "Signage with a black background needs to include the N/S or E/W designation.",
+    "Signage with a blue background does not need N/S or E/W designation.",
+    "See the \"Annotations\" tab for more info on signage naming conventions."
+  ],
+  "brands": [
+    "Brands",
+    "ANZ",
+    "AO",
+    "Chengdu",
+    "Dunlop",
+    "Infosys",
+    "Kia",
+    "Luzhou Laojiao",
+    "Mastercard",
+    "Melbourne",
+    "Polo Ralph Lauren",
+    "Sichuan International Tennis Center"
+  ],
+  "locations": [
+    "Assets",
+    "Tier 1 North/South",
+    "Accreditation Pass",
+    "Ball",
+    "Ball Cooler",
+    "Ballkid Apparel",
+    "Digital Scoreboard",
+    "Drinks Fridge",
+    "Event Staff Apparel",
+    "Giant Screen",
+    "Grandstand",
+    "Grandstand - Event name",
+    "Grandstand - Event name - Mandarin",
+    "Linespeople Apparel",
+    "Mascot",
+    "Microphone",
+    "Outdoor Signage",
+    "Outside Signage - AO hits different",
+    "Player Bench",
+    "Player Entrance",
+    "Player Entrance - Event Name",
+    "Player Entrance - Event Name - Mandarin",
+    "Player Towel",
+    "Presenter Card",
+    "Tier 1 East/West",
+    "Tier 1 East/West - Event name",
+    "Tier 1 North/South - Back",
+    "Tier 1 North/South - Event name - Mandarin",
+    "Tier 2 North/South",
+    "Trophy Stand",
+    "TVGI #AusOpen",
+    "TVGI ausopen.com",
+    "TVGI Ball",
+    "TVGI Inflatable",
+    "TVGI Logo",
+    "Umpire Apparel",
+    "Umpire Chair",
+    "Upper Tier Signage",
+    "Upper Tier Signage - Event Name",
+    "Upper Tier Signage - Event Name - Mandarin",
+    "Court Decal",
+    "TVGI - Match Card",
+    "TVGI - Order of Play",
+    "TVGI Pre-Match Stats - Upcoming match",
+    "TVGI Set/Match Summary",
+    "Net",
+    "Tier 1 North/South - company name",
+    "Tier 1 North/South - product name",
+    "Player Bench - Mandarin"
+  ],
+  "combinations": [
+    {
+      "brand": "Brands",
+      "location": "Assets",
+      "auto_closed": false
+    },
+    {
+      "brand": "ANZ",
+      "location": "Tier 1 North/South",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Accreditation Pass",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Ball",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Ball Cooler",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Ballkid Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Digital Scoreboard",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Drinks Fridge",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Event Staff Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Giant Screen",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Grandstand",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Grandstand - Event name",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Grandstand - Event name - Mandarin",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Linespeople Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Mascot",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Microphone",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Outdoor Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Outside Signage - AO hits different",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Player Bench",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Player Entrance",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Player Entrance - Event Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Player Entrance - Event Name - Mandarin",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Player Towel",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Presenter Card",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Tier 1 East/West",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Tier 1 East/West - Event name",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Tier 1 North/South",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Tier 1 North/South - Back",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Tier 1 North/South - Event name - Mandarin",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Tier 2 North/South",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Trophy Stand",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "TVGI #AusOpen",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "TVGI ausopen.com",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "TVGI Ball",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "TVGI Inflatable",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "TVGI Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Umpire Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Umpire Chair",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Upper Tier Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Upper Tier Signage - Event Name",
+      "auto_closed": false
+    },
+    {
+      "brand": "AO",
+      "location": "Upper Tier Signage - Event Name - Mandarin",
+      "auto_closed": false
+    },
+    {
+      "brand": "Chengdu",
+      "location": "Court Decal",
+      "auto_closed": false
+    },
+    {
+      "brand": "Chengdu",
+      "location": "Tier 1 North/South",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dunlop",
+      "location": "Ball",
+      "auto_closed": false
+    },
+    {
+      "brand": "Infosys",
+      "location": "TVGI - Match Card",
+      "auto_closed": false
+    },
+    {
+      "brand": "Infosys",
+      "location": "TVGI - Order of Play",
+      "auto_closed": false
+    },
+    {
+      "brand": "Infosys",
+      "location": "TVGI Pre-Match Stats - Upcoming match",
+      "auto_closed": false
+    },
+    {
+      "brand": "Infosys",
+      "location": "TVGI Set/Match Summary",
+      "auto_closed": false
+    },
+    {
+      "brand": "Kia",
+      "location": "Net",
+      "auto_closed": false
+    },
+    {
+      "brand": "Kia",
+      "location": "Tier 1 North/South",
+      "auto_closed": false
+    },
+    {
+      "brand": "Luzhou Laojiao",
+      "location": "Tier 1 North/South - company name",
+      "auto_closed": false
+    },
+    {
+      "brand": "Luzhou Laojiao",
+      "location": "Tier 1 North/South - product name",
+      "auto_closed": false
+    },
+    {
+      "brand": "Mastercard",
+      "location": "Tier 1 North/South",
+      "auto_closed": false
+    },
+    {
+      "brand": "Melbourne",
+      "location": "Player Towel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Melbourne",
+      "location": "TVGI Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Polo Ralph Lauren",
+      "location": "Ballkid Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Polo Ralph Lauren",
+      "location": "Event Staff Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Polo Ralph Lauren",
+      "location": "Linespeople Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Polo Ralph Lauren",
+      "location": "Player Towel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Polo Ralph Lauren",
+      "location": "Umpire Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sichuan International Tennis Center",
+      "location": "Player Bench",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sichuan International Tennis Center",
+      "location": "Player Bench - Mandarin",
+      "auto_closed": false
+    }
+  ],
+  "images": [],
+  "annotation_images": [
+    {
+      "type": "annotation",
+      "filename": "annotation_0.jpg",
+      "annotation_type": "variant",
+      "sort_order": 0,
+      "thumbnail": "thumbs/thumb_annotation_0.jpg"
+    },
+    {
+      "type": "annotation",
+      "filename": "annotation_1.jpg",
+      "annotation_type": "variant",
+      "sort_order": 1,
+      "thumbnail": "thumbs/thumb_annotation_1.jpg"
+    },
+    {
+      "type": "annotation",
+      "filename": "annotation_2.jpg",
+      "annotation_type": "variant",
+      "sort_order": 2,
+      "thumbnail": "thumbs/thumb_annotation_2.jpg"
+    },
+    {
+      "type": "annotation",
+      "filename": "annotation_3.jpg",
+      "annotation_type": "exclude",
+      "sort_order": 3,
+      "thumbnail": "thumbs/thumb_annotation_3.jpg"
+    },
+    {
+      "type": "annotation",
+      "filename": "annotation_4.jpg",
+      "annotation_type": "variant",
+      "sort_order": 4,
+      "thumbnail": "thumbs/thumb_annotation_4.jpg"
+    },
+    {
+      "type": "annotation",
+      "filename": "annotation_5.jpg",
+      "annotation_type": "variant",
+      "sort_order": 5,
+      "thumbnail": "thumbs/thumb_annotation_5.jpg"
+    }
+  ],
+  "created_at": "2026-12-16T00:13:51.779420",
+  "source_file_sha256": "e4137a65e7abbc0cf6b30b345bca166e311501eaeb94f59e9703f93bc9992950"
+}
