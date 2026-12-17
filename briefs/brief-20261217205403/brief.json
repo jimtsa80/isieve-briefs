@@ -1,0 +1,986 @@
+{
+  "id": "brief-20261217205403",
+  "client": "",
+  "event": "NZC Test Brief",
+  "competition": null,
+  "sport": null,
+  "broadcaster": null,
+  "date_start": null,
+  "date_end": null,
+  "notes": null,
+  "rules": null,
+  "source_clips": [
+    "Azure Storage location",
+    "File format",
+    "Security token"
+  ],
+  "brands": [
+    "ANZ",
+    "Life Direct",
+    "Ford",
+    "Chemist Warehouse",
+    "ASAHI (BRB)",
+    "G.J Gardner",
+    "Dulux",
+    "Powerade",
+    "Tegel",
+    "Genesis",
+    "Castore",
+    "Sky",
+    "Hero Vida",
+    "KFC",
+    "NZTA"
+  ],
+  "locations": [
+    "Playing Kit - Shirt Front",
+    "Playing Kit - Arm",
+    "Training Kit - Shirt Front",
+    "Giant Screen",
+    "Virtual Grass Sign - End of Wicket",
+    "Boundary Rope",
+    "Media Backdrop",
+    "LED Sign",
+    "Virtual Grass Sign - Square of Wicket",
+    "TVGI - Logo",
+    "Giant Screen - Decision Pending",
+    "Back of Shirt",
+    "TVGI - Prediction",
+    "Stumps",
+    "LED Sightscreen",
+    "Stadium Signage",
+    "On-Field Activations",
+    "LED Sign - End of Wicket Signage",
+    "Training Kit - Cap",
+    "Media Backdrop - Player of the Match",
+    "Coin Toss Mat",
+    "Player Walkway",
+    "Hawk Eye",
+    "Cheque",
+    "Cap",
+    "Plinth",
+    "Trophy",
+    "Gazebo",
+    "Static Signage - Above Sightscreen",
+    "Static Signage - Pavilion",
+    "TVGI - Fast Bowling Challenge",
+    "Hoodie",
+    "Studio",
+    "TVGI - Giant Screen",
+    "TVGI - Hawk Eye",
+    "TVGI - Tour Schedule",
+    "TVGI - Hawk Eye Stumps",
+    "TVGI - Scorecard"
+  ],
+  "combinations": [
+    {
+      "brand": "ANZ",
+      "location": "Playing Kit - Shirt Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "ANZ",
+      "location": "Playing Kit - Arm",
+      "auto_closed": false
+    },
+    {
+      "brand": "ANZ",
+      "location": "Training Kit - Shirt Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "ANZ",
+      "location": "Giant Screen",
+      "auto_closed": false
+    },
+    {
+      "brand": "ANZ",
+      "location": "Virtual Grass Sign - End of Wicket",
+      "auto_closed": false
+    },
+    {
+      "brand": "ANZ",
+      "location": "Boundary Rope",
+      "auto_closed": false
+    },
+    {
+      "brand": "ANZ",
+      "location": "Media Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "Life Direct",
+      "location": "Playing Kit - Shirt Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Life Direct",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Life Direct",
+      "location": "Virtual Grass Sign - Square of Wicket",
+      "auto_closed": false
+    },
+    {
+      "brand": "Ford",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Ford",
+      "location": "Virtual Grass Sign - Square of Wicket",
+      "auto_closed": false
+    },
+    {
+      "brand": "Ford",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Chemist Warehouse",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Chemist Warehouse",
+      "location": "Virtual Grass Sign - Square of Wicket",
+      "auto_closed": false
+    },
+    {
+      "brand": "ASAHI (BRB)",
+      "location": "Virtual Grass Sign - Square of Wicket",
+      "auto_closed": false
+    },
+    {
+      "brand": "G.J Gardner",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "G.J Gardner",
+      "location": "Giant Screen - Decision Pending",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dulux",
+      "location": "Virtual Grass Sign - End of Wicket",
+      "auto_closed": false
+    },
+    {
+      "brand": "Powerade",
+      "location": "Giant Screen",
+      "auto_closed": false
+    },
+    {
+      "brand": "Tegel",
+      "location": "Giant Screen",
+      "auto_closed": false
+    },
+    {
+      "brand": "Tegel",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Tegel",
+      "location": "Virtual Grass Sign - End of Wicket",
+      "auto_closed": false
+    },
+    {
+      "brand": "Genesis",
+      "location": "Back of Shirt",
+      "auto_closed": false
+    },
+    {
+      "brand": "Genesis",
+      "location": "Virtual Grass Sign - Square of Wicket",
+      "auto_closed": false
+    },
+    {
+      "brand": "Genesis",
+      "location": "TVGI - Prediction",
+      "auto_closed": false
+    },
+    {
+      "brand": "Castore",
+      "location": "Playing Kit - Arm",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sky",
+      "location": "Media Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hero Vida",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hero Vida",
+      "location": "Stumps",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hero Vida",
+      "location": "Media Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "ANZ",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "ANZ",
+      "location": "LED Sightscreen",
+      "auto_closed": false
+    },
+    {
+      "brand": "ANZ",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "KFC",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Powerade",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Powerade",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Tegel",
+      "location": "On-Field Activations",
+      "auto_closed": false
+    },
+    {
+      "brand": "Genesis",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Castore",
+      "location": "Training Kit - Shirt Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hero Vida",
+      "location": "LED Sign - End of Wicket Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hero Vida",
+      "location": "LED Sightscreen",
+      "auto_closed": false
+    },
+    {
+      "brand": "ANZ",
+      "location": "Training Kit - Cap",
+      "auto_closed": false
+    },
+    {
+      "brand": "ANZ",
+      "location": "LED Sign - End of Wicket Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "ANZ",
+      "location": "Media Backdrop - Player of the Match",
+      "auto_closed": false
+    },
+    {
+      "brand": "ANZ",
+      "location": "Coin Toss Mat",
+      "auto_closed": false
+    },
+    {
+      "brand": "ANZ",
+      "location": "Player Walkway",
+      "auto_closed": false
+    },
+    {
+      "brand": "Ford",
+      "location": "Giant Screen",
+      "auto_closed": false
+    },
+    {
+      "brand": "Ford",
+      "location": "Player Walkway",
+      "auto_closed": false
+    },
+    {
+      "brand": "KFC",
+      "location": "Giant Screen",
+      "auto_closed": false
+    },
+    {
+      "brand": "Chemist Warehouse",
+      "location": "Giant Screen",
+      "auto_closed": false
+    },
+    {
+      "brand": "Chemist Warehouse",
+      "location": "Hawk Eye",
+      "auto_closed": false
+    },
+    {
+      "brand": "ASAHI (BRB)",
+      "location": "Giant Screen",
+      "auto_closed": false
+    },
+    {
+      "brand": "ASAHI (BRB)",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "ASAHI (BRB)",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "G.J Gardner",
+      "location": "Giant Screen",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dulux",
+      "location": "Giant Screen",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dulux",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Powerade",
+      "location": "TVGI - Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "Tegel",
+      "location": "Cheque",
+      "auto_closed": false
+    },
+    {
+      "brand": "Tegel",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Genesis",
+      "location": "Giant Screen",
+      "auto_closed": false
+    },
+    {
+      "brand": "Castore",
+      "location": "Cap",
+      "auto_closed": false
+    },
+    {
+      "brand": "Castore",
+      "location": "Giant Screen",
+      "auto_closed": false
+    },
+    {
+      "brand": "Castore",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sky",
+      "location": "Giant Screen",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sky",
+      "location": "LED Sign",
+      "auto_closed": false
+    },
+    {
+      "brand": "NZTA",
+      "location": "Giant Screen",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hero Vida",
+      "location": "Virtual Grass Sign - End of Wicket",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hero Vida",
+      "location": "Plinth",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hero Vida",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "ANZ",
+      "location": "Gazebo",
+      "auto_closed": false
+    },
+    {
+      "brand": "ANZ",
+      "location": "Virtual Grass Sign - Square of Wicket",
+      "auto_closed": false
+    },
+    {
+      "brand": "Life Direct",
+      "location": "Static Signage - Above Sightscreen",
+      "auto_closed": false
+    },
+    {
+      "brand": "Life Direct",
+      "location": "Static Signage - Pavilion",
+      "auto_closed": false
+    },
+    {
+      "brand": "Ford",
+      "location": "TVGI - Fast Bowling Challenge",
+      "auto_closed": false
+    },
+    {
+      "brand": "Genesis",
+      "location": "LED Sightscreen",
+      "auto_closed": false
+    },
+    {
+      "brand": "Castore",
+      "location": "Hoodie",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sky",
+      "location": "Studio",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sky",
+      "location": "TVGI - Giant Screen",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sky",
+      "location": "TVGI - Hawk Eye",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sky",
+      "location": "TVGI - Tour Schedule",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hero Vida",
+      "location": "Studio",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hero Vida",
+      "location": "TVGI - Hawk Eye Stumps",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hero Vida",
+      "location": "TVGI - Scorecard",
+      "auto_closed": false
+    }
+  ],
+  "images": [
+    {
+      "type": "example",
+      "filename": "anz_0.jpg",
+      "brand": "ANZ",
+      "location": "Playing Kit - Shirt Front",
+      "sort_order": 0,
+      "thumbnail": "thumbs/thumb_anz_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "anz_1.jpg",
+      "brand": "ANZ",
+      "location": "Playing Kit - Arm",
+      "sort_order": 1,
+      "thumbnail": "thumbs/thumb_anz_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "anz_2.jpg",
+      "brand": "ANZ",
+      "location": "Training Kit - Shirt Front",
+      "sort_order": 2,
+      "thumbnail": "thumbs/thumb_anz_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "anz_3.jpg",
+      "brand": "ANZ",
+      "location": "Giant Screen",
+      "sort_order": 3,
+      "thumbnail": "thumbs/thumb_anz_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "anz_4.jpg",
+      "brand": "ANZ",
+      "location": "Virtual Grass Sign - End of Wicket",
+      "sort_order": 4,
+      "thumbnail": "thumbs/thumb_anz_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "anz_5.jpg",
+      "brand": "ANZ",
+      "location": "Boundary Rope",
+      "sort_order": 5,
+      "thumbnail": "thumbs/thumb_anz_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "anz_6.jpg",
+      "brand": "ANZ",
+      "location": "Media Backdrop",
+      "sort_order": 6,
+      "thumbnail": "thumbs/thumb_anz_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "anz_7.jpg",
+      "brand": "ANZ",
+      "location": "LED Sign",
+      "sort_order": 7,
+      "thumbnail": "thumbs/thumb_anz_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "anz_8.jpg",
+      "brand": "ANZ",
+      "location": "LED Sightscreen",
+      "sort_order": 8,
+      "thumbnail": "thumbs/thumb_anz_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "anz_9.jpg",
+      "brand": "ANZ",
+      "location": "Stadium Signage",
+      "sort_order": 9,
+      "thumbnail": "thumbs/thumb_anz_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "anz_10.jpg",
+      "brand": "ANZ",
+      "location": "Training Kit - Cap",
+      "sort_order": 10,
+      "thumbnail": "thumbs/thumb_anz_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "anz_11.jpg",
+      "brand": "ANZ",
+      "location": "LED Sign - End of Wicket Signage",
+      "sort_order": 11,
+      "thumbnail": "thumbs/thumb_anz_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "anz_12.jpg",
+      "brand": "ANZ",
+      "location": "Media Backdrop - Player of the Match",
+      "sort_order": 12,
+      "thumbnail": "thumbs/thumb_anz_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "anz_13.jpg",
+      "brand": "ANZ",
+      "location": "Coin Toss Mat",
+      "sort_order": 13,
+      "thumbnail": "thumbs/thumb_anz_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "life_direct_0.jpg",
+      "brand": "Life Direct",
+      "location": "Playing Kit - Shirt Front",
+      "sort_order": 14,
+      "thumbnail": "thumbs/thumb_life_direct_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "life_direct_1.jpg",
+      "brand": "Life Direct",
+      "location": "LED Sign",
+      "sort_order": 15,
+      "thumbnail": "thumbs/thumb_life_direct_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "life_direct_2.jpg",
+      "brand": "Life Direct",
+      "location": "Virtual Grass Sign - Square of Wicket",
+      "sort_order": 16,
+      "thumbnail": "thumbs/thumb_life_direct_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "life_direct_3.jpg",
+      "brand": "Life Direct",
+      "location": "Static Signage - Above Sightscreen",
+      "sort_order": 17,
+      "thumbnail": "thumbs/thumb_life_direct_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "life_direct_4.jpg",
+      "brand": "Life Direct",
+      "location": "Static Signage - Pavilion",
+      "sort_order": 18,
+      "thumbnail": "thumbs/thumb_life_direct_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "ford_0.jpg",
+      "brand": "Ford",
+      "location": "LED Sign",
+      "sort_order": 19,
+      "thumbnail": "thumbs/thumb_ford_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "ford_1.jpg",
+      "brand": "Ford",
+      "location": "Virtual Grass Sign - Square of Wicket",
+      "sort_order": 20,
+      "thumbnail": "thumbs/thumb_ford_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "ford_2.jpg",
+      "brand": "Ford",
+      "location": "TVGI - Logo",
+      "sort_order": 21,
+      "thumbnail": "thumbs/thumb_ford_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "ford_3.jpg",
+      "brand": "Ford",
+      "location": "Giant Screen",
+      "sort_order": 22,
+      "thumbnail": "thumbs/thumb_ford_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "chemist_warehouse_0.jpg",
+      "brand": "Chemist Warehouse",
+      "location": "LED Sign",
+      "sort_order": 23,
+      "thumbnail": "thumbs/thumb_chemist_warehouse_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "chemist_warehouse_1.jpg",
+      "brand": "Chemist Warehouse",
+      "location": "Virtual Grass Sign - Square of Wicket",
+      "sort_order": 24,
+      "thumbnail": "thumbs/thumb_chemist_warehouse_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_brb_0.jpg",
+      "brand": "ASAHI (BRB)",
+      "location": "Virtual Grass Sign - Square of Wicket",
+      "sort_order": 25,
+      "thumbnail": "thumbs/thumb_asahi_brb_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_brb_1.jpg",
+      "brand": "ASAHI (BRB)",
+      "location": "Giant Screen",
+      "sort_order": 26,
+      "thumbnail": "thumbs/thumb_asahi_brb_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "asahi_brb_2.jpg",
+      "brand": "ASAHI (BRB)",
+      "location": "LED Sign",
+      "sort_order": 27,
+      "thumbnail": "thumbs/thumb_asahi_brb_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_j_gardner_0.jpg",
+      "brand": "G.J Gardner",
+      "location": "LED Sign",
+      "sort_order": 28,
+      "thumbnail": "thumbs/thumb_g_j_gardner_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_j_gardner_1.jpg",
+      "brand": "G.J Gardner",
+      "location": "Giant Screen - Decision Pending",
+      "sort_order": 29,
+      "thumbnail": "thumbs/thumb_g_j_gardner_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "g_j_gardner_2.jpg",
+      "brand": "G.J Gardner",
+      "location": "Giant Screen",
+      "sort_order": 30,
+      "thumbnail": "thumbs/thumb_g_j_gardner_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dulux_0.jpg",
+      "brand": "Dulux",
+      "location": "Virtual Grass Sign - End of Wicket",
+      "sort_order": 31,
+      "thumbnail": "thumbs/thumb_dulux_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "powerade_0.jpg",
+      "brand": "Powerade",
+      "location": "Giant Screen",
+      "sort_order": 32,
+      "thumbnail": "thumbs/thumb_powerade_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "powerade_1.jpg",
+      "brand": "Powerade",
+      "location": "LED Sign",
+      "sort_order": 33,
+      "thumbnail": "thumbs/thumb_powerade_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "powerade_2.jpg",
+      "brand": "Powerade",
+      "location": "Stadium Signage",
+      "sort_order": 34,
+      "thumbnail": "thumbs/thumb_powerade_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tegel_0.jpg",
+      "brand": "Tegel",
+      "location": "Giant Screen",
+      "sort_order": 35,
+      "thumbnail": "thumbs/thumb_tegel_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tegel_1.jpg",
+      "brand": "Tegel",
+      "location": "LED Sign",
+      "sort_order": 36,
+      "thumbnail": "thumbs/thumb_tegel_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "tegel_2.jpg",
+      "brand": "Tegel",
+      "location": "Virtual Grass Sign - End of Wicket",
+      "sort_order": 37,
+      "thumbnail": "thumbs/thumb_tegel_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "genesis_0.jpg",
+      "brand": "Genesis",
+      "location": "Back of Shirt",
+      "sort_order": 38,
+      "thumbnail": "thumbs/thumb_genesis_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "genesis_1.jpg",
+      "brand": "Genesis",
+      "location": "Virtual Grass Sign - Square of Wicket",
+      "sort_order": 39,
+      "thumbnail": "thumbs/thumb_genesis_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "genesis_2.jpg",
+      "brand": "Genesis",
+      "location": "TVGI - Prediction",
+      "sort_order": 40,
+      "thumbnail": "thumbs/thumb_genesis_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "genesis_3.jpg",
+      "brand": "Genesis",
+      "location": "LED Sign",
+      "sort_order": 41,
+      "thumbnail": "thumbs/thumb_genesis_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "genesis_4.jpg",
+      "brand": "Genesis",
+      "location": "LED Sign",
+      "sort_order": 42,
+      "thumbnail": "thumbs/thumb_genesis_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "castore_0.jpg",
+      "brand": "Castore",
+      "location": "Playing Kit - Arm",
+      "sort_order": 43,
+      "thumbnail": "thumbs/thumb_castore_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "castore_1.jpg",
+      "brand": "Castore",
+      "location": "Training Kit - Shirt Front",
+      "sort_order": 44,
+      "thumbnail": "thumbs/thumb_castore_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "castore_2.jpg",
+      "brand": "Castore",
+      "location": "Cap",
+      "sort_order": 45,
+      "thumbnail": "thumbs/thumb_castore_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sky_0.jpg",
+      "brand": "Sky",
+      "location": "Media Backdrop",
+      "sort_order": 46,
+      "thumbnail": "thumbs/thumb_sky_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hero_vida_0.jpg",
+      "brand": "Hero Vida",
+      "location": "LED Sign",
+      "sort_order": 47,
+      "thumbnail": "thumbs/thumb_hero_vida_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hero_vida_1.jpg",
+      "brand": "Hero Vida",
+      "location": "Stumps",
+      "sort_order": 48,
+      "thumbnail": "thumbs/thumb_hero_vida_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hero_vida_2.jpg",
+      "brand": "Hero Vida",
+      "location": "Media Backdrop",
+      "sort_order": 49,
+      "thumbnail": "thumbs/thumb_hero_vida_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hero_vida_3.jpg",
+      "brand": "Hero Vida",
+      "location": "LED Sign - End of Wicket Signage",
+      "sort_order": 50,
+      "thumbnail": "thumbs/thumb_hero_vida_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hero_vida_4.jpg",
+      "brand": "Hero Vida",
+      "location": "LED Sightscreen",
+      "sort_order": 51,
+      "thumbnail": "thumbs/thumb_hero_vida_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hero_vida_5.jpg",
+      "brand": "Hero Vida",
+      "location": "Virtual Grass Sign - End of Wicket",
+      "sort_order": 52,
+      "thumbnail": "thumbs/thumb_hero_vida_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hero_vida_6.jpg",
+      "brand": "Hero Vida",
+      "location": "Plinth",
+      "sort_order": 53,
+      "thumbnail": "thumbs/thumb_hero_vida_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hero_vida_7.jpg",
+      "brand": "Hero Vida",
+      "location": "Trophy",
+      "sort_order": 54,
+      "thumbnail": "thumbs/thumb_hero_vida_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hero_vida_8.jpg",
+      "brand": "Hero Vida",
+      "location": "Studio",
+      "sort_order": 55,
+      "thumbnail": "thumbs/thumb_hero_vida_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hero_vida_9.jpg",
+      "brand": "Hero Vida",
+      "location": "TVGI - Hawk Eye Stumps",
+      "sort_order": 56,
+      "thumbnail": "thumbs/thumb_hero_vida_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hero_vida_10.jpg",
+      "brand": "Hero Vida",
+      "location": "TVGI - Scorecard",
+      "sort_order": 57,
+      "thumbnail": "thumbs/thumb_hero_vida_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hero_vida_11.jpg",
+      "brand": "Hero Vida",
+      "location": "TVGI - Scorecard",
+      "sort_order": 58,
+      "thumbnail": "thumbs/thumb_hero_vida_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "kfc_0.jpg",
+      "brand": "KFC",
+      "location": "LED Sign",
+      "sort_order": 59,
+      "thumbnail": "thumbs/thumb_kfc_0.jpg"
+    }
+  ],
+  "annotation_images": [],
+  "created_at": "2026-12-17T20:54:10.413357",
+  "source_file_sha256": "568b85dec30f33eff25fa48916f1873acf7afaeb6c6f23abffc7651f0295e5a9"
+}
