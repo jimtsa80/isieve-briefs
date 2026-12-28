@@ -1,0 +1,531 @@
+{
+  "id": "brief-20261228202101",
+  "client": "",
+  "event": "URC Munster",
+  "competition": null,
+  "sport": null,
+  "broadcaster": "Munster",
+  "date_start": "2026-10-03",
+  "date_end": null,
+  "notes": null,
+  "rules": null,
+  "source_clips": [
+    "20261003_URC_Munster_vs_Bulls_349_v2/"
+  ],
+  "brands": [
+    "DHL",
+    "Bank Of Ireland",
+    "Adidas",
+    "Laya Healthcare",
+    "Pinergy",
+    "Shannon airport",
+    "EI ELECTRONICS",
+    "Spar",
+    "Woodford Car Hire",
+    "Durban Tourism",
+    "AGL",
+    "AWMM"
+  ],
+  "locations": [
+    "Player Shirt - Rear",
+    "Interview Backdrop",
+    "Training Apparel",
+    "Player Shirt - Front",
+    "Player Shorts - Rear",
+    "Player Shirt - Shoulder",
+    "Pitchside LED",
+    "Stadium Signage",
+    "Pitchside Static Signage",
+    "Second Tier LED Board",
+    "Player Shirt - Side",
+    "Podium Re-Wrap"
+  ],
+  "combinations": [
+    {
+      "brand": "DHL",
+      "location": "Player Shirt - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Interview Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bank Of Ireland",
+      "location": "Training Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bank Of Ireland",
+      "location": "Player Shirt - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Player Shirt - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Laya Healthcare",
+      "location": "Player Shorts - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Pinergy",
+      "location": "Player Shirt - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Shannon airport",
+      "location": "Player Shorts - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "EI ELECTRONICS",
+      "location": "Player Shirt - Shoulder",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bank Of Ireland",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Laya Healthcare",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Pinergy",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Shannon airport",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "EI ELECTRONICS",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Shannon airport",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Adidas",
+      "location": "Training Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Laya Healthcare",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bank Of Ireland",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "EI ELECTRONICS",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "DHL",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Spar",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false,
+      "notes": "N/A"
+    },
+    {
+      "brand": "Woodford Car Hire",
+      "location": "Second Tier LED Board",
+      "auto_closed": false,
+      "notes": "Don't think this exists"
+    },
+    {
+      "brand": "Durban Tourism",
+      "location": "Player Shirt - Side",
+      "auto_closed": false,
+      "notes": "Don't think this exists/ sam as finish arch"
+    },
+    {
+      "brand": "AGL",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false,
+      "notes": "KM instead"
+    },
+    {
+      "brand": "AWMM",
+      "location": "Podium Re-Wrap",
+      "auto_closed": false,
+      "notes": "Don't think this exists"
+    }
+  ],
+  "images": [
+    {
+      "type": "example",
+      "filename": "dhl_0.jpg",
+      "brand": "DHL",
+      "location": "Player Shirt - Rear",
+      "sort_order": 0,
+      "thumbnail": "thumbs/thumb_dhl_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_1.jpg",
+      "brand": "DHL",
+      "location": "Player Shirt - Rear",
+      "sort_order": 1,
+      "thumbnail": "thumbs/thumb_dhl_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_2.jpg",
+      "brand": "DHL",
+      "location": "Interview Backdrop",
+      "sort_order": 2,
+      "thumbnail": "thumbs/thumb_dhl_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_3.jpg",
+      "brand": "DHL",
+      "location": "Pitchside LED",
+      "sort_order": 3,
+      "thumbnail": "thumbs/thumb_dhl_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_4.jpg",
+      "brand": "DHL",
+      "location": "Pitchside LED",
+      "sort_order": 4,
+      "thumbnail": "thumbs/thumb_dhl_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_5.jpg",
+      "brand": "DHL",
+      "location": "Pitchside Static Signage",
+      "sort_order": 5,
+      "thumbnail": "thumbs/thumb_dhl_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_6.jpg",
+      "brand": "DHL",
+      "location": "Stadium Signage",
+      "sort_order": 6,
+      "thumbnail": "thumbs/thumb_dhl_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_7.jpg",
+      "brand": "DHL",
+      "location": "Pitchside LED",
+      "sort_order": 7,
+      "thumbnail": "thumbs/thumb_dhl_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dhl_8.jpg",
+      "brand": "DHL",
+      "location": "Pitchside LED",
+      "sort_order": 8,
+      "thumbnail": "thumbs/thumb_dhl_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_0.jpg",
+      "brand": "Bank Of Ireland",
+      "location": "Training Apparel",
+      "sort_order": 9,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_1.jpg",
+      "brand": "Bank Of Ireland",
+      "location": "Training Apparel",
+      "sort_order": 10,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_2.jpg",
+      "brand": "Bank Of Ireland",
+      "location": "Player Shirt - Front",
+      "sort_order": 11,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_3.jpg",
+      "brand": "Bank Of Ireland",
+      "location": "Player Shirt - Front",
+      "sort_order": 12,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_4.jpg",
+      "brand": "Bank Of Ireland",
+      "location": "Stadium Signage",
+      "sort_order": 13,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_5.jpg",
+      "brand": "Bank Of Ireland",
+      "location": "Pitchside Static Signage",
+      "sort_order": 14,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_6.jpg",
+      "brand": "Bank Of Ireland",
+      "location": "Stadium Signage",
+      "sort_order": 15,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_0.jpg",
+      "brand": "Adidas",
+      "location": "Player Shirt - Front",
+      "sort_order": 16,
+      "thumbnail": "thumbs/thumb_adidas_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_1.jpg",
+      "brand": "Adidas",
+      "location": "Player Shirt - Front",
+      "sort_order": 17,
+      "thumbnail": "thumbs/thumb_adidas_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_2.jpg",
+      "brand": "Adidas",
+      "location": "Stadium Signage",
+      "sort_order": 18,
+      "thumbnail": "thumbs/thumb_adidas_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_3.jpg",
+      "brand": "Adidas",
+      "location": "Training Apparel",
+      "sort_order": 19,
+      "thumbnail": "thumbs/thumb_adidas_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_4.jpg",
+      "brand": "Adidas",
+      "location": "Player Shorts - Front",
+      "sort_order": 20,
+      "thumbnail": "thumbs/thumb_adidas_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "adidas_5.jpg",
+      "brand": "Adidas",
+      "location": "Player Socks",
+      "sort_order": 21,
+      "thumbnail": "thumbs/thumb_adidas_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "laya_healthcare_0.jpg",
+      "brand": "Laya Healthcare",
+      "location": "Player Shorts - Rear",
+      "sort_order": 22,
+      "thumbnail": "thumbs/thumb_laya_healthcare_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "laya_healthcare_1.jpg",
+      "brand": "Laya Healthcare",
+      "location": "Player Shorts - Rear",
+      "sort_order": 23,
+      "thumbnail": "thumbs/thumb_laya_healthcare_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "laya_healthcare_2.jpg",
+      "brand": "Laya Healthcare",
+      "location": "Stadium Signage",
+      "sort_order": 24,
+      "thumbnail": "thumbs/thumb_laya_healthcare_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "laya_healthcare_3.jpg",
+      "brand": "Laya Healthcare",
+      "location": "Stadium Signage",
+      "sort_order": 25,
+      "thumbnail": "thumbs/thumb_laya_healthcare_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "laya_healthcare_4.jpg",
+      "brand": "Laya Healthcare",
+      "location": "Pitchside Static Signage",
+      "sort_order": 26,
+      "thumbnail": "thumbs/thumb_laya_healthcare_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "laya_healthcare_5.jpg",
+      "brand": "Laya Healthcare",
+      "location": "Stadium Signage",
+      "sort_order": 27,
+      "thumbnail": "thumbs/thumb_laya_healthcare_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "pinergy_0.jpg",
+      "brand": "Pinergy",
+      "location": "Player Shirt - Rear",
+      "sort_order": 28,
+      "thumbnail": "thumbs/thumb_pinergy_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "pinergy_1.jpg",
+      "brand": "Pinergy",
+      "location": "Player Shirt - Rear",
+      "sort_order": 29,
+      "thumbnail": "thumbs/thumb_pinergy_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "pinergy_2.jpg",
+      "brand": "Pinergy",
+      "location": "Stadium Signage",
+      "sort_order": 30,
+      "thumbnail": "thumbs/thumb_pinergy_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "pinergy_3.jpg",
+      "brand": "Pinergy",
+      "location": "Stadium Signage",
+      "sort_order": 31,
+      "thumbnail": "thumbs/thumb_pinergy_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "pinergy_4.jpg",
+      "brand": "Pinergy",
+      "location": "Stadium Signage",
+      "sort_order": 32,
+      "thumbnail": "thumbs/thumb_pinergy_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "pinergy_5.jpg",
+      "brand": "Pinergy",
+      "location": "Stadium Signage",
+      "sort_order": 33,
+      "thumbnail": "thumbs/thumb_pinergy_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "shannon_airport_0.jpg",
+      "brand": "Shannon airport",
+      "location": "Player Shorts - Rear",
+      "sort_order": 34,
+      "thumbnail": "thumbs/thumb_shannon_airport_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "shannon_airport_1.jpg",
+      "brand": "Shannon airport",
+      "location": "Player Shorts - Rear",
+      "sort_order": 35,
+      "thumbnail": "thumbs/thumb_shannon_airport_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "shannon_airport_2.jpg",
+      "brand": "Shannon airport",
+      "location": "Pitchside LED",
+      "sort_order": 36,
+      "thumbnail": "thumbs/thumb_shannon_airport_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "shannon_airport_3.jpg",
+      "brand": "Shannon airport",
+      "location": "Stadium Signage",
+      "sort_order": 37,
+      "thumbnail": "thumbs/thumb_shannon_airport_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "ei_electronics_0.jpg",
+      "brand": "EI ELECTRONICS",
+      "location": "Player Shirt - Shoulder",
+      "sort_order": 38,
+      "thumbnail": "thumbs/thumb_ei_electronics_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "ei_electronics_1.jpg",
+      "brand": "EI ELECTRONICS",
+      "location": "Player Shirt - Shoulder",
+      "sort_order": 39,
+      "thumbnail": "thumbs/thumb_ei_electronics_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "ei_electronics_2.jpg",
+      "brand": "EI ELECTRONICS",
+      "location": "Pitchside Static Signage",
+      "sort_order": 40,
+      "thumbnail": "thumbs/thumb_ei_electronics_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "ei_electronics_3.jpg",
+      "brand": "EI ELECTRONICS",
+      "location": "Stadium Signage",
+      "sort_order": 41,
+      "thumbnail": "thumbs/thumb_ei_electronics_3.jpg"
+    }
+  ],
+  "annotation_images": [],
+  "created_at": "2026-12-28T20:21:16.756816",
+  "source_file_sha256": "b70b6a0052ab10148fa2743f5e2d0402a87761db9d4415fc16f806a355b68ff5"
+}

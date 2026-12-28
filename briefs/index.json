@@ -1,5 +1,46 @@
 [
   {
+    "id": "brief-20261228202101",
+    "client": "",
+    "event": "URC Munster",
+    "competition": null,
+    "sport": null,
+    "date_start": "2026-10-03",
+    "date_end": null,
+    "brand_count": 12,
+    "location_count": 12,
+    "combination_count": 28,
+    "brands": [
+      "DHL",
+      "Bank Of Ireland",
+      "Adidas",
+      "Laya Healthcare",
+      "Pinergy",
+      "Shannon airport",
+      "EI ELECTRONICS",
+      "Spar",
+      "Woodford Car Hire",
+      "Durban Tourism",
+      "AGL",
+      "AWMM"
+    ],
+    "locations": [
+      "Player Shirt - Rear",
+      "Interview Backdrop",
+      "Training Apparel",
+      "Player Shirt - Front",
+      "Player Shorts - Rear",
+      "Player Shirt - Shoulder",
+      "Pitchside LED",
+      "Stadium Signage",
+      "Pitchside Static Signage",
+      "Second Tier LED Board",
+      "Player Shirt - Side",
+      "Podium Re-Wrap"
+    ],
+    "created_at": "2026-12-28T20:21:16.756816"
+  },
+  {
     "id": "brief-20261228194511",
     "client": "",
     "event": "URC Connacht",
