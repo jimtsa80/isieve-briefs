@@ -1,0 +1,379 @@
+{
+  "id": "brief-20261228194511",
+  "client": "",
+  "event": "URC Connacht",
+  "competition": null,
+  "sport": null,
+  "broadcaster": "Munster",
+  "date_start": "2026-10-03",
+  "date_end": null,
+  "notes": null,
+  "rules": null,
+  "source_clips": [
+    "20261003_URC_Munster_vs_Bulls_349_v2/"
+  ],
+  "brands": [
+    "Genesys",
+    "Murray Timber",
+    "Western Postform",
+    "Bank of Ireland",
+    "Corrib Oil",
+    "Laya Healthcare",
+    "Dexcom",
+    "Spar",
+    "Woodford Car Hire",
+    "Durban Tourism",
+    "AGL",
+    "AWMM"
+  ],
+  "locations": [
+    "Player Shirt - Front",
+    "Player Shirt - Shoulder",
+    "Player Shorts - Rear",
+    "Player Shirt - Rear",
+    "Pitchside LED",
+    "Pitchside Static Signage",
+    "Stadium Signage",
+    "Second Tier LED Board",
+    "Player Shirt - Side",
+    "Podium Re-Wrap"
+  ],
+  "combinations": [
+    {
+      "brand": "Genesys",
+      "location": "Player Shirt - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Genesys",
+      "location": "Player Shirt - Shoulder",
+      "auto_closed": false
+    },
+    {
+      "brand": "Genesys",
+      "location": "Player Shorts - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Murray Timber",
+      "location": "Player Shirt - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Western Postform",
+      "location": "Player Shorts - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bank of Ireland",
+      "location": "Player Shirt - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Corrib Oil",
+      "location": "Player Shorts - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Laya Healthcare",
+      "location": "Player Shirt - Shoulder",
+      "auto_closed": false
+    },
+    {
+      "brand": "Genesys",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bank of Ireland",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Murray Timber",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Laya Healthcare",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dexcom",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bank of Ireland",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Genesys",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Murray Timber",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Laya Healthcare",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Spar",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false,
+      "notes": "N/A"
+    },
+    {
+      "brand": "Woodford Car Hire",
+      "location": "Second Tier LED Board",
+      "auto_closed": false,
+      "notes": "Don't think this exists"
+    },
+    {
+      "brand": "Durban Tourism",
+      "location": "Player Shirt - Side",
+      "auto_closed": false,
+      "notes": "Don't think this exists/ sam as finish arch"
+    },
+    {
+      "brand": "AGL",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false,
+      "notes": "KM instead"
+    },
+    {
+      "brand": "AWMM",
+      "location": "Podium Re-Wrap",
+      "auto_closed": false,
+      "notes": "Don't think this exists"
+    }
+  ],
+  "images": [
+    {
+      "type": "example",
+      "filename": "genesys_0.jpg",
+      "brand": "Genesys",
+      "location": "Player Shirt - front",
+      "sort_order": 0,
+      "thumbnail": "thumbs/thumb_genesys_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "genesys_1.jpg",
+      "brand": "Genesys",
+      "location": "Player Shirt - front",
+      "sort_order": 1,
+      "thumbnail": "thumbs/thumb_genesys_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "genesys_2.jpg",
+      "brand": "Genesys",
+      "location": "Player Shirt - Shoulder",
+      "sort_order": 2,
+      "thumbnail": "thumbs/thumb_genesys_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "genesys_3.jpg",
+      "brand": "Genesys",
+      "location": "Player Shorts - Rear",
+      "sort_order": 3,
+      "thumbnail": "thumbs/thumb_genesys_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "genesys_4.jpg",
+      "brand": "Genesys",
+      "location": "Player Shorts - Rear",
+      "sort_order": 4,
+      "thumbnail": "thumbs/thumb_genesys_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "genesys_5.jpg",
+      "brand": "Genesys",
+      "location": "Pitchside LED",
+      "sort_order": 5,
+      "thumbnail": "thumbs/thumb_genesys_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "genesys_6.jpg",
+      "brand": "Genesys",
+      "location": "Stadium Signage",
+      "sort_order": 6,
+      "thumbnail": "thumbs/thumb_genesys_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "murray_timber_0.jpg",
+      "brand": "Murray Timber",
+      "location": "Player Shirt - Front",
+      "sort_order": 7,
+      "thumbnail": "thumbs/thumb_murray_timber_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "murray_timber_1.jpg",
+      "brand": "Murray Timber",
+      "location": "Player Shirt - Front",
+      "sort_order": 8,
+      "thumbnail": "thumbs/thumb_murray_timber_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "murray_timber_2.jpg",
+      "brand": "Murray Timber",
+      "location": "Player Shirt - Front",
+      "sort_order": 9,
+      "thumbnail": "thumbs/thumb_murray_timber_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "murray_timber_3.jpg",
+      "brand": "Murray Timber",
+      "location": "Pitchside Static Signage",
+      "sort_order": 10,
+      "thumbnail": "thumbs/thumb_murray_timber_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "murray_timber_4.jpg",
+      "brand": "Murray Timber",
+      "location": "Stadium Signage",
+      "sort_order": 11,
+      "thumbnail": "thumbs/thumb_murray_timber_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "western_postform_0.jpg",
+      "brand": "Western Postform",
+      "location": "Player Shorts - Rear",
+      "sort_order": 12,
+      "thumbnail": "thumbs/thumb_western_postform_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "western_postform_1.jpg",
+      "brand": "Western Postform",
+      "location": "Player Shorts - Rear",
+      "sort_order": 13,
+      "thumbnail": "thumbs/thumb_western_postform_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_0.jpg",
+      "brand": "Bank of Ireland",
+      "location": "Player Shirt - Rear",
+      "sort_order": 14,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_1.jpg",
+      "brand": "Bank of Ireland",
+      "location": "Player Shirt - Rear",
+      "sort_order": 15,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_2.jpg",
+      "brand": "Bank of Ireland",
+      "location": "Pitchside LED",
+      "sort_order": 16,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_3.jpg",
+      "brand": "Bank of Ireland",
+      "location": "Stadium Signage",
+      "sort_order": 17,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "corrib_oil_0.jpg",
+      "brand": "Corrib Oil",
+      "location": "Player Shorts - Rear",
+      "sort_order": 18,
+      "thumbnail": "thumbs/thumb_corrib_oil_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "corrib_oil_1.jpg",
+      "brand": "Corrib Oil",
+      "location": "Player Shorts - Rear",
+      "sort_order": 19,
+      "thumbnail": "thumbs/thumb_corrib_oil_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "laya_healthcare_0.jpg",
+      "brand": "Laya Healthcare",
+      "location": "Player Shirt - Shoulder",
+      "sort_order": 20,
+      "thumbnail": "thumbs/thumb_laya_healthcare_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "laya_healthcare_1.jpg",
+      "brand": "Laya Healthcare",
+      "location": "Player Shirt - Shoulder",
+      "sort_order": 21,
+      "thumbnail": "thumbs/thumb_laya_healthcare_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "laya_healthcare_2.jpg",
+      "brand": "Laya Healthcare",
+      "location": "Pitchside Static Signage",
+      "sort_order": 22,
+      "thumbnail": "thumbs/thumb_laya_healthcare_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "laya_healthcare_3.jpg",
+      "brand": "Laya Healthcare",
+      "location": "Pitchside Static Signage",
+      "sort_order": 23,
+      "thumbnail": "thumbs/thumb_laya_healthcare_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "laya_healthcare_4.jpg",
+      "brand": "Laya Healthcare",
+      "location": "Stadium Signage",
+      "sort_order": 24,
+      "thumbnail": "thumbs/thumb_laya_healthcare_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dexcom_0.jpg",
+      "brand": "Dexcom",
+      "location": "Stadium Signage",
+      "sort_order": 25,
+      "thumbnail": "thumbs/thumb_dexcom_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dexcom_1.jpg",
+      "brand": "Dexcom",
+      "location": "Stadium Signage",
+      "sort_order": 26,
+      "thumbnail": "thumbs/thumb_dexcom_1.jpg"
+    }
+  ],
+  "annotation_images": [],
+  "created_at": "2026-12-28T19:45:20.952284",
+  "source_file_sha256": "1c141729448c3aa54c789f8b232e88979f1af0be4293ee75ac6ead76781f2ab6"
+}

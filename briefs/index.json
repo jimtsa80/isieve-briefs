@@ -1,5 +1,44 @@
 [
   {
+    "id": "brief-20261228194511",
+    "client": "",
+    "event": "URC Connacht",
+    "competition": null,
+    "sport": null,
+    "date_start": "2026-10-03",
+    "date_end": null,
+    "brand_count": 12,
+    "location_count": 10,
+    "combination_count": 22,
+    "brands": [
+      "Genesys",
+      "Murray Timber",
+      "Western Postform",
+      "Bank of Ireland",
+      "Corrib Oil",
+      "Laya Healthcare",
+      "Dexcom",
+      "Spar",
+      "Woodford Car Hire",
+      "Durban Tourism",
+      "AGL",
+      "AWMM"
+    ],
+    "locations": [
+      "Player Shirt - Front",
+      "Player Shirt - Shoulder",
+      "Player Shorts - Rear",
+      "Player Shirt - Rear",
+      "Pitchside LED",
+      "Pitchside Static Signage",
+      "Stadium Signage",
+      "Second Tier LED Board",
+      "Player Shirt - Side",
+      "Podium Re-Wrap"
+    ],
+    "created_at": "2026-12-28T19:45:20.952284"
+  },
+  {
     "id": "brief-20261224082954",
     "client": "",
     "event": "NZC T20 Women",
