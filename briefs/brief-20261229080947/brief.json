@@ -1,0 +1,440 @@
+{
+  "id": "brief-20261229080947",
+  "client": "",
+  "event": "URC Leinster",
+  "competition": null,
+  "sport": null,
+  "broadcaster": "Leinster",
+  "date_start": "2026-10-24",
+  "date_end": null,
+  "notes": null,
+  "rules": null,
+  "source_clips": [
+    "20261024_URC_Leinster_vs_Munster_364"
+  ],
+  "brands": [
+    "Bank of Ireland",
+    "Laya",
+    "BDO",
+    "BearingPoint",
+    "Castore",
+    "Energia",
+    "Guinness",
+    "Spar",
+    "Woodford Car Hire",
+    "Durban Tourism",
+    "AGL",
+    "AWMM"
+  ],
+  "locations": [
+    "Player Shirt - Front",
+    "Player Shirt - Rear",
+    "Player Shirt - Shoulder",
+    "Training Apparel",
+    "Pitchside LED",
+    "Second Tier LED Board",
+    "Pitchside Static Signage",
+    "Stadium Signage",
+    "Player Shorts - Rear",
+    "Socks",
+    "Training Bib",
+    "Player Shorts - Front",
+    "Player Shirt - Side",
+    "Podium Re-Wrap"
+  ],
+  "combinations": [
+    {
+      "brand": "Bank of Ireland",
+      "location": "Player Shirt - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bank of Ireland",
+      "location": "Player Shirt - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bank of Ireland",
+      "location": "Player Shirt - Shoulder",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bank of Ireland",
+      "location": "Training Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bank of Ireland",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bank of Ireland",
+      "location": "Second Tier LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Laya",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "BDO",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "BearingPoint",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "BearingPoint",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Castore",
+      "location": "Player Shirt - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Laya",
+      "location": "Player Shorts - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Castore",
+      "location": "Socks",
+      "auto_closed": false
+    },
+    {
+      "brand": "Castore",
+      "location": "Training Bib",
+      "auto_closed": false
+    },
+    {
+      "brand": "Castore",
+      "location": "Training Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Energia",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Energia",
+      "location": "Second Tier LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Guinness",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Guinness",
+      "location": "Second Tier LED Board",
+      "auto_closed": false
+    },
+    {
+      "brand": "Laya",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Guinness",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Castore",
+      "location": "Player Shorts - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Spar",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false,
+      "notes": "N/A"
+    },
+    {
+      "brand": "Woodford Car Hire",
+      "location": "Second Tier LED Board",
+      "auto_closed": false,
+      "notes": "Don't think this exists"
+    },
+    {
+      "brand": "Durban Tourism",
+      "location": "Player Shirt - Side",
+      "auto_closed": false,
+      "notes": "Don't think this exists/ sam as finish arch"
+    },
+    {
+      "brand": "AGL",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false,
+      "notes": "KM instead"
+    },
+    {
+      "brand": "AWMM",
+      "location": "Podium Re-Wrap",
+      "auto_closed": false,
+      "notes": "Don't think this exists"
+    }
+  ],
+  "images": [
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_0.jpg",
+      "brand": "Bank of Ireland",
+      "location": "Player Shirt - Front",
+      "sort_order": 0,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_1.jpg",
+      "brand": "Bank of Ireland",
+      "location": "Player Shirt - Rear",
+      "sort_order": 1,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_2.jpg",
+      "brand": "Bank of Ireland",
+      "location": "Player Shirt - Shoulder",
+      "sort_order": 2,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_3.jpg",
+      "brand": "Bank of Ireland",
+      "location": "Training Apparel",
+      "sort_order": 3,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_4.jpg",
+      "brand": "Bank of Ireland",
+      "location": "Pitchside LED",
+      "sort_order": 4,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_5.jpg",
+      "brand": "Bank of Ireland",
+      "location": "Pitchside LED",
+      "sort_order": 5,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_6.jpg",
+      "brand": "Bank of Ireland",
+      "location": "Second Tier LED Board",
+      "sort_order": 6,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "laya_0.jpg",
+      "brand": "Laya",
+      "location": "Pitchside Static Signage",
+      "sort_order": 7,
+      "thumbnail": "thumbs/thumb_laya_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "laya_1.jpg",
+      "brand": "Laya",
+      "location": "Player Shorts - Rear",
+      "sort_order": 8,
+      "thumbnail": "thumbs/thumb_laya_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "laya_2.jpg",
+      "brand": "Laya",
+      "location": "Pitchside LED",
+      "sort_order": 9,
+      "thumbnail": "thumbs/thumb_laya_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "laya_3.jpg",
+      "brand": "Laya",
+      "location": "Pitchside LED",
+      "sort_order": 10,
+      "thumbnail": "thumbs/thumb_laya_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "laya_4.jpg",
+      "brand": "Laya",
+      "location": "Pitchside LED",
+      "sort_order": 11,
+      "thumbnail": "thumbs/thumb_laya_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "laya_5.jpg",
+      "brand": "Laya",
+      "location": "Pitchside LED",
+      "sort_order": 12,
+      "thumbnail": "thumbs/thumb_laya_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "laya_6.jpg",
+      "brand": "Laya",
+      "location": "Pitchside LED",
+      "sort_order": 13,
+      "thumbnail": "thumbs/thumb_laya_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bdo_0.jpg",
+      "brand": "BDO",
+      "location": "Pitchside Static Signage",
+      "sort_order": 14,
+      "thumbnail": "thumbs/thumb_bdo_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bdo_1.jpg",
+      "brand": "BDO",
+      "location": "Pitchside Static Signage",
+      "sort_order": 15,
+      "thumbnail": "thumbs/thumb_bdo_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bearingpoint_0.jpg",
+      "brand": "BearingPoint",
+      "location": "Pitchside Static Signage",
+      "sort_order": 16,
+      "thumbnail": "thumbs/thumb_bearingpoint_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bearingpoint_1.jpg",
+      "brand": "BearingPoint",
+      "location": "Stadium Signage",
+      "sort_order": 17,
+      "thumbnail": "thumbs/thumb_bearingpoint_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bearingpoint_2.jpg",
+      "brand": "BearingPoint",
+      "location": "Stadium Signage",
+      "sort_order": 18,
+      "thumbnail": "thumbs/thumb_bearingpoint_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "castore_0.jpg",
+      "brand": "Castore",
+      "location": "Player Shirt - Front",
+      "sort_order": 19,
+      "thumbnail": "thumbs/thumb_castore_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "castore_1.jpg",
+      "brand": "Castore",
+      "location": "Socks",
+      "sort_order": 20,
+      "thumbnail": "thumbs/thumb_castore_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "castore_2.jpg",
+      "brand": "Castore",
+      "location": "Training Bib",
+      "sort_order": 21,
+      "thumbnail": "thumbs/thumb_castore_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "castore_3.jpg",
+      "brand": "Castore",
+      "location": "Training Apparel",
+      "sort_order": 22,
+      "thumbnail": "thumbs/thumb_castore_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "castore_4.jpg",
+      "brand": "Castore",
+      "location": "Player Shirt - Front",
+      "sort_order": 23,
+      "thumbnail": "thumbs/thumb_castore_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "castore_5.jpg",
+      "brand": "Castore",
+      "location": "Player Shorts - Front",
+      "sort_order": 24,
+      "thumbnail": "thumbs/thumb_castore_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "energia_0.jpg",
+      "brand": "Energia",
+      "location": "Pitchside LED",
+      "sort_order": 25,
+      "thumbnail": "thumbs/thumb_energia_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "energia_1.jpg",
+      "brand": "Energia",
+      "location": "Second Tier LED Board",
+      "sort_order": 26,
+      "thumbnail": "thumbs/thumb_energia_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "guinness_0.jpg",
+      "brand": "Guinness",
+      "location": "Pitchside Static Signage",
+      "sort_order": 27,
+      "thumbnail": "thumbs/thumb_guinness_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "guinness_1.jpg",
+      "brand": "Guinness",
+      "location": "Pitchside Static Signage",
+      "sort_order": 28,
+      "thumbnail": "thumbs/thumb_guinness_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "guinness_2.jpg",
+      "brand": "Guinness",
+      "location": "Second Tier LED Board",
+      "sort_order": 29,
+      "thumbnail": "thumbs/thumb_guinness_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "guinness_3.jpg",
+      "brand": "Guinness",
+      "location": "Pitchside LED",
+      "sort_order": 30,
+      "thumbnail": "thumbs/thumb_guinness_3.jpg"
+    }
+  ],
+  "annotation_images": [],
+  "created_at": "2026-12-29T08:10:01.359699",
+  "source_file_sha256": "86843a04d51c98fc192939adb63880cbeb1ffc40d2021f5626a0e84a920af9c5"
+}
