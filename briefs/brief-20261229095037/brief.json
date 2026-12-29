@@ -1,0 +1,495 @@
+{
+  "id": "brief-20261229095037",
+  "client": "",
+  "event": "URC Ulster",
+  "competition": null,
+  "sport": null,
+  "broadcaster": "Ulster",
+  "date_start": "2026-10-10",
+  "date_end": null,
+  "notes": null,
+  "rules": null,
+  "source_clips": [
+    "20261010_URC_Ulster_vs_Munster_356",
+    "20260925_URC_Ulster_vs_Edinburgh_336"
+  ],
+  "brands": [
+    "Bank Of Ireland",
+    "Send My Bag",
+    "Castore",
+    "Affidea",
+    "SAM mouldings",
+    "Savills",
+    "Go Power",
+    "Toward",
+    "Spar",
+    "Woodford Car Hire",
+    "Durban Tourism",
+    "AGL",
+    "AWMM"
+  ],
+  "locations": [
+    "Player Shirt - Rear",
+    "Player Shirt - Shoulder",
+    "Training Apparel",
+    "Player Shirt - Front",
+    "Pitchside Static Signage",
+    "Pitchside LED",
+    "Player Shirt - front",
+    "Player Shorts - Rear",
+    "Stadium Signage",
+    "Player Shorts - Front",
+    "Second Tier LED Board",
+    "Player Shirt - Side",
+    "Podium Re-Wrap"
+  ],
+  "combinations": [
+    {
+      "brand": "Bank Of Ireland",
+      "location": "Player Shirt - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Send My Bag",
+      "location": "Player Shirt - Shoulder",
+      "auto_closed": false
+    },
+    {
+      "brand": "Castore",
+      "location": "Training Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Castore",
+      "location": "Player Shirt - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Castore",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Affidea",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "SAM mouldings",
+      "location": "Player Shirt - front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Savills",
+      "location": "Player Shorts - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Send My Bag",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Go Power",
+      "location": "Player Shirt - Rear",
+      "auto_closed": false
+    },
+    {
+      "brand": "Savills",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bank Of Ireland",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Send My Bag",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Toward",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Bank Of Ireland",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "Affidea",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "SAM mouldings",
+      "location": "Pitchside LED",
+      "auto_closed": false
+    },
+    {
+      "brand": "SAM mouldings",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Go Power",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Castore",
+      "location": "Player Shorts - Front",
+      "auto_closed": false
+    },
+    {
+      "brand": "Spar",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false,
+      "notes": "N/A"
+    },
+    {
+      "brand": "Woodford Car Hire",
+      "location": "Second Tier LED Board",
+      "auto_closed": false,
+      "notes": "Don't think this exists"
+    },
+    {
+      "brand": "Durban Tourism",
+      "location": "Player Shirt - Side",
+      "auto_closed": false,
+      "notes": "Don't think this exists/ sam as finish arch"
+    },
+    {
+      "brand": "AGL",
+      "location": "Pitchside Static Signage",
+      "auto_closed": false,
+      "notes": "KM instead"
+    },
+    {
+      "brand": "AWMM",
+      "location": "Podium Re-Wrap",
+      "auto_closed": false,
+      "notes": "Don't think this exists"
+    }
+  ],
+  "images": [
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_0.jpg",
+      "brand": "Bank Of Ireland",
+      "location": "Player Shirt - Rear",
+      "sort_order": 0,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_1.jpg",
+      "brand": "Bank Of Ireland",
+      "location": "Player Shirt - Rear",
+      "sort_order": 1,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_2.jpg",
+      "brand": "Bank Of Ireland",
+      "location": "Pitchside Static Signage",
+      "sort_order": 2,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_3.jpg",
+      "brand": "Bank Of Ireland",
+      "location": "Pitchside Static Signage",
+      "sort_order": 3,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_4.jpg",
+      "brand": "Bank Of Ireland",
+      "location": "Pitchside LED",
+      "sort_order": 4,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "bank_of_ireland_5.jpg",
+      "brand": "Bank Of Ireland",
+      "location": "Pitchside LED",
+      "sort_order": 5,
+      "thumbnail": "thumbs/thumb_bank_of_ireland_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "send_my_bag_0.jpg",
+      "brand": "Send My Bag",
+      "location": "Player Shirt - Shoulder",
+      "sort_order": 6,
+      "thumbnail": "thumbs/thumb_send_my_bag_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "send_my_bag_1.jpg",
+      "brand": "Send My Bag",
+      "location": "Player Shirt - Shoulder",
+      "sort_order": 7,
+      "thumbnail": "thumbs/thumb_send_my_bag_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "send_my_bag_2.jpg",
+      "brand": "Send My Bag",
+      "location": "Pitchside Static Signage",
+      "sort_order": 8,
+      "thumbnail": "thumbs/thumb_send_my_bag_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "send_my_bag_3.jpg",
+      "brand": "Send My Bag",
+      "location": "Pitchside LED",
+      "sort_order": 9,
+      "thumbnail": "thumbs/thumb_send_my_bag_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "send_my_bag_4.jpg",
+      "brand": "Send My Bag",
+      "location": "Pitchside LED",
+      "sort_order": 10,
+      "thumbnail": "thumbs/thumb_send_my_bag_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "castore_0.jpg",
+      "brand": "Castore",
+      "location": "Training Apparel",
+      "sort_order": 11,
+      "thumbnail": "thumbs/thumb_castore_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "castore_1.jpg",
+      "brand": "Castore",
+      "location": "Player Shirt - Front",
+      "sort_order": 12,
+      "thumbnail": "thumbs/thumb_castore_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "castore_2.jpg",
+      "brand": "Castore",
+      "location": "Pitchside Static Signage",
+      "sort_order": 13,
+      "thumbnail": "thumbs/thumb_castore_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "castore_3.jpg",
+      "brand": "Castore",
+      "location": "Pitchside Static Signage",
+      "sort_order": 14,
+      "thumbnail": "thumbs/thumb_castore_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "castore_4.jpg",
+      "brand": "Castore",
+      "location": "Player Shorts - Front",
+      "sort_order": 15,
+      "thumbnail": "thumbs/thumb_castore_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "castore_5.jpg",
+      "brand": "Castore",
+      "location": "Player Socks",
+      "sort_order": 16,
+      "thumbnail": "thumbs/thumb_castore_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "affidea_0.jpg",
+      "brand": "Affidea",
+      "location": "Pitchside LED",
+      "sort_order": 17,
+      "thumbnail": "thumbs/thumb_affidea_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "affidea_1.jpg",
+      "brand": "Affidea",
+      "location": "Pitchside LED",
+      "sort_order": 18,
+      "thumbnail": "thumbs/thumb_affidea_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "affidea_2.jpg",
+      "brand": "Affidea",
+      "location": "Stadium Signage",
+      "sort_order": 19,
+      "thumbnail": "thumbs/thumb_affidea_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "affidea_3.jpg",
+      "brand": "Affidea",
+      "location": "Stadium Signage",
+      "sort_order": 20,
+      "thumbnail": "thumbs/thumb_affidea_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "affidea_4.jpg",
+      "brand": "Affidea",
+      "location": "Pitchside Static Signage",
+      "sort_order": 21,
+      "thumbnail": "thumbs/thumb_affidea_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sam_mouldings_0.jpg",
+      "brand": "SAM mouldings",
+      "location": "Player Shirt - front",
+      "sort_order": 22,
+      "thumbnail": "thumbs/thumb_sam_mouldings_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sam_mouldings_1.jpg",
+      "brand": "SAM mouldings",
+      "location": "Player Shirt - front",
+      "sort_order": 23,
+      "thumbnail": "thumbs/thumb_sam_mouldings_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sam_mouldings_2.jpg",
+      "brand": "SAM mouldings",
+      "location": "Pitchside LED",
+      "sort_order": 24,
+      "thumbnail": "thumbs/thumb_sam_mouldings_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sam_mouldings_3.jpg",
+      "brand": "SAM mouldings",
+      "location": "Pitchside LED",
+      "sort_order": 25,
+      "thumbnail": "thumbs/thumb_sam_mouldings_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sam_mouldings_4.jpg",
+      "brand": "SAM mouldings",
+      "location": "Stadium Signage",
+      "sort_order": 26,
+      "thumbnail": "thumbs/thumb_sam_mouldings_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sam_mouldings_5.jpg",
+      "brand": "SAM mouldings",
+      "location": "Player Socks",
+      "sort_order": 27,
+      "thumbnail": "thumbs/thumb_sam_mouldings_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "savills_0.jpg",
+      "brand": "Savills",
+      "location": "Player Shorts - Rear",
+      "sort_order": 28,
+      "thumbnail": "thumbs/thumb_savills_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "savills_1.jpg",
+      "brand": "Savills",
+      "location": "Player Shorts - Rear",
+      "sort_order": 29,
+      "thumbnail": "thumbs/thumb_savills_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "savills_2.jpg",
+      "brand": "Savills",
+      "location": "Pitchside LED",
+      "sort_order": 30,
+      "thumbnail": "thumbs/thumb_savills_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "savills_3.jpg",
+      "brand": "Savills",
+      "location": "Pitchside LED",
+      "sort_order": 31,
+      "thumbnail": "thumbs/thumb_savills_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "go_power_0.jpg",
+      "brand": "Go Power",
+      "location": "Player Shirt - Rear",
+      "sort_order": 32,
+      "thumbnail": "thumbs/thumb_go_power_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "go_power_1.jpg",
+      "brand": "Go Power",
+      "location": "Player Shirt - Rear",
+      "sort_order": 33,
+      "thumbnail": "thumbs/thumb_go_power_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "go_power_2.jpg",
+      "brand": "Go Power",
+      "location": "Stadium Signage",
+      "sort_order": 34,
+      "thumbnail": "thumbs/thumb_go_power_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "go_power_3.jpg",
+      "brand": "Go Power",
+      "location": "Stadium Signage",
+      "sort_order": 35,
+      "thumbnail": "thumbs/thumb_go_power_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "go_power_4.jpg",
+      "brand": "Go Power",
+      "location": "Pitchside Static Signage",
+      "sort_order": 36,
+      "thumbnail": "thumbs/thumb_go_power_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toward_0.jpg",
+      "brand": "Toward",
+      "location": "Pitchside LED",
+      "sort_order": 37,
+      "thumbnail": "thumbs/thumb_toward_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "toward_1.jpg",
+      "brand": "Toward",
+      "location": "Pitchside LED",
+      "sort_order": 38,
+      "thumbnail": "thumbs/thumb_toward_1.jpg"
+    }
+  ],
+  "annotation_images": [],
+  "created_at": "2026-12-29T09:50:53.686757",
+  "source_file_sha256": "45b169a552262b55abf4163fd673614a1158c9d877738339666b9bbd2c09b487"
+}
