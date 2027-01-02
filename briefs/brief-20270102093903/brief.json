@@ -1,0 +1,1763 @@
+{
+  "id": "brief-20270102093903",
+  "client": "",
+  "event": "2027 United Cup - 2/1/2027",
+  "competition": null,
+  "sport": null,
+  "broadcaster": null,
+  "date_start": null,
+  "date_end": null,
+  "notes": null,
+  "rules": "Mercedes-Benz appears on the Net Posts in WTA (women's) matches only; ATP branding is on the Net Posts in men's matches. TBC for doubles matches.\nLiquid IV DJ Booth is an in-stadium asset (not a court asset) so may not feature in broadcast",
+  "source_clips": [
+    "20270101_Nine_1255",
+    "20270101_Nine_1500",
+    "20270101_9Gem_1655",
+    "20270102_United_Cup_Day_02_Nine_1025",
+    "Total hours"
+  ],
+  "brands": [
+    "Ace",
+    "Advantage",
+    "ANZ",
+    "ATP Tour",
+    "Close Call",
+    "Cool Ridge",
+    "CultureAmp",
+    "Disney+",
+    "Dunlop",
+    "Emirates",
+    "Feel New Sydney",
+    "Gant",
+    "Haier",
+    "Hot Shots",
+    "Lacoste",
+    "Liquid IV",
+    "Marriott Bonvoy",
+    "Match Time",
+    "Mercedes-Benz",
+    "New Balance",
+    "Nexo",
+    "NSW Government",
+    "Perth",
+    "Swisse",
+    "Sydney",
+    "Ticketmaster",
+    "United Cup",
+    "Waterdrop",
+    "Western Australia",
+    "WTA Tour",
+    "WTATennis.com"
+  ],
+  "locations": [
+    "Digital Wrap",
+    "Digital Wall East/West - 11th State",
+    "Digital Wall Upper Tiers",
+    "Car",
+    "Digital Wall East/West",
+    "Digital Wall North/South",
+    "Microphone",
+    "Net Middle",
+    "Net Posts",
+    "Player Tunnel",
+    "Practice Courts",
+    "Stadium Signage",
+    "TVGI - Digital Wall East/West - 11th State",
+    "TVGI - Net Middle",
+    "TVGI - Net Posts",
+    "TVGI - Win Predictor",
+    "Umpire Clothing",
+    "Digital Wall - Close Call",
+    "TVGI - Close Call",
+    "Bottle",
+    "Digital Wall East/West - 11th State - Stream Big",
+    "Digital Wall North/South - Stream Big",
+    "Bag",
+    "Grandstand",
+    "Media Backdrop",
+    "Poster",
+    "Player Towel",
+    "TVGI - Umpire Chair",
+    "Umpire Chair",
+    "Digital Wrap - Hot Shots",
+    "Hot Shots Player Apparel",
+    "Hydration Station",
+    "Team Zone",
+    "Clock",
+    "Ballkid Apparel",
+    "Event Staff Apparel",
+    "Digital Wall - Ace",
+    "Giant Screen - Ace",
+    "Speed Serve",
+    "TVGI - Ace",
+    "TVGI - Serve Speed",
+    "Court Decal",
+    "TVGI - Text",
+    "Digital Wall - Hot Shots",
+    "Banner",
+    "Digital Wall",
+    "Digital Wall - Time Out",
+    "Giant Screen",
+    "Lanyard",
+    "Player Entrance",
+    "Studio",
+    "Team Apparel",
+    "Towel",
+    "Trophy",
+    "TVGI - #unitedcup",
+    "TVGI - Court Logo",
+    "TVGI - unitedcup.com",
+    "TVGI Logo",
+    "TVGI Logo - Highlights",
+    "Winners' Medal",
+    "Refill Station"
+  ],
+  "combinations": [
+    {
+      "brand": "Ace",
+      "location": "Digital Wrap",
+      "auto_closed": false
+    },
+    {
+      "brand": "Advantage",
+      "location": "Digital Wrap",
+      "auto_closed": false
+    },
+    {
+      "brand": "ANZ",
+      "location": "Digital Wall East/West - 11th State",
+      "auto_closed": false
+    },
+    {
+      "brand": "ANZ",
+      "location": "Digital Wall Upper Tiers",
+      "auto_closed": false
+    },
+    {
+      "brand": "ATP Tour",
+      "location": "Car",
+      "auto_closed": false
+    },
+    {
+      "brand": "ATP Tour",
+      "location": "Digital Wall East/West",
+      "auto_closed": false
+    },
+    {
+      "brand": "ATP Tour",
+      "location": "Digital Wall East/West - 11th State",
+      "auto_closed": false
+    },
+    {
+      "brand": "ATP Tour",
+      "location": "Digital Wall North/South",
+      "auto_closed": false
+    },
+    {
+      "brand": "ATP Tour",
+      "location": "Digital Wall Upper Tiers",
+      "auto_closed": false
+    },
+    {
+      "brand": "ATP Tour",
+      "location": "Microphone",
+      "auto_closed": false
+    },
+    {
+      "brand": "ATP Tour",
+      "location": "Net Middle",
+      "auto_closed": false
+    },
+    {
+      "brand": "ATP Tour",
+      "location": "Net Posts",
+      "auto_closed": false
+    },
+    {
+      "brand": "ATP Tour",
+      "location": "Player Tunnel",
+      "auto_closed": false
+    },
+    {
+      "brand": "ATP Tour",
+      "location": "Practice Courts",
+      "auto_closed": false
+    },
+    {
+      "brand": "ATP Tour",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "ATP Tour",
+      "location": "TVGI - Digital Wall East/West - 11th State",
+      "auto_closed": false
+    },
+    {
+      "brand": "ATP Tour",
+      "location": "TVGI - Net Middle",
+      "auto_closed": false
+    },
+    {
+      "brand": "ATP Tour",
+      "location": "TVGI - Net Posts",
+      "auto_closed": false
+    },
+    {
+      "brand": "ATP Tour",
+      "location": "TVGI - Win Predictor",
+      "auto_closed": false
+    },
+    {
+      "brand": "ATP Tour",
+      "location": "Umpire Clothing",
+      "auto_closed": false
+    },
+    {
+      "brand": "Close Call",
+      "location": "Digital Wall - Close Call",
+      "auto_closed": false
+    },
+    {
+      "brand": "Close Call",
+      "location": "TVGI - Close Call",
+      "auto_closed": false
+    },
+    {
+      "brand": "Cool Ridge",
+      "location": "Bottle",
+      "auto_closed": false
+    },
+    {
+      "brand": "CultureAmp",
+      "location": "Digital Wall East/West",
+      "auto_closed": false
+    },
+    {
+      "brand": "CultureAmp",
+      "location": "Digital Wall East/West - 11th State",
+      "auto_closed": false
+    },
+    {
+      "brand": "CultureAmp",
+      "location": "Digital Wall Upper Tiers",
+      "auto_closed": false
+    },
+    {
+      "brand": "Disney+",
+      "location": "Digital Wall East/West - 11th State",
+      "auto_closed": false
+    },
+    {
+      "brand": "Disney+",
+      "location": "Digital Wall East/West - 11th State - Stream Big",
+      "auto_closed": false
+    },
+    {
+      "brand": "Disney+",
+      "location": "Digital Wall North/South",
+      "auto_closed": false
+    },
+    {
+      "brand": "Disney+",
+      "location": "Digital Wall North/South - Stream Big",
+      "auto_closed": false
+    },
+    {
+      "brand": "Disney+",
+      "location": "Digital Wall Upper Tiers",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dunlop",
+      "location": "Bag",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dunlop",
+      "location": "Digital Wall East/West",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dunlop",
+      "location": "Digital Wall East/West - 11th State",
+      "auto_closed": false
+    },
+    {
+      "brand": "Dunlop",
+      "location": "Digital Wall Upper Tiers",
+      "auto_closed": false
+    },
+    {
+      "brand": "Emirates",
+      "location": "Umpire Clothing",
+      "auto_closed": false
+    },
+    {
+      "brand": "Feel New Sydney",
+      "location": "Digital Wall East/West",
+      "auto_closed": false
+    },
+    {
+      "brand": "Feel New Sydney",
+      "location": "Digital Wall East/West - 11th State",
+      "auto_closed": false
+    },
+    {
+      "brand": "Feel New Sydney",
+      "location": "Digital Wall North/South",
+      "auto_closed": false
+    },
+    {
+      "brand": "Feel New Sydney",
+      "location": "Grandstand",
+      "auto_closed": false
+    },
+    {
+      "brand": "Feel New Sydney",
+      "location": "Media Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "Feel New Sydney",
+      "location": "Poster",
+      "auto_closed": false
+    },
+    {
+      "brand": "Feel New Sydney",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Gant",
+      "location": "Player Towel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Haier",
+      "location": "TVGI - Umpire Chair",
+      "auto_closed": false
+    },
+    {
+      "brand": "Haier",
+      "location": "Umpire Chair",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hot Shots",
+      "location": "Digital Wrap - Hot Shots",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hot Shots",
+      "location": "Hot Shots Player Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Hot Shots",
+      "location": "Practice Courts",
+      "auto_closed": false
+    },
+    {
+      "brand": "Lacoste",
+      "location": "Umpire Clothing",
+      "auto_closed": false
+    },
+    {
+      "brand": "Liquid IV",
+      "location": "Hydration Station",
+      "auto_closed": false
+    },
+    {
+      "brand": "Marriott Bonvoy",
+      "location": "Digital Wall East/West - 11th State",
+      "auto_closed": false
+    },
+    {
+      "brand": "Marriott Bonvoy",
+      "location": "Digital Wall Upper Tiers",
+      "auto_closed": false
+    },
+    {
+      "brand": "Marriott Bonvoy",
+      "location": "Team Zone",
+      "auto_closed": false
+    },
+    {
+      "brand": "Match Time",
+      "location": "Clock",
+      "auto_closed": false
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "location": "Digital Wall East/West",
+      "auto_closed": false
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "location": "Digital Wall East/West - 11th State",
+      "auto_closed": false
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "location": "Digital Wall Upper Tiers",
+      "auto_closed": false
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "location": "Net Posts",
+      "auto_closed": false
+    },
+    {
+      "brand": "New Balance",
+      "location": "Ballkid Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "New Balance",
+      "location": "Digital Wall East/West",
+      "auto_closed": false
+    },
+    {
+      "brand": "New Balance",
+      "location": "Digital Wall East/West - 11th State",
+      "auto_closed": false
+    },
+    {
+      "brand": "New Balance",
+      "location": "Digital Wall Upper Tiers",
+      "auto_closed": false
+    },
+    {
+      "brand": "New Balance",
+      "location": "Event Staff Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "New Balance",
+      "location": "Hot Shots Player Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Nexo",
+      "location": "Digital Wall - Ace",
+      "auto_closed": false
+    },
+    {
+      "brand": "Nexo",
+      "location": "Giant Screen - Ace",
+      "auto_closed": false
+    },
+    {
+      "brand": "Nexo",
+      "location": "Speed Serve",
+      "auto_closed": false
+    },
+    {
+      "brand": "Nexo",
+      "location": "TVGI - Ace",
+      "auto_closed": false
+    },
+    {
+      "brand": "Nexo",
+      "location": "TVGI - Serve Speed",
+      "auto_closed": false
+    },
+    {
+      "brand": "NSW Government",
+      "location": "Digital Wall East/West",
+      "auto_closed": false
+    },
+    {
+      "brand": "NSW Government",
+      "location": "Grandstand",
+      "auto_closed": false
+    },
+    {
+      "brand": "NSW Government",
+      "location": "Poster",
+      "auto_closed": false
+    },
+    {
+      "brand": "NSW Government",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "Perth",
+      "location": "Court Decal",
+      "auto_closed": false
+    },
+    {
+      "brand": "Perth",
+      "location": "TVGI - Text",
+      "auto_closed": false
+    },
+    {
+      "brand": "Swisse",
+      "location": "Digital Wall - Hot Shots",
+      "auto_closed": false
+    },
+    {
+      "brand": "Swisse",
+      "location": "Hot Shots Player Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sydney",
+      "location": "Court Decal",
+      "auto_closed": false
+    },
+    {
+      "brand": "Sydney",
+      "location": "Poster",
+      "auto_closed": false
+    },
+    {
+      "brand": "Ticketmaster",
+      "location": "Digital Wall East/West",
+      "auto_closed": false
+    },
+    {
+      "brand": "Ticketmaster",
+      "location": "Digital Wall East/West - 11th State",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Bag",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Ballkid Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Banner",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Bottle",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Digital Wall",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Digital Wall - Time Out",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Digital Wall North/South",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Digital Wall Upper Tiers",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Event Staff Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Giant Screen",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Grandstand",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Lanyard",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Media Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Microphone",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Player Entrance",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Player Tunnel",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Poster",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Practice Courts",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Studio",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Team Apparel",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Towel",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Trophy",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "TVGI - #unitedcup",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "TVGI - Close Call",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "TVGI - Court Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "TVGI - unitedcup.com",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "TVGI Logo",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "TVGI Logo - Highlights",
+      "auto_closed": false
+    },
+    {
+      "brand": "United Cup",
+      "location": "Winners' Medal",
+      "auto_closed": false
+    },
+    {
+      "brand": "Waterdrop",
+      "location": "Bottle",
+      "auto_closed": false
+    },
+    {
+      "brand": "Waterdrop",
+      "location": "Refill Station",
+      "auto_closed": false
+    },
+    {
+      "brand": "Western Australia",
+      "location": "Digital Wall East/West",
+      "auto_closed": false
+    },
+    {
+      "brand": "Western Australia",
+      "location": "Digital Wall East/West - 11th State",
+      "auto_closed": false
+    },
+    {
+      "brand": "Western Australia",
+      "location": "Digital Wall North/South",
+      "auto_closed": false
+    },
+    {
+      "brand": "Western Australia",
+      "location": "Digital Wall Upper Tiers",
+      "auto_closed": false
+    },
+    {
+      "brand": "Western Australia",
+      "location": "Grandstand",
+      "auto_closed": false
+    },
+    {
+      "brand": "Western Australia",
+      "location": "Player Tunnel",
+      "auto_closed": false
+    },
+    {
+      "brand": "Western Australia",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "WTA Tour",
+      "location": "Car",
+      "auto_closed": false
+    },
+    {
+      "brand": "WTA Tour",
+      "location": "Digital Wall East/West",
+      "auto_closed": false
+    },
+    {
+      "brand": "WTA Tour",
+      "location": "Digital Wall East/West - 11th State",
+      "auto_closed": false
+    },
+    {
+      "brand": "WTA Tour",
+      "location": "Digital Wall North/South",
+      "auto_closed": false
+    },
+    {
+      "brand": "WTA Tour",
+      "location": "Digital Wall Upper Tiers",
+      "auto_closed": false
+    },
+    {
+      "brand": "WTA Tour",
+      "location": "Media Backdrop",
+      "auto_closed": false
+    },
+    {
+      "brand": "WTA Tour",
+      "location": "Net Middle",
+      "auto_closed": false
+    },
+    {
+      "brand": "WTA Tour",
+      "location": "Player Tunnel",
+      "auto_closed": false
+    },
+    {
+      "brand": "WTA Tour",
+      "location": "Practice Courts",
+      "auto_closed": false
+    },
+    {
+      "brand": "WTA Tour",
+      "location": "Stadium Signage",
+      "auto_closed": false
+    },
+    {
+      "brand": "WTA Tour",
+      "location": "Umpire Clothing",
+      "auto_closed": false
+    },
+    {
+      "brand": "WTATennis.com",
+      "location": "Digital Wall East/West",
+      "auto_closed": false
+    }
+  ],
+  "images": [
+    {
+      "type": "example",
+      "filename": "ace_0.jpg",
+      "brand": "Ace",
+      "location": "Digital Wrap",
+      "sort_order": 0,
+      "thumbnail": "thumbs/thumb_ace_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "anz_0.jpg",
+      "brand": "ANZ",
+      "location": "Digital Wall East/West - 11th State",
+      "sort_order": 1,
+      "thumbnail": "thumbs/thumb_anz_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "anz_1.jpg",
+      "brand": "ANZ",
+      "location": "Digital Wall Upper Tiers",
+      "sort_order": 2,
+      "thumbnail": "thumbs/thumb_anz_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "atp_tour_0.jpg",
+      "brand": "ATP Tour",
+      "location": "Car",
+      "sort_order": 3,
+      "thumbnail": "thumbs/thumb_atp_tour_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "atp_tour_1.jpg",
+      "brand": "ATP Tour",
+      "location": "Digital Wall East/West",
+      "sort_order": 4,
+      "thumbnail": "thumbs/thumb_atp_tour_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "atp_tour_2.jpg",
+      "brand": "ATP Tour",
+      "location": "Digital Wall East/West - 11th State",
+      "sort_order": 5,
+      "thumbnail": "thumbs/thumb_atp_tour_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "atp_tour_3.jpg",
+      "brand": "ATP Tour",
+      "location": "Digital Wall North/South",
+      "sort_order": 6,
+      "thumbnail": "thumbs/thumb_atp_tour_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "atp_tour_4.jpg",
+      "brand": "ATP Tour",
+      "location": "Digital Wall Upper Tiers",
+      "sort_order": 7,
+      "thumbnail": "thumbs/thumb_atp_tour_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "atp_tour_5.jpg",
+      "brand": "ATP Tour",
+      "location": "Media Backdrop",
+      "sort_order": 8,
+      "thumbnail": "thumbs/thumb_atp_tour_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "atp_tour_6.jpg",
+      "brand": "ATP Tour",
+      "location": "Microphone",
+      "sort_order": 9,
+      "thumbnail": "thumbs/thumb_atp_tour_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "atp_tour_7.jpg",
+      "brand": "ATP Tour",
+      "location": "Net Middle",
+      "sort_order": 10,
+      "thumbnail": "thumbs/thumb_atp_tour_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "atp_tour_8.jpg",
+      "brand": "ATP Tour",
+      "location": "Net Posts",
+      "sort_order": 11,
+      "thumbnail": "thumbs/thumb_atp_tour_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "atp_tour_9.jpg",
+      "brand": "ATP Tour",
+      "location": "Player Tunnel",
+      "sort_order": 12,
+      "thumbnail": "thumbs/thumb_atp_tour_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "atp_tour_10.jpg",
+      "brand": "ATP Tour",
+      "location": "Practice Courts",
+      "sort_order": 13,
+      "thumbnail": "thumbs/thumb_atp_tour_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "atp_tour_11.jpg",
+      "brand": "ATP Tour",
+      "location": "Stadium Signage",
+      "sort_order": 14,
+      "thumbnail": "thumbs/thumb_atp_tour_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "atp_tour_12.jpg",
+      "brand": "ATP Tour",
+      "location": "TVGI - Win Predictor",
+      "sort_order": 15,
+      "thumbnail": "thumbs/thumb_atp_tour_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "close_call_0.jpg",
+      "brand": "Close Call",
+      "location": "Digital Wall - Close Call",
+      "sort_order": 16,
+      "thumbnail": "thumbs/thumb_close_call_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "close_call_1.jpg",
+      "brand": "Close Call",
+      "location": "TVGI - Close Call",
+      "sort_order": 17,
+      "thumbnail": "thumbs/thumb_close_call_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cool_ridge_0.jpg",
+      "brand": "Cool Ridge",
+      "location": "Bottle",
+      "sort_order": 18,
+      "thumbnail": "thumbs/thumb_cool_ridge_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cultureamp_0.jpg",
+      "brand": "CultureAmp",
+      "location": "Digital Wall East/West",
+      "sort_order": 19,
+      "thumbnail": "thumbs/thumb_cultureamp_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cultureamp_1.jpg",
+      "brand": "CultureAmp",
+      "location": "Digital Wall East/West - 11th State",
+      "sort_order": 20,
+      "thumbnail": "thumbs/thumb_cultureamp_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "cultureamp_2.jpg",
+      "brand": "CultureAmp",
+      "location": "Digital Wall Upper Tiers",
+      "sort_order": 21,
+      "thumbnail": "thumbs/thumb_cultureamp_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "disney_0.jpg",
+      "brand": "Disney+",
+      "location": "Digital Wall East/West - 11th State",
+      "sort_order": 22,
+      "thumbnail": "thumbs/thumb_disney_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "disney_1.jpg",
+      "brand": "Disney+",
+      "location": "Digital Wall East/West - 11th State - Stream Big",
+      "sort_order": 23,
+      "thumbnail": "thumbs/thumb_disney_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "disney_2.jpg",
+      "brand": "Disney+",
+      "location": "Digital Wall North/South",
+      "sort_order": 24,
+      "thumbnail": "thumbs/thumb_disney_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "disney_3.jpg",
+      "brand": "Disney+",
+      "location": "Digital Wall North/South - Stream Big",
+      "sort_order": 25,
+      "thumbnail": "thumbs/thumb_disney_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "disney_4.jpg",
+      "brand": "Disney+",
+      "location": "Digital Wall Upper Tiers",
+      "sort_order": 26,
+      "thumbnail": "thumbs/thumb_disney_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_0.jpg",
+      "brand": "Dunlop",
+      "location": "Bag",
+      "sort_order": 27,
+      "thumbnail": "thumbs/thumb_dunlop_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_1.jpg",
+      "brand": "Dunlop",
+      "location": "Digital Wall East/West",
+      "sort_order": 28,
+      "thumbnail": "thumbs/thumb_dunlop_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_2.jpg",
+      "brand": "Dunlop",
+      "location": "Digital Wall East/West - 11th State",
+      "sort_order": 29,
+      "thumbnail": "thumbs/thumb_dunlop_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "dunlop_3.jpg",
+      "brand": "Dunlop",
+      "location": "Digital Wall Upper Tiers",
+      "sort_order": 30,
+      "thumbnail": "thumbs/thumb_dunlop_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "emirates_0.jpg",
+      "brand": "Emirates",
+      "location": "Umpire Clothing",
+      "sort_order": 31,
+      "thumbnail": "thumbs/thumb_emirates_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "feel_new_sydney_0.jpg",
+      "brand": "Feel New Sydney",
+      "location": "Digital Wall East/West",
+      "sort_order": 32,
+      "thumbnail": "thumbs/thumb_feel_new_sydney_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "feel_new_sydney_1.jpg",
+      "brand": "Feel New Sydney",
+      "location": "Digital Wall East/West - 11th State",
+      "sort_order": 33,
+      "thumbnail": "thumbs/thumb_feel_new_sydney_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "feel_new_sydney_2.jpg",
+      "brand": "Feel New Sydney",
+      "location": "Digital Wall North/South",
+      "sort_order": 34,
+      "thumbnail": "thumbs/thumb_feel_new_sydney_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "feel_new_sydney_3.jpg",
+      "brand": "Feel New Sydney",
+      "location": "Grandstand",
+      "sort_order": 35,
+      "thumbnail": "thumbs/thumb_feel_new_sydney_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "feel_new_sydney_4.jpg",
+      "brand": "Feel New Sydney",
+      "location": "Media Backdrop",
+      "sort_order": 36,
+      "thumbnail": "thumbs/thumb_feel_new_sydney_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "feel_new_sydney_5.jpg",
+      "brand": "Feel New Sydney",
+      "location": "Poster",
+      "sort_order": 37,
+      "thumbnail": "thumbs/thumb_feel_new_sydney_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "feel_new_sydney_6.jpg",
+      "brand": "Feel New Sydney",
+      "location": "Stadium Signage",
+      "sort_order": 38,
+      "thumbnail": "thumbs/thumb_feel_new_sydney_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "gant_0.jpg",
+      "brand": "Gant",
+      "location": "Player Towel",
+      "sort_order": 39,
+      "thumbnail": "thumbs/thumb_gant_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "haier_0.jpg",
+      "brand": "Haier",
+      "location": "Umpire Chair",
+      "sort_order": 40,
+      "thumbnail": "thumbs/thumb_haier_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hot_shots_0.jpg",
+      "brand": "Hot Shots",
+      "location": "Digital Wrap - Hot Shots",
+      "sort_order": 41,
+      "thumbnail": "thumbs/thumb_hot_shots_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hot_shots_1.jpg",
+      "brand": "Hot Shots",
+      "location": "Hot Shots Player Apparel",
+      "sort_order": 42,
+      "thumbnail": "thumbs/thumb_hot_shots_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "hot_shots_2.jpg",
+      "brand": "Hot Shots",
+      "location": "Practice Courts",
+      "sort_order": 43,
+      "thumbnail": "thumbs/thumb_hot_shots_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "lacoste_0.jpg",
+      "brand": "Lacoste",
+      "location": "Umpire Clothing",
+      "sort_order": 44,
+      "thumbnail": "thumbs/thumb_lacoste_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "liquid_iv_0.jpg",
+      "brand": "Liquid IV",
+      "location": "Hydration Station",
+      "sort_order": 45,
+      "thumbnail": "thumbs/thumb_liquid_iv_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "marriott_bonvoy_0.jpg",
+      "brand": "Marriott Bonvoy",
+      "location": "Digital Wall East/West - 11th State",
+      "sort_order": 46,
+      "thumbnail": "thumbs/thumb_marriott_bonvoy_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "marriott_bonvoy_1.jpg",
+      "brand": "Marriott Bonvoy",
+      "location": "Digital Wall Upper Tiers",
+      "sort_order": 47,
+      "thumbnail": "thumbs/thumb_marriott_bonvoy_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "marriott_bonvoy_2.jpg",
+      "brand": "Marriott Bonvoy",
+      "location": "Team Zone",
+      "sort_order": 48,
+      "thumbnail": "thumbs/thumb_marriott_bonvoy_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "mercedes_benz_0.jpg",
+      "brand": "Mercedes-Benz",
+      "location": "Digital Wall East/West",
+      "sort_order": 49,
+      "thumbnail": "thumbs/thumb_mercedes_benz_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "mercedes_benz_1.jpg",
+      "brand": "Mercedes-Benz",
+      "location": "Digital Wall East/West - 11th State",
+      "sort_order": 50,
+      "thumbnail": "thumbs/thumb_mercedes_benz_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "mercedes_benz_2.jpg",
+      "brand": "Mercedes-Benz",
+      "location": "Digital Wall Upper Tiers",
+      "sort_order": 51,
+      "thumbnail": "thumbs/thumb_mercedes_benz_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "mercedes_benz_3.jpg",
+      "brand": "Mercedes-Benz",
+      "location": "Net Posts",
+      "sort_order": 52,
+      "thumbnail": "thumbs/thumb_mercedes_benz_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "new_balance_0.jpg",
+      "brand": "New Balance",
+      "location": "Ballkid Apparel",
+      "sort_order": 53,
+      "thumbnail": "thumbs/thumb_new_balance_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "new_balance_1.jpg",
+      "brand": "New Balance",
+      "location": "Digital Wall East/West",
+      "sort_order": 54,
+      "thumbnail": "thumbs/thumb_new_balance_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "new_balance_2.jpg",
+      "brand": "New Balance",
+      "location": "Digital Wall East/West - 11th State",
+      "sort_order": 55,
+      "thumbnail": "thumbs/thumb_new_balance_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "new_balance_3.jpg",
+      "brand": "New Balance",
+      "location": "Digital Wall Upper Tiers",
+      "sort_order": 56,
+      "thumbnail": "thumbs/thumb_new_balance_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "new_balance_4.jpg",
+      "brand": "New Balance",
+      "location": "Event Staff Apparel",
+      "sort_order": 57,
+      "thumbnail": "thumbs/thumb_new_balance_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "new_balance_5.jpg",
+      "brand": "New Balance",
+      "location": "Hot Shots Player Apparel",
+      "sort_order": 58,
+      "thumbnail": "thumbs/thumb_new_balance_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "nexo_0.jpg",
+      "brand": "Nexo",
+      "location": "Digital Wall - Ace",
+      "sort_order": 59,
+      "thumbnail": "thumbs/thumb_nexo_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "nexo_1.jpg",
+      "brand": "Nexo",
+      "location": "Speed Serve",
+      "sort_order": 60,
+      "thumbnail": "thumbs/thumb_nexo_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "nsw_government_0.jpg",
+      "brand": "NSW Government",
+      "location": "Digital Wall East/West",
+      "sort_order": 61,
+      "thumbnail": "thumbs/thumb_nsw_government_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "nsw_government_1.jpg",
+      "brand": "NSW Government",
+      "location": "Grandstand",
+      "sort_order": 62,
+      "thumbnail": "thumbs/thumb_nsw_government_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "nsw_government_2.jpg",
+      "brand": "NSW Government",
+      "location": "Poster",
+      "sort_order": 63,
+      "thumbnail": "thumbs/thumb_nsw_government_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "nsw_government_3.jpg",
+      "brand": "NSW Government",
+      "location": "Stadium Signage",
+      "sort_order": 64,
+      "thumbnail": "thumbs/thumb_nsw_government_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "perth_0.jpg",
+      "brand": "Perth",
+      "location": "Court Decal",
+      "sort_order": 65,
+      "thumbnail": "thumbs/thumb_perth_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "perth_1.jpg",
+      "brand": "Perth",
+      "location": "TVGI - Text",
+      "sort_order": 66,
+      "thumbnail": "thumbs/thumb_perth_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "swisse_0.jpg",
+      "brand": "Swisse",
+      "location": "Digital Wall - Hot Shots",
+      "sort_order": 67,
+      "thumbnail": "thumbs/thumb_swisse_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "swisse_1.jpg",
+      "brand": "Swisse",
+      "location": "Hot Shots Player Apparel",
+      "sort_order": 68,
+      "thumbnail": "thumbs/thumb_swisse_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sydney_0.jpg",
+      "brand": "Sydney",
+      "location": "Court Decal",
+      "sort_order": 69,
+      "thumbnail": "thumbs/thumb_sydney_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "sydney_1.jpg",
+      "brand": "Sydney",
+      "location": "Poster",
+      "sort_order": 70,
+      "thumbnail": "thumbs/thumb_sydney_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "ticketmaster_0.jpg",
+      "brand": "Ticketmaster",
+      "location": "Digital Wall East/West",
+      "sort_order": 71,
+      "thumbnail": "thumbs/thumb_ticketmaster_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "ticketmaster_1.jpg",
+      "brand": "Ticketmaster",
+      "location": "Digital Wall East/West - 11th State",
+      "sort_order": 72,
+      "thumbnail": "thumbs/thumb_ticketmaster_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_0.jpg",
+      "brand": "United Cup",
+      "location": "Bag",
+      "sort_order": 73,
+      "thumbnail": "thumbs/thumb_united_cup_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_1.jpg",
+      "brand": "United Cup",
+      "location": "Ballkid Apparel",
+      "sort_order": 74,
+      "thumbnail": "thumbs/thumb_united_cup_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_2.jpg",
+      "brand": "United Cup",
+      "location": "Banner",
+      "sort_order": 75,
+      "thumbnail": "thumbs/thumb_united_cup_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_3.jpg",
+      "brand": "United Cup",
+      "location": "Bottle",
+      "sort_order": 76,
+      "thumbnail": "thumbs/thumb_united_cup_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_4.jpg",
+      "brand": "United Cup",
+      "location": "Digital Wall",
+      "sort_order": 77,
+      "thumbnail": "thumbs/thumb_united_cup_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_5.jpg",
+      "brand": "United Cup",
+      "location": "Digital Wall North/South",
+      "sort_order": 78,
+      "thumbnail": "thumbs/thumb_united_cup_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_6.jpg",
+      "brand": "United Cup",
+      "location": "Digital Wall Upper Tiers",
+      "sort_order": 79,
+      "thumbnail": "thumbs/thumb_united_cup_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_7.jpg",
+      "brand": "United Cup",
+      "location": "Event Staff Apparel",
+      "sort_order": 80,
+      "thumbnail": "thumbs/thumb_united_cup_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_8.jpg",
+      "brand": "United Cup",
+      "location": "Giant Screen",
+      "sort_order": 81,
+      "thumbnail": "thumbs/thumb_united_cup_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_9.jpg",
+      "brand": "United Cup",
+      "location": "Grandstand",
+      "sort_order": 82,
+      "thumbnail": "thumbs/thumb_united_cup_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_10.jpg",
+      "brand": "United Cup",
+      "location": "Lanyard",
+      "sort_order": 83,
+      "thumbnail": "thumbs/thumb_united_cup_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_11.jpg",
+      "brand": "United Cup",
+      "location": "Media Backdrop",
+      "sort_order": 84,
+      "thumbnail": "thumbs/thumb_united_cup_11.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_12.jpg",
+      "brand": "United Cup",
+      "location": "Microphone",
+      "sort_order": 85,
+      "thumbnail": "thumbs/thumb_united_cup_12.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_13.jpg",
+      "brand": "United Cup",
+      "location": "Player Entrance",
+      "sort_order": 86,
+      "thumbnail": "thumbs/thumb_united_cup_13.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_14.jpg",
+      "brand": "United Cup",
+      "location": "Player Tunnel",
+      "sort_order": 87,
+      "thumbnail": "thumbs/thumb_united_cup_14.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_15.jpg",
+      "brand": "United Cup",
+      "location": "Poster",
+      "sort_order": 88,
+      "thumbnail": "thumbs/thumb_united_cup_15.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_16.jpg",
+      "brand": "United Cup",
+      "location": "Practice Courts",
+      "sort_order": 89,
+      "thumbnail": "thumbs/thumb_united_cup_16.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_17.jpg",
+      "brand": "United Cup",
+      "location": "Stadium Signage",
+      "sort_order": 90,
+      "thumbnail": "thumbs/thumb_united_cup_17.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_18.jpg",
+      "brand": "United Cup",
+      "location": "Team Apparel",
+      "sort_order": 91,
+      "thumbnail": "thumbs/thumb_united_cup_18.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_19.jpg",
+      "brand": "United Cup",
+      "location": "Towel",
+      "sort_order": 92,
+      "thumbnail": "thumbs/thumb_united_cup_19.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_20.jpg",
+      "brand": "United Cup",
+      "location": "Trophy",
+      "sort_order": 93,
+      "thumbnail": "thumbs/thumb_united_cup_20.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_21.jpg",
+      "brand": "United Cup",
+      "location": "TVGI - #unitedcup",
+      "sort_order": 94,
+      "thumbnail": "thumbs/thumb_united_cup_21.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_22.jpg",
+      "brand": "United Cup",
+      "location": "TVGI - Close Call",
+      "sort_order": 95,
+      "thumbnail": "thumbs/thumb_united_cup_22.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_23.jpg",
+      "brand": "United Cup",
+      "location": "TVGI - Court Logo",
+      "sort_order": 96,
+      "thumbnail": "thumbs/thumb_united_cup_23.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_24.jpg",
+      "brand": "United Cup",
+      "location": "TVGI - unitedcup.com",
+      "sort_order": 97,
+      "thumbnail": "thumbs/thumb_united_cup_24.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_25.jpg",
+      "brand": "United Cup",
+      "location": "TVGI Logo",
+      "sort_order": 98,
+      "thumbnail": "thumbs/thumb_united_cup_25.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_26.jpg",
+      "brand": "United Cup",
+      "location": "TVGI Logo - Highlights",
+      "sort_order": 99,
+      "thumbnail": "thumbs/thumb_united_cup_26.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "united_cup_27.jpg",
+      "brand": "United Cup",
+      "location": "Winners' Medal",
+      "sort_order": 100,
+      "thumbnail": "thumbs/thumb_united_cup_27.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "waterdrop_0.jpg",
+      "brand": "Waterdrop",
+      "location": "Bottle",
+      "sort_order": 101,
+      "thumbnail": "thumbs/thumb_waterdrop_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "waterdrop_1.jpg",
+      "brand": "Waterdrop",
+      "location": "Refill Station",
+      "sort_order": 102,
+      "thumbnail": "thumbs/thumb_waterdrop_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "western_australia_0.jpg",
+      "brand": "Western Australia",
+      "location": "Digital Wall East/West",
+      "sort_order": 103,
+      "thumbnail": "thumbs/thumb_western_australia_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "western_australia_1.jpg",
+      "brand": "Western Australia",
+      "location": "Digital Wall East/West - 11th State",
+      "sort_order": 104,
+      "thumbnail": "thumbs/thumb_western_australia_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "western_australia_2.jpg",
+      "brand": "Western Australia",
+      "location": "Digital Wall North/South",
+      "sort_order": 105,
+      "thumbnail": "thumbs/thumb_western_australia_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "western_australia_3.jpg",
+      "brand": "Western Australia",
+      "location": "Digital Wall Upper Tiers",
+      "sort_order": 106,
+      "thumbnail": "thumbs/thumb_western_australia_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "western_australia_4.jpg",
+      "brand": "Western Australia",
+      "location": "Grandstand",
+      "sort_order": 107,
+      "thumbnail": "thumbs/thumb_western_australia_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "western_australia_5.jpg",
+      "brand": "Western Australia",
+      "location": "Player Tunnel",
+      "sort_order": 108,
+      "thumbnail": "thumbs/thumb_western_australia_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "western_australia_6.jpg",
+      "brand": "Western Australia",
+      "location": "Stadium Signage",
+      "sort_order": 109,
+      "thumbnail": "thumbs/thumb_western_australia_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "wta_tour_0.jpg",
+      "brand": "WTA Tour",
+      "location": "Car",
+      "sort_order": 110,
+      "thumbnail": "thumbs/thumb_wta_tour_0.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "wta_tour_1.jpg",
+      "brand": "WTA Tour",
+      "location": "Digital Wall East/West",
+      "sort_order": 111,
+      "thumbnail": "thumbs/thumb_wta_tour_1.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "wta_tour_2.jpg",
+      "brand": "WTA Tour",
+      "location": "Digital Wall East/West - 11th State",
+      "sort_order": 112,
+      "thumbnail": "thumbs/thumb_wta_tour_2.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "wta_tour_3.jpg",
+      "brand": "WTA Tour",
+      "location": "Digital Wall North/South",
+      "sort_order": 113,
+      "thumbnail": "thumbs/thumb_wta_tour_3.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "wta_tour_4.jpg",
+      "brand": "WTA Tour",
+      "location": "Digital Wall Upper Tiers",
+      "sort_order": 114,
+      "thumbnail": "thumbs/thumb_wta_tour_4.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "wta_tour_5.jpg",
+      "brand": "WTA Tour",
+      "location": "Media Backdrop",
+      "sort_order": 115,
+      "thumbnail": "thumbs/thumb_wta_tour_5.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "wta_tour_6.jpg",
+      "brand": "WTA Tour",
+      "location": "Net Middle",
+      "sort_order": 116,
+      "thumbnail": "thumbs/thumb_wta_tour_6.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "wta_tour_7.jpg",
+      "brand": "WTA Tour",
+      "location": "Player Tunnel",
+      "sort_order": 117,
+      "thumbnail": "thumbs/thumb_wta_tour_7.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "wta_tour_8.jpg",
+      "brand": "WTA Tour",
+      "location": "Practice Courts",
+      "sort_order": 118,
+      "thumbnail": "thumbs/thumb_wta_tour_8.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "wta_tour_9.jpg",
+      "brand": "WTA Tour",
+      "location": "Stadium Signage",
+      "sort_order": 119,
+      "thumbnail": "thumbs/thumb_wta_tour_9.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "wta_tour_10.jpg",
+      "brand": "WTA Tour",
+      "location": "Umpire Clothing",
+      "sort_order": 120,
+      "thumbnail": "thumbs/thumb_wta_tour_10.jpg"
+    },
+    {
+      "type": "example",
+      "filename": "wtatennis_com_0.jpg",
+      "brand": "WTATennis.com",
+      "location": "Digital Wall East/West",
+      "sort_order": 121,
+      "thumbnail": "thumbs/thumb_wtatennis_com_0.jpg"
+    }
+  ],
+  "annotation_images": [],
+  "created_at": "2027-01-02T09:40:04.038985",
+  "source_file_sha256": "b3ba87df80a1032f81a0b621f39df63a77ca7ad07fd02030547b7380beaf9b2a"
+}
